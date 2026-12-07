@@ -1,0 +1,97 @@
+{
+ "zpid": "66146570",
+ "palsId": "128006_A11858905",
+ "id": "66146570",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/1a226eff3107fe1ccc77b9f599a895b0-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/22870-Tinas-Ln-Fort-Myers-FL-33913/66146570_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$173,000",
+ "unformattedPrice": 173000,
+ "address": "22870 Tinas Ln, Fort Myers, FL 33913",
+ "addressStreet": "22870 Tinas Ln",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33913",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "6 acres",
+ "latLong": {
+  "latitude": 26.496494,
+  "longitude": -81.58171
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "479 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 66146570,
+   "streetAddress": "22870 Tinas Ln",
+   "zipcode": "33913",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.496494,
+   "longitude": -81.58171,
+   "price": 173000.0,
+   "datePriceChanged": 1781766000000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 479,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 173000.0,
+   "priceChange": -2000,
+   "timeOnZillow": 41393910000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 142944.0,
+   "lotAreaValue": 6.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "BRS",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "1a226eff3107fe1ccc77b9f599a895b0"
+   },
+   {
+    "photoKey": "cf729bd2e03839b725c02b3b0bb8ab3f"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

@@ -1,0 +1,189 @@
+{
+ "zpid": "2057367223",
+ "palsId": "670004_226020093",
+ "id": "2057367223",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/85b55d5100ad7fa1d5370180372e3de2-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/3810-Stringfellow-Rd-Saint-James-City-FL-33956/2057367223_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$2,295,000",
+ "unformattedPrice": 2295000,
+ "address": "3810 Stringfellow RD, ST. JAMES CITY, FL 33956",
+ "addressStreet": "3810 Stringfellow RD",
+ "addressCity": "Saint James City",
+ "addressState": "FL",
+ "addressZipcode": "33956",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "13.45 acres",
+ "latLong": {
+  "latitude": 26.515743,
+  "longitude": -82.08358
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Prime gulf access",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2057367223,
+   "streetAddress": "3810 Stringfellow RD",
+   "zipcode": "33956",
+   "city": "Saint James City",
+   "state": "FL",
+   "latitude": 26.515743,
+   "longitude": -82.08358,
+   "price": 2295000.0,
+   "datePriceChanged": 1790233200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 199,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$204,000 (Sep 24)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 2295000.0,
+   "priceChange": -204000,
+   "timeOnZillow": 17220225000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 13.45,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Realty World J. PAVICH R.E.",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "85b55d5100ad7fa1d5370180372e3de2"
+   },
+   {
+    "photoKey": "ee14507a42fb1a339a139eb844ea516b"
+   },
+   {
+    "photoKey": "1891dc49641337e0e963369d2c58246b"
+   },
+   {
+    "photoKey": "c637df678503073d6dc488eb5d5e6d55"
+   },
+   {
+    "photoKey": "ad78f80fb1d50b8e1f84748741ca59ff"
+   },
+   {
+    "photoKey": "43abda31044a1596f7a4d50a985feeb0"
+   },
+   {
+    "photoKey": "17b08941c26488474bf4da2c66cf40e4"
+   },
+   {
+    "photoKey": "e28691608f097786566a65532211d3b8"
+   },
+   {
+    "photoKey": "938e4562ae7d86e5766ff0982aef7c32"
+   },
+   {
+    "photoKey": "afe0cb79e3cec9d792240c95b263903f"
+   },
+   {
+    "photoKey": "7e0308358c042c1d6d5a5eebebfc2430"
+   },
+   {
+    "photoKey": "23fd6dc19f0f10f5ec656f045c4c3a20"
+   },
+   {
+    "photoKey": "8993c485ce08e78210cabbc8d698c122"
+   },
+   {
+    "photoKey": "9160efd29d8413f5225975e2d9fde89c"
+   },
+   {
+    "photoKey": "210f6c2a0b5d6c055a51cfe176269bcc"
+   },
+   {
+    "photoKey": "73f1718dbba7434b5347d87fdc94fae5"
+   },
+   {
+    "photoKey": "e66a5bf6d92985ca4056ba5502d3f35c"
+   },
+   {
+    "photoKey": "ddf2adfc5f20f4a41e2c8203ec3fe15f"
+   },
+   {
+    "photoKey": "3bf2b6d77f35e203f8595101cc42ee2b"
+   },
+   {
+    "photoKey": "f6357e23aeefb75012a34bb05480dfd5"
+   },
+   {
+    "photoKey": "4c1fed7c942895a08ac9b531233e97c5"
+   },
+   {
+    "photoKey": "e4e3df1af2ef8efdbad6d86ad5515997"
+   },
+   {
+    "photoKey": "52f61b2bae7ef36ed948488f1b9cd68e"
+   },
+   {
+    "photoKey": "0b8f76aecd3c242a7cd5c857c7d603e4"
+   },
+   {
+    "photoKey": "32dd49ba1498014483e995ed307af224"
+   },
+   {
+    "photoKey": "bb0d629ce7ed052a7a5b4673cbfe359f"
+   },
+   {
+    "photoKey": "0e802cc6625c95f8894ab98b2c8c7f52"
+   },
+   {
+    "photoKey": "b279b876859a872e008e387de281b7de"
+   },
+   {
+    "photoKey": "f5a19a4e2437eb5adf85c46a8d5f2caf"
+   },
+   {
+    "photoKey": "5dcdb529d31cf821559f68355d2b837f"
+   },
+   {
+    "photoKey": "95d00e65de44739a29f27f671868eea6"
+   },
+   {
+    "photoKey": "5491468c5929167fa6a2a6ae0d32cdfe"
+   },
+   {
+    "photoKey": "c6ac2ccd9dd4d825ab1da9d06e6c13d9"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

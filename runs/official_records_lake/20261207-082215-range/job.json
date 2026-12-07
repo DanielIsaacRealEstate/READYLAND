@@ -1,0 +1,248 @@
+{
+ "job_id": "20261207-082215-range",
+ "engine": "official_records_lake",
+ "mode": "range",
+ "inputs": {
+  "types": [
+   "Liens (all kinds)",
+   "Judgments",
+   "Medicaid / AHCA estate liens",
+   "Probate (orders, letters, wills, summary admin)"
+  ],
+  "date_from": "11/15/2026",
+  "date_to": "12/07/2026"
+ },
+ "name_variants": [],
+ "name_variants_struct": [],
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\official_records_lake\\20261207-082215-range",
+ "run_label": "2026-11-15_to_2026-12-07",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\OFFICIAL_RECORDS\\2026-11-15_to_2026-12-07",
+ "master_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\MASTER_LEADS.xlsx",
+ "creds_name": null,
+ "profile_dir": null,
+ "proxy": null,
+ "show_browser": false,
+ "limit": 20,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "official_records_lake",
+  "name": "Lake County FL - Official Records (liens, LP, deeds, judgments, Medicaid...)",
+  "module": "official_records",
+  "county": "Lake",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "portal": "https://officialrecords.lakecountyclerk.org",
+  "platform": "acclaim",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": null,
+  "creds_fields": [
+   "username",
+   "password"
+  ],
+  "browser_profile": null,
+  "requires": [
+   "scrapling",
+   "pillow",
+   "pypdf",
+   "openpyxl"
+  ],
+  "show_browser_default": false,
+  "modes": [
+   {
+    "id": "range",
+    "label": "Document type + recorded date range (e.g. lis pendens last 7 days)",
+    "inputs": [
+     {
+      "key": "types",
+      "label": "Document types",
+      "type": "multi",
+      "choices": [
+       "Lis Pendens (pre-foreclosure)",
+       "Liens (all kinds)",
+       "Medicaid / AHCA estate liens",
+       "Code enforcement liens / orders",
+       "Judgments",
+       "Federal / state tax liens",
+       "Deeds (warranty, quitclaim, PR, etc.)",
+       "Tax deeds",
+       "Tax certificates / tax sale",
+       "Mortgages",
+       "Satisfactions / releases",
+       "Death certificates",
+       "Affidavits (heirship, continuous marriage...)",
+       "Probate (orders, letters, wills, summary admin)",
+       "Court orders (all)",
+       "Notices of commencement (building)",
+       "Easements / agreements (access, landlocked)",
+       "ALL document types"
+      ],
+      "default": [
+       "Lis Pendens (pre-foreclosure)"
+      ]
+     },
+     {
+      "key": "date_from",
+      "label": "Recorded FROM (mm/dd/yyyy)",
+      "type": "date"
+     },
+     {
+      "key": "date_to",
+      "label": "Recorded TO (mm/dd/yyyy)",
+      "type": "date"
+     }
+    ]
+   },
+   {
+    "id": "name",
+    "label": "Person's name (+ automatic spelling variations)",
+    "inputs": [
+     {
+      "key": "name",
+      "label": "Name (LAST, FIRST MIDDLE)",
+      "type": "name"
+     },
+     {
+      "key": "types",
+      "label": "Only these document types",
+      "type": "multi",
+      "choices": [
+       "Lis Pendens (pre-foreclosure)",
+       "Liens (all kinds)",
+       "Medicaid / AHCA estate liens",
+       "Code enforcement liens / orders",
+       "Judgments",
+       "Federal / state tax liens",
+       "Deeds (warranty, quitclaim, PR, etc.)",
+       "Tax deeds",
+       "Tax certificates / tax sale",
+       "Mortgages",
+       "Satisfactions / releases",
+       "Death certificates",
+       "Affidavits (heirship, continuous marriage...)",
+       "Probate (orders, letters, wills, summary admin)",
+       "Court orders (all)",
+       "Notices of commencement (building)",
+       "Easements / agreements (access, landlocked)",
+       "ALL document types"
+      ],
+      "default": [
+       "ALL document types"
+      ]
+     },
+     {
+      "key": "date_from",
+      "label": "Recorded FROM (blank = any)",
+      "type": "date",
+      "optional": true
+     },
+     {
+      "key": "date_to",
+      "label": "Recorded TO (blank = any)",
+      "type": "date",
+      "optional": true
+     }
+    ]
+   },
+   {
+    "id": "party",
+    "label": "Company / agency name (AHCA Medicaid, CITY OF..., a bank, an LLC)",
+    "inputs": [
+     {
+      "key": "party",
+      "label": "Party name as recorded (e.g. AGENCY FOR HEALTH CARE ADMIN)",
+      "type": "text"
+     },
+     {
+      "key": "types",
+      "label": "Only these document types",
+      "type": "multi",
+      "choices": [
+       "Lis Pendens (pre-foreclosure)",
+       "Liens (all kinds)",
+       "Medicaid / AHCA estate liens",
+       "Code enforcement liens / orders",
+       "Judgments",
+       "Federal / state tax liens",
+       "Deeds (warranty, quitclaim, PR, etc.)",
+       "Tax deeds",
+       "Tax certificates / tax sale",
+       "Mortgages",
+       "Satisfactions / releases",
+       "Death certificates",
+       "Affidavits (heirship, continuous marriage...)",
+       "Probate (orders, letters, wills, summary admin)",
+       "Court orders (all)",
+       "Notices of commencement (building)",
+       "Easements / agreements (access, landlocked)",
+       "ALL document types"
+      ],
+      "default": [
+       "ALL document types"
+      ]
+     },
+     {
+      "key": "date_from",
+      "label": "Recorded FROM (mm/dd/yyyy)",
+      "type": "date"
+     },
+     {
+      "key": "date_to",
+      "label": "Recorded TO (mm/dd/yyyy)",
+      "type": "date"
+     }
+    ]
+   },
+   {
+    "id": "number",
+    "label": "Instrument / clerk file number(s)  (or BOOK/PAGE like 4790/882)",
+    "inputs": [
+     {
+      "key": "numbers",
+      "label": "Numbers, comma separated",
+      "type": "list"
+     }
+    ]
+   },
+   {
+    "id": "case",
+    "label": "Court case number(s) on recorded documents",
+    "inputs": [
+     {
+      "key": "numbers",
+      "label": "Case numbers, comma separated",
+      "type": "list"
+     }
+    ]
+   },
+   {
+    "id": "legal",
+    "label": "Legal description / parcel id",
+    "inputs": [
+     {
+      "key": "legal",
+      "label": "Subdivision words or parcel id (Acclaim: SUBDIVISION|LOT|BLOCK)",
+      "type": "text"
+     },
+     {
+      "key": "date_from",
+      "label": "Recorded FROM (blank = any)",
+      "type": "date",
+      "optional": true
+     },
+     {
+      "key": "date_to",
+      "label": "Recorded TO (blank = any)",
+      "type": "date",
+      "optional": true
+     }
+    ]
+   }
+  ]
+ },
+ "created": "2026-12-07 08:22:15"
+}

@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026075092",
+  "record_type": "LIS PENDENS",
+  "filed_date": "11/02/2026",
+  "subject_name": "VAZQUEZ ANGEL LUIS RIVERA",
+  "petitioner_name": "LAKEVIEW LOAN SERVICING LLC; MORENO MAYEDDIE FERNANDEZ; FLORIDA HOUSING FINANCE CORPORATION; UNKNOWN TENANT 1",
+  "property": "L16 Blk1006 Un16 SubSPRING HILL S T R",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\HERNANDO\\OFFICIAL_RECORDS\\2026-11-02_to_2026-11-03\\VAZQUEZ_ANGEL_LUIS_RIVERA__2026075092",
+  "docs": "1",
+  "url": "https://or.hernandoclerk.com/LandmarkWeb/",
+  "extra": "{\"book\": \"4781\", \"page\": \"0680\", \"book_type\": \"OR\", \"case_number\": \"\", \"doc_id\": \"3536264\", \"grantors\": [\"LAKEVIEW LOAN SERVICING LLC\"], \"grantees\": [\"VAZQUEZ ANGEL LUIS RIVERA\", \"MORENO MAYEDDIE FERNANDEZ\", \"FLORIDA HOUSING FINANCE CORPORATION\", \"UNKNOWN TENANT 1\", \"UNKNOWN TENANT 2\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": 1, \"comments\": \"\"}",
+  "county": "Hernando",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_hernando",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

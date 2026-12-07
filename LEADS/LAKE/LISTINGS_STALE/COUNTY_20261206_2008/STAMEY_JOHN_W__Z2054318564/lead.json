@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lake",
+  "state": "FL",
+  "source": "LISTINGS_STALE",
+  "record_number": "Z2054318564",
+  "record_type": "Stale land listing",
+  "subject_name": "STAMEY JOHN W",
+  "petitioner_name": "Constance Dykes",
+  "petitioner_address": "TOWN \\u0026 COUNTRY REAL ESTATE",
+  "attorney": "TOWN \\u0026 COUNTRY REAL ESTATE",
+  "attorney_phone": "863-557-5812",
+  "property": "06-22-25-0004-000-01100; 6641 WYNN LANE LOT 7, Groveland, 34736",
+  "phones": "863-557-5812",
+  "emails": "",
+  "amount": "299900",
+  "flags": "LAND; LISTED_1YR_PLUS",
+  "status": "FOR_SALE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\LISTINGS_STALE\\COUNTY_20261206_2008\\STAMEY_JOHN_W__Z2054318564",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/6641-Wynn-Ln-7-Groveland-FL-34736/2054318564_zpid/",
+  "engine": "listings_stale",
+  "missing_docs": "",
+  "extra": "{\"days_on_market\": 1539, \"price_cuts\": 0, \"motivation_score\": 40.0, \"opening_offer_50pct\": 149950, \"flood_zone\": \"X\", \"list_to_just_value\": 1.67, \"owner_mailing\": \"506 AVENUE C SE, WINTER HAVEN, FL, 33880\", \"acres\": 1.17}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

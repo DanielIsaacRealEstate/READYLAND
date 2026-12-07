@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,194624W40090E0140,BC PALERMO LLC,09/18/2026,1175000,1,1175000.0,2026000248007,01,33931,FORT MYERS BEACH,9148,0.21,GULF BAY VIEW BLK E PB 8 PG 69 N 45 FT LOT 14 + S 30 FT LOT 15,"1189 4 WINDS WAY, HARTLAND, WI, 53029"

@@ -1,0 +1,6 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "22:14:45"}
+{"t": "progress", "done": 0, "total": 0, "msg": "searching probate filed 10/01/2026..11/30/2026", "ts": "22:14:51"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250 Aurelia Cintron", "ts": "22:17:31"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234 Theodore Minassian", "ts": "22:17:31"}
+{"t": "progress", "done": 2, "total": 2, "msg": "done", "ts": "22:17:31"}
+{"t": "done", "code": 0, "summary": "0 case(s) pulled now, 2 of 2 complete with all documents (2 were already pulled in an earlier run, so nothing was downloaded twice)", "ts": "22:17:31"}

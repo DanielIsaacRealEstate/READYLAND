@@ -1,0 +1,128 @@
+{
+ "zpid": "45432954",
+ "palsId": "32138004_2026025747",
+ "id": "45432954",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/c4e966528894f153723c58efbbf3fbcc-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/19681-Summerlin-Rd-323-Fort-Myers-FL-33908/45432954_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$65,000",
+ "unformattedPrice": 65000,
+ "address": "19681 Summerlin Rd #323, Fort Myers, FL 33908",
+ "addressStreet": "19681 Summerlin Rd #323",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33908",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "1,846 acres",
+ "latLong": {
+  "latitude": 26.492823,
+  "longitude": -81.96281
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "174 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 45432954,
+   "streetAddress": "19681 Summerlin Rd #323",
+   "zipcode": "33908",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.492823,
+   "longitude": -81.96281,
+   "price": 65000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 174,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 65000.0,
+   "timeOnZillow": 15046863000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 53295.0,
+   "unit": "# 323",
+   "lotAreaValue": 1846.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "John R. Wood Properties",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "c4e966528894f153723c58efbbf3fbcc"
+   },
+   {
+    "photoKey": "125fd53f235726b426b4c7d66fc7115c"
+   },
+   {
+    "photoKey": "16a55772599a3f111592dc25e01efc56"
+   },
+   {
+    "photoKey": "6fa80d318c8ba1bf7252ada840a0df90"
+   },
+   {
+    "photoKey": "a7dd8f078342f5bb3b86467ac0269bc5"
+   },
+   {
+    "photoKey": "9365dc2375b667c1753b27255f21534f"
+   },
+   {
+    "photoKey": "e6f443e9afd3d4547e9fdb6bab19e0f1"
+   },
+   {
+    "photoKey": "7776113867c4022fd0f71623bdb641c8"
+   },
+   {
+    "photoKey": "a890ca954d1b195401a7ae5782f1efb3"
+   },
+   {
+    "photoKey": "7b853d0048ecb26def4a66301aab641b"
+   },
+   {
+    "photoKey": "556d46659bc9831e54274ee4c99b3d83"
+   },
+   {
+    "photoKey": "35ec90106c5ef6f25e38e44927308139"
+   },
+   {
+    "photoKey": "e769f3979702938739172384416eea53"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

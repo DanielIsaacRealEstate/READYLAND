@@ -1,0 +1,7 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "21:38:17"}
+{"t": "progress", "done": 0, "total": 2, "msg": "case number 26-CP-003532", "ts": "21:38:24"}
+{"t": "progress", "done": 1, "total": 2, "msg": "case number 26CP3529", "ts": "21:38:53"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003532 ", "ts": "21:43:42"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003529 ", "ts": "21:43:42"}
+{"t": "progress", "done": 2, "total": 2, "msg": "done", "ts": "21:43:42"}
+{"t": "done", "code": 0, "summary": "2 case(s) pulled with all documents", "ts": "21:43:42"}

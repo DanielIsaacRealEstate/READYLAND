@@ -1,0 +1,9 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "searching 11/01/2026..11/05/2026", "ts": "07:44:57"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002555-AXXX-01 BAXTER, CHARLES MULLANE", "ts": "07:44:58"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002555-AXXX-01: doc 1/4", "ts": "07:45:50"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002555-AXXX-01: doc 2/4", "ts": "07:47:10"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002555-AXXX-01: doc 3/4", "ts": "07:47:30"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002555-AXXX-01: doc 4/4", "ts": "07:47:39"}
+{"t": "lead", "record_number": "35-2026-CP-002555-AXXX-01", "subject": "BAXTER, CHARLES MULLANE", "docs": "4", "ts": "07:47:43"}
+{"t": "progress", "done": 1, "total": 1, "msg": "done", "ts": "07:47:43"}
+{"t": "done", "code": 0, "summary": "1 case(s) pulled now, 1 of 1 complete; 4 document(s) downloaded; 9 filing(s) are 'view on request' - flagged in the sheet, never requested", "ts": "07:47:43"}

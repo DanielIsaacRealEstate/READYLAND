@@ -1,0 +1,25 @@
+20:11:53 portal reachable (scrapling-http, HTTP 200)
+20:12:30 login FAILED (https://matrix.leeclerk.org/Account/Login)
+20:12:30   site says: the site answered with a bot-check page (Akamai) instead of signing in
+20:12:30   finish the sign-in in the window - waiting up to 10 minutes
+20:22:38 sign-in refused right now - cooling down and retrying with a fresh browser
+20:22:38   session cut (sign-in refused at start) - recycling the session #1
+20:22:43     browser closed, 6 Akamai cookie(s) cleared from the profile
+20:22:43     cooling 300s, then attempt 1 to get back in
+20:27:53     signed out - signing in again
+20:32:42 login FAILED (https://matrix.leeclerk.org/Account/Login)
+20:32:42   site says: Log in Form
+20:32:42   finish the sign-in in the window - waiting up to 10 minutes
+20:42:52     cooling 600s, then attempt 2 to get back in
+20:53:01     signed out - signing in again
+20:55:08 login ok (https://matrix.leeclerk.org/)
+20:55:12     back in - carrying on where it stopped
+20:55:12 signed in
+20:55:34   submit by click: clicked
+20:56:00   window 12/01/2026..12/02/2026: 30 rows
+20:56:00 kept status FILED: 19 of 30
+20:56:00 2 case(s) to pull
+20:56:01   case page 200 len=55396 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+20:56:01 [1/2] 26-CP-003527 -> PETER_JON_SECURE__26-CP-003527 (4 docs)
+20:56:26   case page 200 len=100215 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+20:56:26 [2/2] 26-CP-003528 -> PAULETTE_C_WEATHERS__26-CP-003528 (10 docs)

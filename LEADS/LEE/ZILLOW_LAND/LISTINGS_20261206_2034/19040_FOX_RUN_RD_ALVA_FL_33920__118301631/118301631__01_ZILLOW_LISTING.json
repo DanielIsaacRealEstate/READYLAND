@@ -1,0 +1,217 @@
+{
+ "zpid": "118301631",
+ "palsId": "32138004_2026034026",
+ "id": "118301631",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/6ec9b1444187f26f802e1b0b1be78a85-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/19040-Fox-Run-Rd-Alva-FL-33920/118301631_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$299,000",
+ "unformattedPrice": 299000,
+ "address": "19040 Fox Run Rd, Alva, FL 33920",
+ "addressStreet": "19040 Fox Run Rd",
+ "addressCity": "Alva",
+ "addressState": "FL",
+ "addressZipcode": "33920",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.11 acres",
+ "latLong": {
+  "latitude": 26.693092,
+  "longitude": -81.64595
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Wide-open space",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 118301631,
+   "streetAddress": "19040 Fox Run Rd",
+   "zipcode": "33920",
+   "city": "Alva",
+   "state": "FL",
+   "latitude": 26.693092,
+   "longitude": -81.64595,
+   "price": 299000.0,
+   "datePriceChanged": 1791183600000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 113,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$26,000 (Oct 5)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 299000.0,
+   "priceChange": -26000,
+   "timeOnZillow": 9848271000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 210346.0,
+   "lotAreaValue": 5.1095,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Realty Executives of SWFL",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "6ec9b1444187f26f802e1b0b1be78a85"
+   },
+   {
+    "photoKey": "ecc7e7f23e44f58978514353e75ee0cb"
+   },
+   {
+    "photoKey": "00344d4b1a9e4c6e7691559807cbf399"
+   },
+   {
+    "photoKey": "c99c4944c80abe9537fe15da4681313b"
+   },
+   {
+    "photoKey": "1784c99b10797a8a2d3639c37867829c"
+   },
+   {
+    "photoKey": "b17461a0b03533837f248319b9ef8a2e"
+   },
+   {
+    "photoKey": "d084525a2d730f745f17edc0dbe1b0dd"
+   },
+   {
+    "photoKey": "5e9b211bcfa553d74d4062274509ce6f"
+   },
+   {
+    "photoKey": "5588eb09620522902286b38624b0e007"
+   },
+   {
+    "photoKey": "f8b45f948532f5c6d6572bea72a74228"
+   },
+   {
+    "photoKey": "952aee915b7646678bd73de3d965e982"
+   },
+   {
+    "photoKey": "74f7f7654e264a491803f1b6803dc1ce"
+   },
+   {
+    "photoKey": "fcd2c78ed10fed625afc725951a65f3d"
+   },
+   {
+    "photoKey": "25d40730a121b523458004a16855be9b"
+   },
+   {
+    "photoKey": "50279645e74264b3ff0ca96a18e3b18d"
+   },
+   {
+    "photoKey": "977d35e4ceb82b91fd0f2a6d2510a471"
+   },
+   {
+    "photoKey": "90d3ca24c2f18272683e33aee71d0d4a"
+   },
+   {
+    "photoKey": "101280c25ee53c9a67cf13b4041e006e"
+   },
+   {
+    "photoKey": "a14373f0a0ff521bdddda0918a85505e"
+   },
+   {
+    "photoKey": "b44e281a56bbeba357ce0897da4c7584"
+   },
+   {
+    "photoKey": "1831e311268a95b780e5e197a73efd7c"
+   },
+   {
+    "photoKey": "c731f88affd0b2100e238e36ef3fc032"
+   },
+   {
+    "photoKey": "db617b2589545de62d41c7411c36cd9e"
+   },
+   {
+    "photoKey": "531c005ec9de38e8e4b67928bb1b000d"
+   },
+   {
+    "photoKey": "af690e1f3f1fa0b0d6add905dc0afa72"
+   },
+   {
+    "photoKey": "a6367ba4bf6cdb489419765ccbad0df3"
+   },
+   {
+    "photoKey": "b87650a8281713fb77f93214bbda4436"
+   },
+   {
+    "photoKey": "48eba191ae4b0cf788d4735b50bae39e"
+   },
+   {
+    "photoKey": "3369d5b4169d26446f837febc8f3b382"
+   },
+   {
+    "photoKey": "1c3bda74a95d7c102e54e446eacb9ebd"
+   },
+   {
+    "photoKey": "979aa0e20fa6c1ebafef57dc7bcd6010"
+   },
+   {
+    "photoKey": "afb99b4c063bda04872487a37ba4c048"
+   },
+   {
+    "photoKey": "61d31cc3eb72b42f1f7d9847cc183454"
+   },
+   {
+    "photoKey": "1242cc9bc16ce26cf08f3d174a48211f"
+   },
+   {
+    "photoKey": "fc1c3425a8a15ff898b8af1d400f35d9"
+   },
+   {
+    "photoKey": "d5aa0040dc625c186afcc6468e7041c0"
+   },
+   {
+    "photoKey": "e0ee7e3dc323331829feb7c666176dfb"
+   },
+   {
+    "photoKey": "94cb1f7f73553af3bd9fa1e2d07569ce"
+   },
+   {
+    "photoKey": "475f37e35a2d6d8d226d7dd7a5ca25a9"
+   },
+   {
+    "photoKey": "c10b0700cfca77d93afd09e6f76f4839"
+   },
+   {
+    "photoKey": "95041c881a52891a1e3568ff3f06d2a4"
+   },
+   {
+    "photoKey": "2372b20f64cef46421207dfbce61bb98"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

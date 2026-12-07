@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "89863646",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "4800 Dor Lee LN, NORTH FORT MYERS, FL 33917",
+  "petitioner_name": "",
+  "petitioner_address": "Keller Williams Realty Naples",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "4800 Dor Lee LN, NORTH FORT MYERS, FL 33917 (15.618 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "725000",
+  "flags": "STALE_274D; PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2034\\4800_DOR_LEE_LN_NORTH_FORT_MYERS_FL_33917__89863646",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/4800-Dor-Lee-Ln-North-Fort-Myers-FL-33917/89863646_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 15.618, \"days_on_market\": 274, \"opening_offer_50pct\": 362500, \"mls_id\": null, \"motivation_score\": 12.1, \"zip\": \"33917\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

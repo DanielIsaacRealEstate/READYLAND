@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,194624W40080A0050,COMPASS FMB LLC,10/23/2026,700000,1,700000.0,2026000286192,01,33931,FORT MYERS BEACH,4704,0.108,MIRAMAR BLK A PB 6 PG 31 LOT 5,"1500 W 3RD ST #300, CLEVELAND, OH, 44113"

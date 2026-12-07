@@ -1,0 +1,14 @@
+{
+  "min_value": 100000,
+  "package_total": true,
+  "counties": [
+    "Lee",
+    "Lake"
+  ],
+  "roll_max_age_days": 45,
+  "live_lee": true,
+  "ocr": true,
+  "ocr_max_pages_per_lead": 8,
+  "extra_lead_dirs": [],
+  "output_xlsx": ""
+}

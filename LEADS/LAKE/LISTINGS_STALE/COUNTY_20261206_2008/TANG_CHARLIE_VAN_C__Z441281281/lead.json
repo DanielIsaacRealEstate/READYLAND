@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lake",
+  "state": "FL",
+  "source": "LISTINGS_STALE",
+  "record_number": "Z441281281",
+  "record_type": "Stale land listing",
+  "subject_name": "TANG CHARLIE & VAN C",
+  "petitioner_name": "Staci Sutton",
+  "petitioner_address": "SANDRONI HOLDINGS REAL ESTATE LLC",
+  "attorney": "SANDRONI HOLDINGS REAL ESTATE LLC",
+  "attorney_phone": "850-251-9093",
+  "property": "27-20-24-0105-000-05600; 3106 BRIGHT LAKE CIRCLE LOT 56, Groveland, 34736",
+  "phones": "850-251-9093",
+  "emails": "",
+  "amount": "399000",
+  "flags": "LAND; LISTED_1YR_PLUS",
+  "status": "FOR_SALE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\LISTINGS_STALE\\COUNTY_20261206_2008\\TANG_CHARLIE_VAN_C__Z441281281",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/3106-Bright-Lake-Cir-56-Groveland-FL-34736/441281281_zpid/",
+  "engine": "listings_stale",
+  "missing_docs": "",
+  "extra": "{\"days_on_market\": 1062, \"price_cuts\": 0, \"motivation_score\": 38.8, \"opening_offer_50pct\": 199500, \"flood_zone\": \"AE\", \"list_to_just_value\": 1.12, \"owner_mailing\": \"1548 HUNTERS MILL PL, OVIEDO, FL, 32765\", \"acres\": 25.83}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002616-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/12/2026",
+  "subject_name": "DAVIS, MATTHEW AUTHOR",
+  "date_of_death": "04/28/2026",
+  "petitioner_name": "CONN, ABIGAIL",
+  "attorney": "LINN, KATHRYN",
+  "attorney_phone": "3526331263",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\DAVIS_MATTHEW_AUTHOR__35-2026-CP-002616-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"BdogXTx0L2\", \"dockets\": 10, \"viewable\": 2, \"view_on_request\": [\"AFFIDAVIT OF SURVIVING HEIRS\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"NOTICE OF FILING -\", \"PAID FUNERAL BILL\", \"PAID $345.00 ON RECEIPT 3255143, FULLY PAID\", \"COVER LETTER DATED\", \"DEATH CERTIFICATE\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "CONN, ABIGAIL (Petitioner)",
+  "property": "",
+  "phones": "3526331263",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "DAVIS, MATTHEW AUTHOR",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "06/23/1973"
+   },
+   {
+    "name": "CONN, ABIGAIL",
+    "role": "Petitioner",
+    "attorney": "LINN, KATHRYN",
+    "attorney_phone": "3526331263",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,24 @@
+20:36:20  Checking the Florida DOR portal for the newest Lee tax roll...
+20:36:23    could not list the DOR portal - using the copy already here
+ERROR Lee tax roll
+Traceback (most recent call last):
+  File "C:\Users\Owner\Desktop\READYLAND\tools\land_matcher\land_matcher.py", line 163, in run
+    metas[county] = lm_roll.ensure(county, log, force=a.refresh_roll)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\tools\land_matcher\lm_roll.py", line 129, in ensure
+    raise RuntimeError("no %s tax roll file yet and the DOR portal could not be reached" % county)
+RuntimeError: no Lee tax roll file yet and the DOR portal could not be reached
+
+20:36:23    ! skipped Lee at tax roll (RuntimeError) - logged
+20:36:23  Checking the Florida DOR portal for the newest Lake tax roll...
+20:36:24    could not list the DOR portal - using the copy already here
+ERROR Lake tax roll
+Traceback (most recent call last):
+  File "C:\Users\Owner\Desktop\READYLAND\tools\land_matcher\land_matcher.py", line 163, in run
+    metas[county] = lm_roll.ensure(county, log, force=a.refresh_roll)
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\tools\land_matcher\lm_roll.py", line 129, in ensure
+    raise RuntimeError("no %s tax roll file yet and the DOR portal could not be reached" % county)
+RuntimeError: no Lake tax roll file yet and the DOR portal could not be reached
+
+20:36:24    ! skipped Lake at tax roll (RuntimeError) - logged

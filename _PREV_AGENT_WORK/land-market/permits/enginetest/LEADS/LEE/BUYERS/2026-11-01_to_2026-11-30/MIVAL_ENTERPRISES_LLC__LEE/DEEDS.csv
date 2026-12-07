@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,094423C1037800220,MIVAL ENTERPRISES LLC,09/24/2026,80000,1,80000.0,2026000256790,01,33993,CAPE CORAL,16248,0.373,CAPE CORAL UNIT 51 BLK 3780 PB 19 PG 14 LOTS 22 THRU 24,"6055 NW 105TH CT #216, DORAL, FL, 33178"

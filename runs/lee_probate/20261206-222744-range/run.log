@@ -1,0 +1,26 @@
+22:27:48 portal reachable (scrapling-http, HTTP 200)
+22:27:55 signed in
+22:28:15   submit by click: clicked
+22:28:46   window 10/01/2026..10/31/2026: 444 rows
+22:28:46 kept status FILED: 136 of 444
+22:28:46 6 case(s) to pull
+22:28:46 [1/6] 26-CP-003250 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-10-01_to_2026-10-31\AURELIA_CINTRON__26-CP-003250)
+22:28:46 [2/6] 26-CP-003234 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-10-01_to_2026-10-31\THEODORE_MINASSIAN__26-CP-003234)
+22:28:47   case page 200 len=140186 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+22:28:47 [3/6] 26-CP-003238 -> RICHARD_J_STABILE__26-CP-003238 (20 docs)
+22:29:29   case page 200 len=60604 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+22:29:30 [4/6] 26-CP-003239 -> ANTHONY_F_RUBINSKI_JR__26-CP-003239 (5 docs)
+22:37:19 portal reachable (scrapling-http, HTTP 200)
+22:37:28 signed in
+22:37:49   submit by click: clicked
+22:38:20   window 10/01/2026..10/31/2026: 444 rows
+22:38:20 kept status FILED: 136 of 444
+22:38:20 6 case(s) to pull
+22:38:20 [1/6] 26-CP-003250 already pulled
+22:38:20 [2/6] 26-CP-003234 already pulled
+22:38:20 [3/6] 26-CP-003238 already pulled
+22:38:20 [4/6] 26-CP-003239 already pulled
+22:38:20   case page 200 len=74346 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+22:38:20 [5/6] 26-CP-003242 -> BRAD_ALAN_MCCORKLE__26-CP-003242 (7 docs)
+22:38:40   case page 200 len=108171 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+22:38:40 [6/6] 26-CP-003243 -> SHIRLEY_R_VALDEZ__26-CP-003243 (13 docs)

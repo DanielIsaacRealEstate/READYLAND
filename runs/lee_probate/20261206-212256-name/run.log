@@ -1,0 +1,11 @@
+21:23:25 portal reachable (scrapling-http, HTTP 200)
+21:23:32 signed in
+21:28:12   party WEATHERS, PAULETTE: clicked
+21:28:19   variant 'last + first': 4 rows, 4 new
+21:33:02   party WEATHERS, PAU*: clicked
+21:33:09   variant 'first-name wildcard': 4 rows, 0 new
+21:37:53   party PAULETTE, WEATHERS: clicked
+21:38:00   0 rows; page says: Lee County Clerk of Courts Records Inquiry Court Records Inquiry Records Search Log off excellingb ... My Account... Recently Viewed Certified Documents FAQ Back to main site Records returned for this
+21:38:00   variant 'swapped': 0 rows, 0 new
+21:38:04 1 case(s) to pull
+21:38:04 [1/1] 26-CP-003528 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-12-01_to_2026-12-02\PAULETTE_C_WEATHERS__26-CP-003528)

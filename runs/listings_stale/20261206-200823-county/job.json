@@ -1,0 +1,138 @@
+{
+ "job_id": "20261206-200823-county",
+ "engine": "listings_stale",
+ "mode": "county",
+ "inputs": {
+  "counties": [
+   "Lake"
+  ],
+  "min_dom": 150,
+  "min_acres": "0",
+  "max_listings": 15
+ },
+ "name_variants": [],
+ "name_variants_struct": [],
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\listings_stale\\20261206-200823-county",
+ "run_label": "COUNTY_20261206_2008",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\LISTINGS_STALE\\COUNTY_20261206_2008",
+ "master_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\MASTER_LEADS.xlsx",
+ "creds_name": null,
+ "profile_dir": null,
+ "proxy": null,
+ "show_browser": false,
+ "limit": 0,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "listings_stale",
+  "name": "Stale / expired LAND listings - Zillow + LandWatch (+Realtor/Redfin when they answer), owner + flood - FL",
+  "module": "other",
+  "county": "Lee",
+  "state": "FL",
+  "source": "LISTINGS_STALE",
+  "portal": "https://www.zillow.com + https://www.landwatch.com",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": null,
+  "creds_fields": [],
+  "browser_profile": null,
+  "requires": [
+   "scrapling[fetchers]",
+   "curl_cffi",
+   "openpyxl"
+  ],
+  "modes": [
+   {
+    "id": "county",
+    "label": "Pull stale land listings for a county",
+    "inputs": [
+     {
+      "key": "counties",
+      "label": "Counties",
+      "type": "multi",
+      "choices": [
+       "Lee",
+       "Lake",
+       "Duval",
+       "Brevard",
+       "Charlotte",
+       "Hernando",
+       "Seminole",
+       "Volusia",
+       "Hillsborough",
+       "Pasco",
+       "Polk",
+       "Pinellas",
+       "Marion",
+       "Citrus"
+      ],
+      "default": [
+       "Lee",
+       "Lake"
+      ]
+     },
+     {
+      "key": "min_dom",
+      "label": "Min days on market",
+      "type": "int",
+      "default": 150,
+      "optional": true
+     },
+     {
+      "key": "min_acres",
+      "label": "Min acres (0 = include lots)",
+      "type": "text",
+      "default": "0",
+      "optional": true
+     },
+     {
+      "key": "max_listings",
+      "label": "Max listings to open per county (0 = all)",
+      "type": "int",
+      "default": 0,
+      "optional": true
+     }
+    ]
+   },
+   {
+    "id": "import",
+    "label": "Merge a Zillow/Realtor/Redfin export (CSV from your D-drive scrapers)",
+    "inputs": [
+     {
+      "key": "csv_path",
+      "label": "CSV path (columns: url,address,zip,price,acres,days_on_market,price_cuts,status,agent,brokerage,agent_phone,agent_email,price_history,lat,lon)",
+      "type": "text"
+     },
+     {
+      "key": "counties",
+      "label": "County",
+      "type": "multi",
+      "choices": [
+       "Lee",
+       "Lake",
+       "Duval",
+       "Brevard",
+       "Charlotte",
+       "Hernando",
+       "Seminole",
+       "Volusia",
+       "Hillsborough",
+       "Pasco",
+       "Polk",
+       "Pinellas",
+       "Marion",
+       "Citrus"
+      ],
+      "default": [
+       "Lee"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "created": "2026-12-06 20:08:23"
+}

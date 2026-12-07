@@ -1,0 +1,12 @@
+{
+ "code": 0,
+ "leads": 2,
+ "summary": "2 case(s) pulled now, 2 of 2 complete with every viewable document; 6 filing(s) are 'view on request' and were flagged, not requested",
+ "errors": 0,
+ "finished": "2026-12-07 07:20:09",
+ "cases": 2,
+ "complete": 2,
+ "newly_pulled": 2,
+ "already_pulled": 0,
+ "view_on_request": 6
+}

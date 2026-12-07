@@ -1,0 +1,41 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002556-AXXX-01",
+  "record_type": "WILL ON DEPOSIT",
+  "filed_date": "11/04/2026",
+  "subject_name": "MOORE, JOSEPH",
+  "date_of_death": "09/27/2026",
+  "petitioner_name": "",
+  "attorney": "",
+  "attorney_phone": "",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-11-05\\MOORE_JOSEPH__35-2026-CP-002556-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; NO_DOCUMENTS_VIEWABLE; NO_ATTORNEY_LISTED",
+  "extra": "{\"sid\": \"q9yjBcRlWB\", \"dockets\": 3, \"viewable\": 0, \"view_on_request\": [\"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "0"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "MOORE, JOSEPH",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

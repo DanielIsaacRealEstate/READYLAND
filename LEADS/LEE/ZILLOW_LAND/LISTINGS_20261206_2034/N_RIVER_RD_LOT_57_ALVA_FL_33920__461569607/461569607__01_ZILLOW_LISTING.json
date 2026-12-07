@@ -1,0 +1,105 @@
+{
+ "zpid": "461569607",
+ "palsId": "24001_TB8494918",
+ "id": "461569607",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/6daecb4dbc69f2d2e3301cc2859780cc-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/N-River-Rd-LOT-57-Alva-FL-33920/461569607_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,332,000",
+ "unformattedPrice": 1332000,
+ "address": "N RIVER RD LOT 57, ALVA, FL 33920",
+ "addressStreet": "N RIVER RD LOT 57",
+ "addressCity": "Alva",
+ "addressState": "FL",
+ "addressZipcode": "33920",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "baths": 0.0,
+ "lotAreaString": "111.55 acres",
+ "latLong": {
+  "latitude": 26.725529,
+  "longitude": -81.57981
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Formerly a citrus grove",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 461569607,
+   "streetAddress": "N RIVER RD LOT 57",
+   "zipcode": "33920",
+   "city": "Alva",
+   "state": "FL",
+   "latitude": 26.725529,
+   "longitude": -81.57981,
+   "price": 1332000.0,
+   "bathrooms": 0.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 93,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1332000.0,
+   "timeOnZillow": 8040151000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "unit": "Lot 57",
+   "lotAreaValue": 111.55,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/e39375731b4bce0deb161dcc85f92017-zillow_web_48_23.jpg",
+ "brokerName": "DALTON WADE INC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "6daecb4dbc69f2d2e3301cc2859780cc"
+   },
+   {
+    "photoKey": "450a71797e642e3ceb425d2721bc2eb0"
+   },
+   {
+    "photoKey": "ad4f25a9584456b42f5cc6955996337c"
+   },
+   {
+    "photoKey": "b7af9371981baa7ceaa5e1c2d9a6d390"
+   },
+   {
+    "photoKey": "0e38ec14e622258b90cd3b1348c323cf"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

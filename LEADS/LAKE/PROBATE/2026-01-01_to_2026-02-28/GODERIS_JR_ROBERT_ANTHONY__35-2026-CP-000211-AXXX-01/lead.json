@@ -1,0 +1,41 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-000211-AXXX-01",
+  "record_type": "WILL ON DEPOSIT",
+  "filed_date": "01/28/2026",
+  "subject_name": "GODERIS JR, ROBERT ANTHONY",
+  "date_of_death": "12/25/2025",
+  "petitioner_name": "",
+  "attorney": "",
+  "attorney_phone": "",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-01-01_to_2026-02-28\\GODERIS_JR_ROBERT_ANTHONY__35-2026-CP-000211-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; NO_DOCUMENTS_VIEWABLE; NO_ATTORNEY_LISTED",
+  "extra": "{\"sid\": \"VyomyU3YWk\", \"dockets\": 4, \"viewable\": 0, \"view_on_request\": [\"COVER LETTER DATED\", \"DEATH CERTIFICATE\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "0"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "GODERIS JR, ROBERT ANTHONY",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "06/07/1958"
+   }
+  ],
+  "decedent_address": ""
+ }
+}

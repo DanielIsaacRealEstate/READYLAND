@@ -1,0 +1,5 @@
+07:18:48   fetch error (TypeError, tier 1) Session.request() got an unexpected keyword argument 'tries' - retry in 4s
+07:18:52   fetch error (TypeError, tier 1) Session.request() got an unexpected keyword argument 'tries' - retry in 8s
+07:19:01   fetch error (TypeError, tier 1) Session.request() got an unexpected keyword argument 'tries' - retry in 12s
+07:19:13   fetch error (TypeError, tier 1) Session.request() got an unexpected keyword argument 'tries' - retry in 24s
+07:19:38 Lake portal check failed: could not load https://courtrecords.lakecountyclerk.org/ after 4 tries (Session.request() got an unexpected keyword argu

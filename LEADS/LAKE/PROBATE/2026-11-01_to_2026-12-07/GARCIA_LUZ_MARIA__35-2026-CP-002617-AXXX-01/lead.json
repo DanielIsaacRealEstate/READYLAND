@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002617-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/12/2026",
+  "subject_name": "GARCIA, LUZ MARIA",
+  "date_of_death": "06/08/2022",
+  "petitioner_name": "GARCIA, MARIO LUIS",
+  "attorney": "SHANAWANY ESQUIRE, HISHAM",
+  "attorney_phone": "3522054995",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\GARCIA_LUZ_MARIA__35-2026-CP-002617-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"vvgYMf4LqY\", \"dockets\": 17, \"viewable\": 1, \"view_on_request\": [\"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"PAID FUNERAL BILL\", \"NOTICE OF CONFIDENTIAL INFORMATION WITHIN COURT FILING\", \"DESIGNATION OF ELECTRONIC MAIL ADDRESS\", \"PETITION TO WAIVE PUBLICATION OF NOTICE TO CREDITORS\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"PAID $400.00 ON RECEIPT 3255164, FULLY PAID\", \"FORMAL NOTICE\", \"COVER LETTER DATED\", \"DEATH CERTIFICATE\", \"DEATH CERTIFICATE\", \"DEATH CERTIFICATE\", \"DEATH CERTIFICATE\", \"PROOF OF SERVICE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "GARCIA, MARIO LUIS (Petitioner)",
+  "property": "",
+  "phones": "3522054995",
+  "emails": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "GARCIA, LUZ MARIA",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "GARCIA, MARIO LUIS",
+    "role": "Petitioner",
+    "attorney": "SHANAWANY ESQUIRE, HISHAM",
+    "attorney_phone": "3522054995",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

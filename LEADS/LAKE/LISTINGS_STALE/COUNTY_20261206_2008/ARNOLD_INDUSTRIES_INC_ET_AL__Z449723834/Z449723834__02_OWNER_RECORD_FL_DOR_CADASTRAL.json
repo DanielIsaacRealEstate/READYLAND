@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.381884,
+ "lon": -81.708626,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "21-24-26-0004-000-02000",
+  "OWN_NAME": "ARNOLD INDUSTRIES INC  ET AL",
+  "OWN_ADDR1": "PO BOX 362",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "ORLANDO",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 32802,
+  "PHY_ADDR1": "S BOGGY MARSH RD",
+  "PHY_ZIPCD": 34711,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 2511562,
+  "JV": 275,
+  "LND_VAL": 275,
+  "DOR_UC": "093"
+ }
+}

@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,194424C3007460450,ACIELO INVESTMENTS LLC,10/19/2026,195000,1,195000.0,2026000282215,01,33990,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 22 BLK 746 PB 14 PG 4 LOTS 45 + 46,"491 W 29 PL, HIALEAH, FL, 33012"

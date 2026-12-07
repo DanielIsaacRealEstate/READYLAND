@@ -1,0 +1,47 @@
+{
+ "records": {
+  "26-CP-003250": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\AURELIA_CINTRON__26-CP-003250",
+   "complete": true,
+   "earlier": true,
+   "ts": "2026-12-06 22:28:46"
+  },
+  "26-CP-003234": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\THEODORE_MINASSIAN__26-CP-003234",
+   "complete": true,
+   "earlier": true,
+   "ts": "2026-12-06 22:28:46"
+  },
+  "26-CP-003238": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\RICHARD_J_STABILE__26-CP-003238",
+   "docs": 20,
+   "saved": 20,
+   "complete": true,
+   "ts": "2026-12-06 22:29:17"
+  },
+  "26-CP-003239": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\ANTHONY_F_RUBINSKI_JR__26-CP-003239",
+   "docs": 5,
+   "saved": 5,
+   "complete": true,
+   "ts": "2026-12-06 22:29:42"
+  },
+  "26-CP-003242": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\BRAD_ALAN_MCCORKLE__26-CP-003242",
+   "docs": 7,
+   "saved": 7,
+   "complete": true,
+   "ts": "2026-12-06 22:38:35"
+  },
+  "26-CP-003243": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\SHIRLEY_R_VALDEZ__26-CP-003243",
+   "docs": 13,
+   "saved": 13,
+   "complete": true,
+   "ts": "2026-12-06 22:39:06"
+  }
+ },
+ "meta": {
+  "total": 6
+ }
+}

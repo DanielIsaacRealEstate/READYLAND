@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,274427L107026014B,YETT 6 LLC,09/08/2026,21500,1,21500.0,2026000237396,01,33972,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 7 BLK 26 DB 254 PG 35 LOT 14 W 1/2,"10242 NW 47TH ST #31, SUNRISE, FL, 33351"

@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,284527L0040140020,B&B SOLUTION SERVICES LLC,09/18/2026,17000,1,17000.0,2026000248742,01,33974,LEHIGH ACRES,10650,0.2445,LEHIGH ACRES UNIT 4 BLK 14 PB 20 PG 58 LOT 2,"1041 GRAYSTONE AVE, LEHIGH ACRES, FL, 33974"

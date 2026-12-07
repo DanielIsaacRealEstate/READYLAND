@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002565-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/06/2026",
+  "subject_name": "TUCKER JR, GEORGE V",
+  "date_of_death": "08/03/2019",
+  "petitioner_name": "TUCKER, MARTHA S",
+  "attorney": "SMITH, MEREDITH PITTS",
+  "attorney_phone": "4078307220",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\TUCKER_JR_GEORGE_V__35-2026-CP-002565-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"KdydQTWQr1\", \"dockets\": 12, \"viewable\": 2, \"view_on_request\": [\"JOINDER, WAIVER AND CONSENT\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"PAID $400.00 ON RECEIPT 3252838, FULLY PAID\", \"NOTICE OF FILING -\", \"COVER LETTER DATED\", \"ORDER OF SUMMARY ADMINISTRATION BOOK 6848 PAGE 1089-1090\", \"PETITIONER: TUCKER, MARTHA S\", \"REPRESENTATIVE ATTORNEY: SMITH, MEREDITH PITTS\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"ERECORDED DOCUMENT - ORDER OF SUMMARY ADMINISTRATION BOOK 6848 PAGE 1089-1090\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "TUCKER, MARTHA S (Petitioner); TUCKER, KATHY (Interested party)",
+  "property": "",
+  "phones": "4078307220; 407-830-7220; 407-830-4391",
+  "emails": "meredith@copelandcovert.com",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "in this estate and their estimated values, together with those assets claimed to be exempt Exempt Assets: Estimated Value None. Non-Exempt Assets: 1/3 of the TRUIST bank account $9,886.67 x7133 to the Estate of GEORGE V. TUCKER, deceased",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "TUCKER JR, GEORGE V",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "03/17/1954"
+   },
+   {
+    "name": "TUCKER, MARTHA S",
+    "role": "Petitioner",
+    "attorney": "SMITH, MEREDITH PITTS",
+    "attorney_phone": "4078307220",
+    "dob": ""
+   },
+   {
+    "name": "TUCKER, KATHY",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "SMITH, MEREDITH PITTS",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

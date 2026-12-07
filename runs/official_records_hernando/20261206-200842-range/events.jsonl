@@ -1,0 +1,20 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "opening the county site", "ts": "20:08:45"}
+{"t": "progress", "done": 0, "total": 6, "msg": "12/01/2026 0882", "ts": "20:08:56"}
+{"t": "lead", "record_number": "0882", "subject": "UNKNOWN", "docs": "1", "ts": "20:09:09"}
+{"t": "progress", "done": 1, "total": 6, "msg": "", "ts": "20:09:10"}
+{"t": "progress", "done": 1, "total": 6, "msg": "12/01/2026 0883", "ts": "20:09:10"}
+{"t": "lead", "record_number": "0883", "subject": "UNKNOWN", "docs": "1", "ts": "20:09:15"}
+{"t": "progress", "done": 2, "total": 6, "msg": "", "ts": "20:09:15"}
+{"t": "progress", "done": 2, "total": 6, "msg": "12/01/2026 0885", "ts": "20:09:15"}
+{"t": "lead", "record_number": "0885", "subject": "UNKNOWN", "docs": "1", "ts": "20:09:20"}
+{"t": "progress", "done": 3, "total": 6, "msg": "", "ts": "20:09:20"}
+{"t": "progress", "done": 3, "total": 6, "msg": "12/01/2026 0886", "ts": "20:09:20"}
+{"t": "lead", "record_number": "0886", "subject": "UNKNOWN", "docs": "1", "ts": "20:09:27"}
+{"t": "progress", "done": 4, "total": 6, "msg": "", "ts": "20:09:27"}
+{"t": "progress", "done": 4, "total": 6, "msg": "12/01/2026 0888", "ts": "20:09:27"}
+{"t": "lead", "record_number": "0888", "subject": "UNKNOWN", "docs": "1", "ts": "20:09:33"}
+{"t": "progress", "done": 5, "total": 6, "msg": "", "ts": "20:09:33"}
+{"t": "progress", "done": 5, "total": 6, "msg": "12/01/2026 0890", "ts": "20:09:33"}
+{"t": "lead", "record_number": "0890", "subject": "UNKNOWN", "docs": "1", "ts": "20:09:41"}
+{"t": "progress", "done": 6, "total": 6, "msg": "", "ts": "20:09:41"}
+{"t": "done", "code": 0, "summary": "6 documents, 6 PDFs saved", "ts": "20:09:41"}

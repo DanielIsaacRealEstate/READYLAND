@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "464624466",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": " INDIAN FIELD KEY + ISLAND 1, BOKEELIA, FL 33922",
+  "petitioner_name": "",
+  "petitioner_address": "Development Realty, LLC",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": " INDIAN FIELD KEY + ISLAND 1, BOKEELIA, FL 33922 (73.97 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "1350000",
+  "flags": "STALE_111D; PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2033\\INDIAN_FIELD_KEY_ISLAND_1_BOKEELIA_FL_33922__464624466",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/Indian-Field-Ky-1-Bokeelia-FL-33922/464624466_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 73.97, \"days_on_market\": 111, \"opening_offer_50pct\": 675000, \"mls_id\": null, \"motivation_score\": 6.7, \"zip\": \"33922\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

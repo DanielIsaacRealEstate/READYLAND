@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002588-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION < $1000",
+  "filed_date": "11/09/2026",
+  "subject_name": "HUMPHREY, LINDA MARCIA",
+  "date_of_death": "01/01/2026",
+  "petitioner_name": "MONSEGLIO, HEATHER LAVELLE",
+  "attorney": "SWIGERT, BRETT L.",
+  "attorney_phone": "3523570770",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\HUMPHREY_LINDA_MARCIA__35-2026-CP-002588-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"x7vovT1njv\", \"dockets\": 25, \"viewable\": 3, \"view_on_request\": [\"AFFIDAVIT OF SURVIVING HEIRS\", \"DEATH CERTIFICATE\", \"FORMAL NOTICE\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\", \"CHECKLIST FOR DETERMINING HOMESTEAD STATUS\", \"PAID $235.00 ON RECEIPT 3253960, FULLY PAID\", \"NOTICE REGARDING ORIGINAL WILL\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\", \"STATEMENT OF CLAIM SENT\", \"ORDER DETERMINING HOMESTEAD - REAL PROPERTY BOOK 6852 PAGE 96-96\", \"ORDER OF SUMMARY ADMINISTRATION BOOK 6852 PAGE 98-98\", \"COVER LETTER DATED\", \"PETITIONER: MONSEGLIO, HEATHER LAVELLE\", \"REPRESENTATIVE ATTORNEY: SWIGERT, BRETT L.\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"ERECORDED DOCUMENT - ORDER DETERMINING HOMESTEAD - REAL PROPERTY BOOK 6852 PAGE 96-96\", \"ERECORDED DOCUMENT - ORDER OF SUMMARY ADMINISTRATION BOOK 6852 PAGE 98-98\", \"PROOF OF SERVICE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "MONSEGLIO, HEATHER LAVELLE (Petitioner); COMENITY CAPITAL BANK BEALLS FL, C/O DCM SERVICES (Interested party); FIRST NATIONAL BANK OF OMAHA JEEP DRIVEPLUS, C/O DCM SERVICES (Interested party)",
+  "property": "",
+  "phones": "3523570770",
+  "emails": "",
+  "docs": "3"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "HUMPHREY, LINDA MARCIA",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "03/10/1952"
+   },
+   {
+    "name": "MONSEGLIO, HEATHER LAVELLE",
+    "role": "Petitioner",
+    "attorney": "SWIGERT, BRETT L.",
+    "attorney_phone": "3523570770",
+    "dob": ""
+   },
+   {
+    "name": "COMENITY CAPITAL BANK BEALLS FL, C/O DCM SERVICES",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "FIRST NATIONAL BANK OF OMAHA JEEP DRIVEPLUS, C/O DCM SERVICES",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

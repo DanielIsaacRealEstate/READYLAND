@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,084424C1035550010,ABA AGAPE BEHAVIOR THERAPY LLC,09/24/2026,400000,1,400000.0,2026000255785,01,33909,CAPE CORAL,23348,0.536,CAPE CORAL UNIT 47 PT 3 BLK 3555 PB 28 PG 32 LOTS 1 + 21,"800 NE 44TH ST, CAPE CORAL, FL, 33909"

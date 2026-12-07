@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026075597",
+  "record_type": "LIS PENDENS1",
+  "filed_date": "11/03/2026",
+  "subject_name": "GIL HENRY FABIAN JIMENEZ",
+  "petitioner_name": "PENNYMAC LOAN SERVICES LLC; BOTERO YOLANDA MARIA YEPES; UNKNOWN SPOUSE; HOMEOWNERS ASSOCIATION OF AVALON VILLAGE INC",
+  "property": "L59 Blk19 Un SubVILLAGES AT AVALON PH 1 S T R",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\HERNANDO\\OFFICIAL_RECORDS\\2026-11-02_to_2026-11-03\\GIL_HENRY_FABIAN_JIMENEZ__2026075597",
+  "docs": "1",
+  "url": "https://or.hernandoclerk.com/LandmarkWeb/",
+  "extra": "{\"book\": \"4782\", \"page\": \"0370\", \"book_type\": \"OR\", \"case_number\": \"\", \"doc_id\": \"3536693\", \"grantors\": [\"PENNYMAC LOAN SERVICES LLC\"], \"grantees\": [\"GIL HENRY FABIAN JIMENEZ\", \"BOTERO YOLANDA MARIA YEPES\", \"UNKNOWN SPOUSE\", \"HOMEOWNERS ASSOCIATION OF AVALON VILLAGE INC\", \"UNITED STATES OF AMERICA\", \"UNKNOWN TENANT\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": 2, \"comments\": \"DocStampsTax Due, IntangibleTax Due\"}",
+  "county": "Hernando",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_hernando",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

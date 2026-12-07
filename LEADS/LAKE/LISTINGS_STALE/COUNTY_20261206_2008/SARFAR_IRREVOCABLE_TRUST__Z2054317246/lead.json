@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lake",
+  "state": "FL",
+  "source": "LISTINGS_STALE",
+  "record_number": "Z2054317246",
+  "record_type": "Stale land listing",
+  "subject_name": "SARFAR IRREVOCABLE TRUST",
+  "petitioner_name": "Tanya Pannett",
+  "petitioner_address": "OLYMPUS EXECUTIVE REALTY INC",
+  "attorney": "OLYMPUS EXECUTIVE REALTY INC",
+  "attorney_phone": "352-216-5704",
+  "property": "02-20-26-0500-000-06700; 3412 LAKE DIANE RD #67 LOT 67, Tavares, 32778",
+  "phones": "352-216-5704",
+  "emails": "",
+  "amount": "275000",
+  "flags": "LAND; TRUST; LISTED_1YR_PLUS",
+  "status": "FOR_SALE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\LISTINGS_STALE\\COUNTY_20261206_2008\\SARFAR_IRREVOCABLE_TRUST__Z2054317246",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/3412-Lake-Diane-Rd-67-Tavares-FL-32778/2054317246_zpid/",
+  "engine": "listings_stale",
+  "missing_docs": "",
+  "extra": "{\"days_on_market\": 1069, \"price_cuts\": 0, \"motivation_score\": 45.1, \"opening_offer_50pct\": 137500, \"flood_zone\": \"X\", \"list_to_just_value\": 1.2, \"owner_mailing\": \"11157 ROCKLEDGE VIEW DR, WEST PALM BEACH, FL, 33412\", \"acres\": 2.095}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

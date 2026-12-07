@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002633-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/13/2026",
+  "subject_name": "CREMEANS, GARY LEE",
+  "date_of_death": "09/21/2026",
+  "petitioner_name": "JOHNSON, ADRIANE",
+  "attorney": "SALINAS, KEVIN D, SALINAS, KEVIN D",
+  "attorney_phone": "3525612946, 3525612946",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\CREMEANS_GARY_LEE__35-2026-CP-002633-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"x7mRgS141W\", \"dockets\": 10, \"viewable\": 2, \"view_on_request\": [\"PAID FUNERAL BILL\", \"PAID $345.00 ON RECEIPT 3256015, FULLY PAID\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "JOHNSON, ADRIANE (Petitioner); MUCCIARONE, ALLISON (Petitioner); BANK OF AMERICA, N.A. (Interested party)",
+  "property": "",
+  "phones": "3525612946",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "JOHNSON, ADRIANE",
+    "role": "Petitioner",
+    "attorney": "SALINAS, KEVIN D",
+    "attorney_phone": "3525612946",
+    "dob": ""
+   },
+   {
+    "name": "MUCCIARONE, ALLISON",
+    "role": "Petitioner",
+    "attorney": "SALINAS, KEVIN D",
+    "attorney_phone": "3525612946",
+    "dob": ""
+   },
+   {
+    "name": "CREMEANS, GARY LEE",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "BANK OF AMERICA, N.A.",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

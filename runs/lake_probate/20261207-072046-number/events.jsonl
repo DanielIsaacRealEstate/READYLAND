@@ -1,0 +1,7 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "case number 35-2026-CP-002746-AXXX-01", "ts": "07:20:50"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002746-AXXX-01 WILLIAMS, ANNA LOIS", "ts": "07:20:51"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002746-AXXX-01: doc 1/2", "ts": "07:21:03"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002746-AXXX-01: doc 2/2", "ts": "07:21:07"}
+{"t": "lead", "record_number": "35-2026-CP-002746-AXXX-01", "subject": "WILLIAMS, ANNA LOIS", "docs": "2", "ts": "07:21:10"}
+{"t": "progress", "done": 1, "total": 1, "msg": "done", "ts": "07:21:10"}
+{"t": "done", "code": 0, "summary": "1 case(s) pulled now, 1 of 1 complete; 2 document(s) downloaded; 7 filing(s) are 'view on request' - flagged in the sheet, never requested", "ts": "07:21:10"}

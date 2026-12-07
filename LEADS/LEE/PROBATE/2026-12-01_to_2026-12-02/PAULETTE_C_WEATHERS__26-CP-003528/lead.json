@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "26-CP-003528",
+  "record_type": "Formal Administration",
+  "filed_date": "12/02/2026",
+  "subject_name": "Paulette C Weathers",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\PAULETTE_C_WEATHERS__26-CP-003528",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254227946\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "Paul Hetser; Cyndy Hetser",
+  "petitioner_address": "",
+  "attorney": "Michael Hill",
+  "attorney_phone": "239-334-1141",
+  "date_of_death": "",
+  "heirs": "Paul Hetser (Personal Representative & Beneficiary); Cyndy Hetser (Personal Representative & Beneficiary); Shriners Hospitals for Children (Beneficiary)",
+  "property": "",
+  "phones": "239-334-1141",
+  "emails": "",
+  "flags": "",
+  "docs": "10"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "Paulette Weathers",
+    "role": "Decedent",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "Paul Hetser",
+    "role": "Personal Representative & Beneficiary",
+    "attorney": "Michael Hill",
+    "attorney_phone": "239-334-1141",
+    "dob": ""
+   },
+   {
+    "name": "Cyndy Hetser",
+    "role": "Personal Representative & Beneficiary",
+    "attorney": "Michael Hill",
+    "attorney_phone": "239-334-1141",
+    "dob": ""
+   },
+   {
+    "name": "Shriners Hospitals for Children",
+    "role": "Beneficiary",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

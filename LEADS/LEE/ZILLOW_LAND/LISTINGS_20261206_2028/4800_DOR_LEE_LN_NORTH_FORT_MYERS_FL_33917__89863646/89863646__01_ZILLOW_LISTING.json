@@ -1,0 +1,126 @@
+{
+ "zpid": "89863646",
+ "palsId": "670004_226010154",
+ "id": "89863646",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/cefde13b8653ced8f4073027aa6ac809-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/4800-Dor-Lee-Ln-North-Fort-Myers-FL-33917/89863646_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$725,000",
+ "unformattedPrice": 725000,
+ "address": "4800 Dor Lee LN, NORTH FORT MYERS, FL 33917",
+ "addressStreet": "4800 Dor Lee LN",
+ "addressCity": "North Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33917",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "15.62 acres",
+ "latLong": {
+  "latitude": 26.70123,
+  "longitude": -81.87778
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Price cut: $50,000 (11/19)",
+ "contentType": "priceCut",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 89863646,
+   "streetAddress": "4800 Dor Lee LN",
+   "zipcode": "33917",
+   "city": "North Fort Myers",
+   "state": "FL",
+   "latitude": 26.70123,
+   "longitude": -81.87778,
+   "price": 725000.0,
+   "datePriceChanged": 1795075200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 274,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "zestimate": 234400,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$50,000 (Nov 19)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 725000.0,
+   "priceChange": -50000,
+   "timeOnZillow": 23756125000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 228201.0,
+   "lotAreaValue": 15.618,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "zestimate": 234400,
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Keller Williams Realty Naples",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "cefde13b8653ced8f4073027aa6ac809"
+   },
+   {
+    "photoKey": "56215475e1841caa993013545444024f"
+   },
+   {
+    "photoKey": "29d44935ce2488106e82daa22285b66c"
+   },
+   {
+    "photoKey": "adba0194fef38a449084441e3cfd370e"
+   },
+   {
+    "photoKey": "4d1d31416257f2eaee69c1abafd44720"
+   },
+   {
+    "photoKey": "1964f8603a960a6ec30afd5ed1e0e05b"
+   },
+   {
+    "photoKey": "fd0bf80cc369c35cbe3e4689ab39ed1b"
+   },
+   {
+    "photoKey": "5831e106383e1af972a1d94318e5dc4a"
+   },
+   {
+    "photoKey": "787dca9af31d81648a409180d87b7001"
+   },
+   {
+    "photoKey": "568075a8d71327880e9288a8911eb1d8"
+   },
+   {
+    "photoKey": "16ad42dfcd71f9af1d1ad85735c1dfad"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

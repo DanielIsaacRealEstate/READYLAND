@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,164427L209036024A,GREEN SUN HOMES LLC,11/02/2026,17000,1,17000.0,2026000291748,01,33972,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 9 BLK 36 PB 15 PG 18 LOT 24 E 1/2,"410 LEE BLVD, LEHIGH ACRES, FL, 33936"

@@ -1,0 +1,148 @@
+{
+ "zpid": "103269960",
+ "palsId": "32138004_2025022705",
+ "id": "103269960",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/00bc86737c4f13c04e110ef472c43f04-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/536-Evergreen-Rd-North-Fort-Myers-FL-33903/103269960_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$990,000",
+ "unformattedPrice": 990000,
+ "address": "536 Evergreen Rd, North Fort Myers, FL 33903",
+ "addressStreet": "536 Evergreen Rd",
+ "addressCity": "North Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33903",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "11.15 acres",
+ "latLong": {
+  "latitude": 26.675617,
+  "longitude": -81.90154
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Infill location",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103269960,
+   "streetAddress": "536 Evergreen Rd",
+   "zipcode": "33903",
+   "city": "North Fort Myers",
+   "state": "FL",
+   "latitude": 26.675617,
+   "longitude": -81.90154,
+   "price": 990000.0,
+   "datePriceChanged": 1787727600000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 366,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 990000.0,
+   "priceChange": -255000,
+   "timeOnZillow": 31696766000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 148871.0,
+   "lotAreaValue": 11.155,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Compass Florida LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "00bc86737c4f13c04e110ef472c43f04"
+   },
+   {
+    "photoKey": "54ce3158037ccc27005e0ff4b495d10f"
+   },
+   {
+    "photoKey": "84b900df3d3076e98af8a2a8000cfbd1"
+   },
+   {
+    "photoKey": "af7d906ea328238569f0a99be3b38f0c"
+   },
+   {
+    "photoKey": "e88e41da0740dc88cba5a3fec6bd99d9"
+   },
+   {
+    "photoKey": "8012fff81ec3d334bfbdd872ab596349"
+   },
+   {
+    "photoKey": "07784a3322ef7cddd523987e2d07c2af"
+   },
+   {
+    "photoKey": "46f3a4aa81aee1bc19c0597b07b3174e"
+   },
+   {
+    "photoKey": "456bf66aa19ab13215f30d871ad1c71d"
+   },
+   {
+    "photoKey": "2efa66cd3bae5a9d6013222a738c4606"
+   },
+   {
+    "photoKey": "3c060cc7f24d36c58a74510a6a8a2e0e"
+   },
+   {
+    "photoKey": "2271cc76e4b52c50687add76ecd5d8d3"
+   },
+   {
+    "photoKey": "fc67707216c62cc6209938ad632fa3df"
+   },
+   {
+    "photoKey": "248070677d4415e7081cbb74b853777e"
+   },
+   {
+    "photoKey": "5b59c4d918b1cf4b22d514c548be44e8"
+   },
+   {
+    "photoKey": "629e6b9c1fc42f94b18ab9c66ede0303"
+   },
+   {
+    "photoKey": "9454aa9da05fe88db59f0d796402a51a"
+   },
+   {
+    "photoKey": "bfe27a2175906ccc3e801d9e42066352"
+   },
+   {
+    "photoKey": "83936353de923defd2e2a05f35293f67"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

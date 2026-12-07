@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,124527L4170780020,HOME EQUITY OPTIONS LLC,10/30/2026,18431,1,18431.0,2026000290629,01,33974,LEHIGH ACRES,30000,0.6887,LEHIGH ACRES UNIT 17 BLK 78 PB 15 PG 239 LOTS 2 3 + 4,"10401 VENICE BLVD #283, LOS ANGELES, CA, 90034"

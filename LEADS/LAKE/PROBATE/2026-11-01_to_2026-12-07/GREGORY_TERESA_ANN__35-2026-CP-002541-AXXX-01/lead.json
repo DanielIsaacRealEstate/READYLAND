@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002541-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/03/2026",
+  "subject_name": "GREGORY, TERESA ANN",
+  "date_of_death": "11/21/2024",
+  "petitioner_name": "TAYLOR, ALYSE",
+  "attorney": "ROSENBERG, JOSHUA",
+  "attorney_phone": "3527223114",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\GREGORY_TERESA_ANN__35-2026-CP-002541-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"ZXD84U4gvp\", \"dockets\": 20, \"viewable\": 2, \"view_on_request\": [\"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"PAID FUNERAL BILL\", \"NOTICE REGARDING ORIGINAL WILL\", \"PAID $345.00 ON RECEIPT 3251528, FULLY PAID\", \"PETITION FOR ESTABLISHMENT AND PROBATE OF LOST OR DESTROYED WILL\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"FORMAL NOTICE\", \"JOINDER, WAIVER AND CONSENT\", \"COPY OF LAST WILL AND TESTAMENT\", \"PROOF OF SERVICE\", \"CHECKLIST FOR DETERMINING HOMESTEAD STATUS\", \"COVER LETTER DATED\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "TAYLOR, ALYSE (Petitioner); RAMSEY, KIMBERLY (Interested party); THE SHEILA THOMAS TRUST DATED FEBRUARY 24, 2016 (Interested party)",
+  "property": "",
+  "phones": "3527223114",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "GREGORY, TERESA ANN",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "06/25/1942"
+   },
+   {
+    "name": "TAYLOR, ALYSE",
+    "role": "Petitioner",
+    "attorney": "ROSENBERG, JOSHUA",
+    "attorney_phone": "3527223114",
+    "dob": ""
+   },
+   {
+    "name": "RAMSEY, KIMBERLY",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "THE SHEILA THOMAS TRUST DATED FEBRUARY 24, 2016",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

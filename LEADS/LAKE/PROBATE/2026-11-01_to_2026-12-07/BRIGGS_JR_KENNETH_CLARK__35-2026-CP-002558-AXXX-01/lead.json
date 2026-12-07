@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002558-AXXX-01",
+  "record_type": "NOTICE OF TRUST",
+  "filed_date": "11/05/2026",
+  "subject_name": "BRIGGS JR, KENNETH CLARK",
+  "date_of_death": "10/03/2026",
+  "petitioner_name": "",
+  "attorney": "",
+  "attorney_phone": "",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\BRIGGS_JR_KENNETH_CLARK__35-2026-CP-002558-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; NO_ATTORNEY_LISTED",
+  "extra": "{\"sid\": \"kJlMXiqoZZ\", \"dockets\": 10, \"viewable\": 4, \"view_on_request\": [\"COPY OF LAST WILL AND TESTAMENT\", \"PAID $41.00 ON RECEIPT 3252236, FULLY PAID\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"COVER LETTER DATED\", \"DEATH CERTIFICATE\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "BRIGGS, ANITA MARIE (Trustee)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "4"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "BRIGGS JR, KENNETH CLARK",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "07/21/1948"
+   },
+   {
+    "name": "BRIGGS, ANITA MARIE",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

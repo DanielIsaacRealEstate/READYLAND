@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002609-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/11/2026",
+  "subject_name": "FOX, BARI W",
+  "date_of_death": "10/05/2026",
+  "petitioner_name": "WADDELL, JOLEEN",
+  "attorney": "NORVELL, MICHAEL C",
+  "attorney_phone": "3523651400",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\FOX_BARI_W__35-2026-CP-002609-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"DdOYdi3xAx\", \"dockets\": 14, \"viewable\": 2, \"view_on_request\": [\"NOTICE REGARDING ORIGINAL WILL\", \"COPY OF LAST WILL AND TESTAMENT\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"WAIVER OF SERVICE OF NOTICE OF ADMINISTRATION\", \"WAIVER OF SERVICE OF NOTICE OF ADMINISTRATION\", \"NOTICE OF TRUST FILED\", \"PAID $400.00 ON RECEIPT 3254565, FULLY PAID\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "WADDELL, JOLEEN (Petitioner); WADDELL, JOLEEN (Trustee)",
+  "property": "",
+  "phones": "3523651400",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "FOX, BARI W",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "08/27/1946"
+   },
+   {
+    "name": "WADDELL, JOLEEN",
+    "role": "Petitioner",
+    "attorney": "NORVELL, MICHAEL C",
+    "attorney_phone": "3523651400",
+    "dob": ""
+   },
+   {
+    "name": "WADDELL, JOLEEN",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

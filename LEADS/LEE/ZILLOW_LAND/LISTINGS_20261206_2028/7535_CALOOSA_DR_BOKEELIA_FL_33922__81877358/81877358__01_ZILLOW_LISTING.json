@@ -1,0 +1,142 @@
+{
+ "zpid": "81877358",
+ "palsId": "32138004_2026022571",
+ "id": "81877358",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/6ab47cbcb12b33f2298e69ae260c5a1e-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/7535-Caloosa-Dr-Bokeelia-FL-33922/81877358_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,500,000",
+ "unformattedPrice": 1500000,
+ "address": "7535 Caloosa Dr, Bokeelia, FL 33922",
+ "addressStreet": "7535 Caloosa Dr",
+ "addressCity": "Bokeelia",
+ "addressState": "FL",
+ "addressZipcode": "33922",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "9.5 acres",
+ "latLong": {
+  "latitude": 26.663284,
+  "longitude": -82.14983
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "201 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 81877358,
+   "streetAddress": "7535 Caloosa Dr",
+   "zipcode": "33922",
+   "city": "Bokeelia",
+   "state": "FL",
+   "latitude": 26.663284,
+   "longitude": -82.14983,
+   "price": 1500000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 201,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1500000.0,
+   "timeOnZillow": 17425087000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 387639.0,
+   "lotAreaValue": 9.5,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Sea Glass Gulf Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "6ab47cbcb12b33f2298e69ae260c5a1e"
+   },
+   {
+    "photoKey": "4388e3047dcea4fbea267fa31da41d60"
+   },
+   {
+    "photoKey": "dd477d92f5c23bddf90aecbb35ed680e"
+   },
+   {
+    "photoKey": "53240c85dae354f3a3af18df18c44f3c"
+   },
+   {
+    "photoKey": "452a42cc26305457d180b0e1d50e5835"
+   },
+   {
+    "photoKey": "4923cc1bbed08e9b68f5154d4cfed387"
+   },
+   {
+    "photoKey": "b6c0ee1eb9a49d6ebe640db1a8f8d5bd"
+   },
+   {
+    "photoKey": "a7048d2df4ee0c09ca80b8a6eb3db353"
+   },
+   {
+    "photoKey": "bd5625dcf0eb8e1f670bdb132b00b3a6"
+   },
+   {
+    "photoKey": "6e71b80a8ff2009949d04ec0e184463b"
+   },
+   {
+    "photoKey": "5e503298ac0efc2639b184412f21d69b"
+   },
+   {
+    "photoKey": "dcc6f66d8112a7b75ab9c85809adadba"
+   },
+   {
+    "photoKey": "ac79b6998d82985f6bdebc03f72458bc"
+   },
+   {
+    "photoKey": "9af82541228f4ff6106f2136c0c4034d"
+   },
+   {
+    "photoKey": "e376e4bb39e0475b05f84c6536370eeb"
+   },
+   {
+    "photoKey": "e96ed3922bdeaec1ec4eec6a7e871902"
+   },
+   {
+    "photoKey": "b75cd6dc0b63cdac802c713475ca089b"
+   },
+   {
+    "photoKey": "29cf8ab8be63e18ded621161c9fe04c1"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

@@ -1,0 +1,100 @@
+{
+ "zpid": "463285059",
+ "palsId": "32138004_2026026605",
+ "id": "463285059",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/1f70552ec5443ecdb0de131552484fe6-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Access-Undetermined-41-Fort-Myers-FL-33905/463285059_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$6,750,000",
+ "unformattedPrice": 6750000,
+ "address": "Access Undetermined #41, Fort Myers, FL 33905",
+ "addressStreet": "Access Undetermined #41",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33905",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "11.68 acres",
+ "latLong": {
+  "latitude": 26.59827,
+  "longitude": -81.846306
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "172 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 463285059,
+   "streetAddress": "Access Undetermined #41",
+   "zipcode": "33905",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.59827,
+   "longitude": -81.846306,
+   "price": 6750000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 172,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 6750000.0,
+   "timeOnZillow": 14928651000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "unit": "# 41",
+   "lotAreaValue": 11.68,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "The Keyes Company",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "1f70552ec5443ecdb0de131552484fe6"
+   },
+   {
+    "photoKey": "becb7e5e185e365232c1144452200af2"
+   },
+   {
+    "photoKey": "6c349b8581d878e0316c23933969c58a"
+   },
+   {
+    "photoKey": "3c22fdcd63590e75cc84001e2770d44b"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

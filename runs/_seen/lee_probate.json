@@ -1,0 +1,100 @@
+{
+ "records": {
+  "LEE|26CP003527": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\PETER_JON_SECURE__26-CP-003527",
+   "complete": true,
+   "ts": "2026-12-06 20:56:16"
+  },
+  "LEE|26CP003528": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\PAULETTE_C_WEATHERS__26-CP-003528",
+   "complete": true,
+   "ts": "2026-12-06 20:56:52"
+  },
+  "LEE|26CP003529": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\MANUEL_R_ROMAN__26-CP-003529",
+   "complete": true,
+   "ts": "2026-12-06 21:20:36"
+  },
+  "LEE|26CP003531": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\JOHN_EDWARD_MAYR__26-CP-003531",
+   "complete": true,
+   "ts": "2026-12-06 21:20:45"
+  },
+  "LEE|26CP003532": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\LINDA_E_HALLIBURTON__26-CP-003532",
+   "complete": true,
+   "ts": "2026-12-06 21:21:03"
+  },
+  "LEE|26CP003533": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\MARY_NAN_ELLIS__26-CP-003533",
+   "complete": true,
+   "ts": "2026-12-06 21:21:11"
+  },
+  "LEE|26CP003250": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\AURELIA_CINTRON__26-CP-003250",
+   "complete": true,
+   "ts": "2026-12-06 22:08:21"
+  },
+  "LEE|26CP003234": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\THEODORE_MINASSIAN__26-CP-003234",
+   "complete": true,
+   "ts": "2026-12-06 22:08:45"
+  },
+  "LEE|26CP003501": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-11-01_to_2026-11-30\\DAVID_ALONZO_SIMS__26-CP-003501",
+   "complete": true,
+   "ts": "2026-12-06 22:11:42"
+  },
+  "LEE|26CP003504": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-11-01_to_2026-11-30\\BARRY_LEE_LAMONDS__26-CP-003504",
+   "complete": true,
+   "ts": "2026-12-06 22:12:02"
+  },
+  "LEE|26CP003238": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\RICHARD_J_STABILE__26-CP-003238",
+   "complete": true,
+   "ts": "2026-12-06 22:29:17"
+  },
+  "LEE|26CP003239": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\ANTHONY_F_RUBINSKI_JR__26-CP-003239",
+   "complete": true,
+   "ts": "2026-12-06 22:29:42"
+  },
+  "LEE|26CP003242": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\BRAD_ALAN_MCCORKLE__26-CP-003242",
+   "complete": true,
+   "ts": "2026-12-06 22:38:35"
+  },
+  "LEE|26CP003243": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\SHIRLEY_R_VALDEZ__26-CP-003243",
+   "complete": true,
+   "ts": "2026-12-06 22:39:06"
+  },
+  "LEE|26CP003505": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-11-01_to_2026-11-30\\FLORENCE_R_DENNIS__26-CP-003505",
+   "complete": true,
+   "ts": "2026-12-06 22:43:42"
+  },
+  "LEE|26CP003506": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-11-01_to_2026-11-30\\WILLIAM_H_POTTER_JR__26-CP-003506",
+   "complete": true,
+   "ts": "2026-12-06 22:48:20"
+  },
+  "LEE|26CP003509": {
+   "folder": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-11-01_to_2026-11-30\\WILLIAM_M_BOBO__26-CP-003509",
+   "complete": true,
+   "ts": "2026-12-06 22:48:29"
+  }
+ },
+ "meta": {
+  "last_success_to": "12/02/2026",
+  "last_success_inputs": {
+   "types": [
+    "Probate (all kinds)"
+   ],
+   "date_from": "12/01/2026",
+   "date_to": "12/02/2026",
+   "status": "FILED only"
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "job_id": "20261207-100541-list",
+ "engine": "tax_delinquent_lake",
+ "mode": "list",
+ "inputs": {
+  "parcel_ids": [
+   "09-18-29-0003-000-03600"
+  ]
+ },
+ "name_variants": [],
+ "name_variants_struct": [],
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\tax_delinquent_lake\\20261207-100541-list",
+ "run_label": "LIST_20261207_1005",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\TAX_DELINQUENT\\LIST_20261207_1005",
+ "master_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\MASTER_LEADS.xlsx",
+ "creds_name": null,
+ "profile_dir": "C:\\Users\\Owner\\AppData\\Local\\READYLAND\\profiles\\tax_delinquent",
+ "proxy": null,
+ "show_browser": false,
+ "limit": 1,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "tax_delinquent_lake",
+  "name": "Lake County - Tax delinquent real estate (county-taxes.net)",
+  "module": "tax_delinquent",
+  "county": "Lake",
+  "state": "FL",
+  "source": "TAX_DELINQUENT",
+  "portal": "https://lake.county-taxes.com",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": null,
+  "browser_profile": "tax_delinquent",
+  "requires": [
+   "scrapling",
+   "requests",
+   "openpyxl"
+  ],
+  "modes": [
+   {
+    "id": "list",
+    "label": "Parcel list (check these parcel IDs live)",
+    "inputs": [
+     {
+      "key": "parcel_ids",
+      "label": "Parcel IDs, comma separated (0322250600-000-12100)",
+      "type": "list"
+     }
+    ]
+   },
+   {
+    "id": "sweep",
+    "label": "Delinquent sweep - vacant land from the tax roll",
+    "inputs": [
+     {
+      "key": "max_parcels",
+      "label": "How many parcels to check (biggest value first)",
+      "type": "int",
+      "default": 50
+     },
+     {
+      "key": "min_value",
+      "label": "Minimum just value ($)",
+      "type": "int",
+      "default": 0
+     }
+    ]
+   }
+  ],
+  "show_browser_default": false,
+  "notes": "Live county-taxes.net pull. Cloudflare Turnstile is solved with Scrapling + a dedicated persistent profile. Per parcel: owner, mailing address, parcel, years unpaid, total due today, bill history, tax-deed application (lake.realtdm.com), bill PDFs. Flags: 2+_YEARS_UNPAID, TAX_DEED_APPLICATION_FILED, TAX_DEED_SALE_DATE_SET, LONG_PAYER_STOPPED."
+ },
+ "created": "2026-12-07 10:05:41"
+}

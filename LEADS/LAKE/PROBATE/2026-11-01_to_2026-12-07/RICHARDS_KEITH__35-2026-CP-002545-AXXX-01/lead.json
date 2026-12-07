@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002545-AXXX-01",
+  "record_type": "NOTICE OF TRUST",
+  "filed_date": "11/04/2026",
+  "subject_name": "RICHARDS, KEITH",
+  "date_of_death": "09/06/2026",
+  "petitioner_name": "",
+  "attorney": "",
+  "attorney_phone": "",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\RICHARDS_KEITH__35-2026-CP-002545-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; NO_ATTORNEY_LISTED",
+  "extra": "{\"sid\": \"Lney8CDd9X\", \"dockets\": 5, \"viewable\": 1, \"view_on_request\": [\"DEATH CERTIFICATE\", \"PAID $41.00 ON RECEIPT 3251911, FULLY PAID\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"COPY OF LAST WILL AND TESTAMENT\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "RICHARDS DIXON, ALLYSON E. (Trustee)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "RICHARDS, KEITH",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "09/26/1942"
+   },
+   {
+    "name": "HORTON, MICHAEL G.",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "RICHARDS DIXON, ALLYSON E.",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

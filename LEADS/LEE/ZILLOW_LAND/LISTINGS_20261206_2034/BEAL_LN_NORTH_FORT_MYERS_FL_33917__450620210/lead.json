@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "450620210",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "Beal Ln, North Fort Myers, FL 33917",
+  "petitioner_name": "",
+  "petitioner_address": "Anchored Realty Of SWFL LLC",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "Beal Ln, North Fort Myers, FL 33917 (19.575 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "700000",
+  "flags": "STALE_681D; PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2034\\BEAL_LN_NORTH_FORT_MYERS_FL_33917__450620210",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/Beal-Ln-North-Fort-Myers-FL-33917/450620210_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 19.575, \"days_on_market\": 681, \"opening_offer_50pct\": 350000, \"mls_id\": null, \"motivation_score\": 13.0, \"zip\": \"33917\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

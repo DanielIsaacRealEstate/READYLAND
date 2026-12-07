@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002601-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION < $1000",
+  "filed_date": "11/11/2026",
+  "subject_name": "FIGUEROA-MARQUEZ, JOSEPHINE",
+  "date_of_death": "08/03/2025",
+  "petitioner_name": "RIVERA FIGUEROA, JOSE GUILLERMO",
+  "attorney": "NICOLETTI, ALFRED V",
+  "attorney_phone": "9049990053",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\FIGUEROA_MARQUEZ_JOSEPHINE__35-2026-CP-002601-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; HOMESTEAD_MENTIONED; REAL_PROPERTY; LAND_WORDS:acres,lot 14; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"5deZkcp2b7\", \"dockets\": 14, \"viewable\": 2, \"view_on_request\": [\"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"PETITION FOR\", \"JOINDER, WAIVER AND CONSENT\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"DESIGNATION OF ELECTRONIC MAIL ADDRESS\", \"PAID $235.00 ON RECEIPT 3254519, FULLY PAID\", \"COVER LETTER DATED\", \"DEATH CERTIFICATE\", \"NOTICE REGARDING ORIGINAL WILL\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\", \"COVER LETTER DATED\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "RIVERA FIGUEROA, JOSE GUILLERMO (Petitioner)",
+  "property": "2200 Merry Rd., Tavares, FL 32778; 27-19-26-0075-000-01400",
+  "phones": "9049990053; 904-999-0053",
+  "emails": "al@alnicoletti.com; riley@alnicoletti.com; christina@alncicoletti.com",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "in this Estate and their estimated values, together with those assets claimed to be exempt: ASSETS ESTIMATED VALUE INCORPORATED .26 ACRES Homestead Property Address: 2200 Merry Rd., Tavares, FL 32778 Legal Description: Lot 14, CHELSEA OAKS, a subdivision EXEMPT according to the plat thereof recorded in Plat Book 53, Page(s) 89 through 91, inclusive, of the Public Records of Lake County, Florida. Parcel ID: 27-19-26-0075-000-01400",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "FIGUEROA-MARQUEZ, JOSEPHINE",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "09/26/1946"
+   },
+   {
+    "name": "RIVERA FIGUEROA, JOSE GUILLERMO",
+    "role": "Petitioner",
+    "attorney": "NICOLETTI, ALFRED V",
+    "attorney_phone": "9049990053",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

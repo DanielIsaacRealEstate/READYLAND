@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.715918,
+ "lon": -81.90638,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "27-20-24-0105-000-05600",
+  "OWN_NAME": "TANG CHARLIE & VAN C",
+  "OWN_ADDR1": "1548 HUNTERS MILL PL",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "OVIEDO",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 32765,
+  "PHY_ADDR1": "3106 BRIGHT LAKE CIR",
+  "PHY_ZIPCD": 34736,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 1125408,
+  "JV": 356271,
+  "LND_VAL": 356271,
+  "DOR_UC": "000"
+ }
+}

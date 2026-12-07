@@ -1,0 +1,6 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "21:11:11"}
+{"t": "progress", "done": 0, "total": 0, "msg": "searching probate filed 12/01/2026..12/02/2026", "ts": "21:11:18"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003527 Peter Jon Secure", "ts": "21:14:41"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528 Paulette C Weathers", "ts": "21:14:41"}
+{"t": "progress", "done": 2, "total": 2, "msg": "done", "ts": "21:14:41"}
+{"t": "done", "code": 0, "summary": "2 case(s) pulled with all documents", "ts": "21:14:41"}

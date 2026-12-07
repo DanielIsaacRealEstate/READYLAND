@@ -1,0 +1,154 @@
+{
+ "job_id": "20261206-203215-listings",
+ "engine": "zillow_land",
+ "mode": "listings",
+ "inputs": {
+  "state": "FL",
+  "counties": [
+   "Narnia"
+  ],
+  "max_details": 0,
+  "min_dom": "",
+  "min_acres": "",
+  "min_price": "",
+  "max_price": "",
+  "folders_all": ""
+ },
+ "name_variants": [],
+ "name_variants_struct": [],
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\zillow_land\\20261206-203215-listings",
+ "run_label": "LISTINGS_20261206_2032",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2032",
+ "master_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\MASTER_LEADS.xlsx",
+ "creds_name": null,
+ "profile_dir": "C:\\Users\\Owner\\AppData\\Local\\READYLAND\\profiles\\zillow_land",
+ "proxy": null,
+ "show_browser": false,
+ "limit": 0,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "zillow_land",
+  "name": "Zillow LAND listings & sold comps (stale / price-cut / FSBO / sold) - any county",
+  "module": "other",
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "portal": "https://www.zillow.com",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": null,
+  "creds_fields": [],
+  "browser_profile": "zillow_land",
+  "requires": [
+   "scrapling",
+   "curl_cffi",
+   "openpyxl"
+  ],
+  "modes": [
+   {
+    "id": "listings",
+    "label": "For-sale land: stale / price-cut / FSBO + listing agent phone",
+    "inputs": [
+     {
+      "key": "state",
+      "label": "State (2 letters)",
+      "type": "text",
+      "default": "FL",
+      "optional": true
+     },
+     {
+      "key": "counties",
+      "label": "Counties, comma separated (e.g. Lee, Lake)",
+      "type": "list"
+     },
+     {
+      "key": "min_dom",
+      "label": "Stale = days on Zillow at least",
+      "type": "int",
+      "default": 90,
+      "optional": true
+     },
+     {
+      "key": "min_acres",
+      "label": "Min acres (0 = all lots)",
+      "type": "text",
+      "default": "0",
+      "optional": true
+     },
+     {
+      "key": "min_price",
+      "label": "Min list price (0 = no limit; $60000 skips junk lots)",
+      "type": "int",
+      "default": 0,
+      "optional": true
+     },
+     {
+      "key": "max_price",
+      "label": "Max list price (0 = no limit)",
+      "type": "int",
+      "default": 0,
+      "optional": true
+     },
+     {
+      "key": "max_details",
+      "label": "Open at most N listing pages for agent phone (0 = none)",
+      "type": "int",
+      "default": 150,
+      "optional": true
+     },
+     {
+      "key": "folders_all",
+      "label": "Make a folder for EVERY listing, not only motivated",
+      "type": "bool",
+      "default": false,
+      "optional": true
+     }
+    ]
+   },
+   {
+    "id": "sold",
+    "label": "SOLD land comps (price, acres, $/acre) for offers",
+    "inputs": [
+     {
+      "key": "state",
+      "label": "State (2 letters)",
+      "type": "text",
+      "default": "FL",
+      "optional": true
+     },
+     {
+      "key": "counties",
+      "label": "Counties, comma separated",
+      "type": "list"
+     },
+     {
+      "key": "days",
+      "label": "Sold in the last N days (30 / 90 / 180 / 365)",
+      "type": "int",
+      "default": 90,
+      "optional": true
+     },
+     {
+      "key": "min_acres",
+      "label": "Min acres (0 = all lots)",
+      "type": "text",
+      "default": "0",
+      "optional": true
+     },
+     {
+      "key": "max_price",
+      "label": "Max sold price (0 = no limit)",
+      "type": "int",
+      "default": 0,
+      "optional": true
+     }
+    ]
+   }
+  ]
+ },
+ "created": "2026-12-06 20:32:15"
+}

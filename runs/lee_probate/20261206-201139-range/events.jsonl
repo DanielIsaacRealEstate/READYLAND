@@ -1,0 +1,22 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "20:11:53"}
+{"t": "progress", "done": 0, "total": 0, "msg": "searching probate filed 12/01/2026..12/02/2026", "ts": "20:55:12"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003527 Peter Jon Secure", "ts": "20:56:00"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003527: doc 1/4", "ts": "20:56:04"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003527: doc 2/4", "ts": "20:56:06"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003527: doc 3/4", "ts": "20:56:10"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003527: doc 4/4", "ts": "20:56:16"}
+{"t": "lead", "record_number": "26-CP-003527", "subject": "Peter Jon Secure", "docs": "4", "ts": "20:56:24"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528 Paulette C Weathers", "ts": "20:56:25"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 1/10", "ts": "20:56:34"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 2/10", "ts": "20:56:36"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 3/10", "ts": "20:56:37"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 4/10", "ts": "20:56:39"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 5/10", "ts": "20:56:41"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 6/10", "ts": "20:56:44"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 7/10", "ts": "20:56:46"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 8/10", "ts": "20:56:48"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 9/10", "ts": "20:56:50"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003528: doc 10/10", "ts": "20:56:52"}
+{"t": "lead", "record_number": "26-CP-003528", "subject": "Paulette C Weathers", "docs": "10", "ts": "20:56:55"}
+{"t": "progress", "done": 2, "total": 2, "msg": "done", "ts": "20:56:56"}
+{"t": "done", "code": 0, "summary": "2 case(s) pulled with all documents", "ts": "20:56:56"}

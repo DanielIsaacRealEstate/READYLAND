@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026141220",
+  "record_type": "TAX DEED",
+  "filed_date": "11/17/2026",
+  "subject_name": "BEARD VENTURE GROUP LLC",
+  "petitioner_name": "LAKE COUNTY CLERK OF THE COURT",
+  "property": "LTS 40-43 BLK N OCALA FOREST CAMPSITES #3",
+  "amount": "40100.0",
+  "flags": "TAX_DEED; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\OFFICIAL_RECORDS\\2026-11-07_to_2026-12-07\\BEARD_VENTURE_GROUP_LLC__2026141220",
+  "docs": "1",
+  "url": "https://officialrecords.lakecountyclerk.org/Details/Index/9400864",
+  "extra": "{\"book\": \"6848\", \"page\": \"2407\", \"book_type\": \"O\", \"case_number\": \"\", \"doc_id\": \"9400864\", \"grantors\": [\"LAKE COUNTY CLERK OF THE COURT\"], \"grantees\": [\"BEARD VENTURE GROUP LLC\"], \"group\": \"Tax deeds\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_lake",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

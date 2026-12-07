@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.987501,
+ "lon": -81.51389,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "28-17-28-0100-00K-01000",
+  "OWN_NAME": "STILLING GERALD A &",
+  "OWN_ADDR1": "279 RIVER RD",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "OAK HILL",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 32759,
+  "PHY_ADDR1": "GRACIE DR",
+  "PHY_ZIPCD": 32767,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 67090,
+  "JV": 37584,
+  "LND_VAL": 37584,
+  "DOR_UC": "000"
+ }
+}

@@ -1,0 +1,5 @@
+{"t": "progress", "done": 1, "total": 2, "msg": "17-20-24-0003-000-01700", "ts": "10:01:06"}
+{"t": "lead", "record_number": "1720240003-000-01700", "subject": "VILLAGES DEVELOPMENT COMPANY LLC", "docs": "0", "ts": "10:02:08"}
+{"t": "progress", "done": 2, "total": 2, "msg": "01-24-26-0003-000-00600", "ts": "10:02:10"}
+{"t": "lead", "record_number": "0124260003-000-00600", "subject": "GT HOMES WELLNESS WAY II LP", "docs": "0", "ts": "10:02:23"}
+{"t": "done", "code": 0, "summary": "Lake: 2 lead(s), 0 PDF(s) from 2 parcel(s)", "ts": "10:02:28"}

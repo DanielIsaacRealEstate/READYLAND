@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,034526L1050360170,AP & GG INVESTMENTS LLC,10/05/2026,30000,1,30000.0,2026000267566,01,33976,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 5 BLK 36 PB 15 PG 95 LOT 17,"70 E 61ST ST, HIALEAH, FL, 33013"

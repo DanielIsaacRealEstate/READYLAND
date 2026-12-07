@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002628-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/13/2026",
+  "subject_name": "RODRIGUEZ, RAUL F",
+  "date_of_death": "11/22/2025",
+  "petitioner_name": "ESCALANTE, MIRIAM PENA",
+  "attorney": "BRADFORD, BRETT T",
+  "attorney_phone": "",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\RODRIGUEZ_RAUL_F__35-2026-CP-002628-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"3wAp9f4xPA\", \"dockets\": 13, \"viewable\": 2, \"view_on_request\": [\"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"NOTICE OF CONFIDENTIAL INFORMATION WITHIN COURT FILING\", \"CONSENT AND WAIVER\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"PAID $400.00 ON RECEIPT 3255981, FULLY PAID\", \"NOTICE REGARDING ORIGINAL WILL\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "ESCALANTE, MIRIAM PENA (Petitioner); PARAGON EMERGENCY SERVICES, LLC, C/O DCM SERVICES LLC (Interested party)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "RODRIGUEZ, RAUL F",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "03/06/1962"
+   },
+   {
+    "name": "BRADFORD, BRETT T",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "ESCALANTE, MIRIAM PENA",
+    "role": "Petitioner",
+    "attorney": "BRADFORD, BRETT T",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "PARAGON EMERGENCY SERVICES, LLC, C/O DCM SERVICES LLC",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

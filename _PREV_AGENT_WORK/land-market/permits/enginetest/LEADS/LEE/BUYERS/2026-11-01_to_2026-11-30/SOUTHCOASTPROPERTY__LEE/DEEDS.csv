@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,114426L3111130110,SOUTH COAST PROPERTY INVESTMEN,09/30/2026,16000,1,16000.0,2026000263124,01,33971,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 11 BLK 113 PB 15 PG 60 LOT 11 LESS SUBSURFACE RIGHTS ASSESSED ,"1508 SW 105TH AVE, PEMBROKE PINES, FL, 33025"

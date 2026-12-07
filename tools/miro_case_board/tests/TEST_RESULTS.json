@@ -1,0 +1,260 @@
+{
+ "when": "2026-12-06 21:07",
+ "results": [
+  {
+   "test": "T1 first build exits 0",
+   "pass": true,
+   "detail": ";20m\u2502\u001b[0m\n  \u001b[38;2;190;150;20m\u2502 \u001b[38;2;130;130;130mStrings     \u001b[1;38;2;240;240;240m15 new connectors                                      \u001b[38;2;190;150;20m\u2502\u001b[0m\n  \u001b[38;2;190;150;20m\u2570\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\u001b[0m\n  \u001b[38;2;130;130;130mBoard link:\u001b[0m\n  \u001b[3"
+  },
+  {
+   "test": "T1 exactly one frame; every shape is inside it; connectors attached",
+   "pass": true,
+   "detail": "frames=1 shapes=70 conns=15"
+  },
+  {
+   "test": "T1 frame title has subject + case #",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 summary/contacts parsed onto the board",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 PR who is also a daughter = one merged person card",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 predeceased son is grey DECEASED",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 missing heir placeholder is red + circled",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 one pinned card per document with its local path",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 every document is wired to a person",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 8 red flags + liens + offer + timeline present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 token not in output or logs",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 memory saved (state + lead folder + .url shortcut)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T1 MASTER_LEADS: miro_board hyperlink on the right row; notes untouched",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T2 re-run: no duplicates and ZERO write calls",
+   "pass": true,
+   "detail": "[]"
+  },
+  {
+   "test": "T3 a new document adds exactly one document card (+ its string, + its timeline node); no duplicate frame",
+   "pass": true,
+   "detail": "items +5"
+  },
+  {
+   "test": "T4 text you edited is never overwritten",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T4 STATUS: SIGNED -> green; UNSIGNED -> yellow; MISSING -> red",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T4 red circle follows the status (one dropped, one added)",
+   "pass": true,
+   "detail": "1 -> 1"
+  },
+  {
+   "test": "T5 a card you deleted stays deleted",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T5 a card you moved stays where you put it",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T5 --restore brings the deleted card back (no second frame)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T7 frame deleted in Miro -> rebuilt once, with a note",
+   "pass": true,
+   "detail": "k:\u001b[0m\n  \u001b[38;2;80;200;230mhttps://miro.com/app/board/uXjVTESTBOARD=/?moveToWidget=3458764000000001094\u001b[0m\n  \u001b[38;2;255;215;90mnote: The old frame was deleted in Miro - building a fresh one.\u001b[0m\n\n  \u001b[1;38;2;60;220;120mSpreadsheet: wrote 1 Miro link(s) into MASTER_LEADS.xlsx (column miro_board).\u001b[0m\n"
+  },
+  {
+   "test": "T8a state file lost -> recovered from lead folder, no duplicates",
+   "pass": true,
+   "detail": "108->108"
+  },
+  {
+   "test": "T8b both memories lost -> frame found by title, nothing duplicated, user told",
+   "pass": true,
+   "detail": " \u001b[38;2;255;215;90mnote: Found this deal's existing frame by its title (local memory was lost). I did NOT rebuild it, to avoid duplicates. Delete that frame in Miro and run again to rebuild.\u001b[0m\n\n  \u001b[1;38;2;60;220;120mSpreadsheet: wrote 1 Miro link(s) into MASTER_LEADS.xlsx (column miro_board).\u001b[0m\n"
+  },
+  {
+   "test": "T9 survives 429 + 500/503 + dropped connections and completes",
+   "pass": true,
+   "detail": "code=0 shapes=62"
+  },
+  {
+   "test": "T9 a refused frame create is retried and succeeds",
+   "pass": true,
+   "detail": "TESTBOARD=/?moveToWidget=3458764000000001260\u001b[0m\n  \u001b[38;2;255;215;90mnote: no LEAD_SUMMARY.md (older folder) - using filenames and the master sheet only\u001b[0m\n\n  \u001b[38;2;255;215;90mSpreadsheet: MASTER_LEADS.xlsx not found at C:\\Users\\Owner\\AppData\\Local\\Temp\\cbtest_yhpd5c2u\\LEADS\\MASTER_LEADS.xlsx\u001b[0m\n"
+  },
+  {
+   "test": "T9 --dry-run draws an SVG preview and makes no Miro call",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T10 wrong token -> exit 2, plain advice, nothing built",
+   "pass": true,
+   "detail": "code=2"
+  },
+  {
+   "test": "T10 wrong board -> exit 3",
+   "pass": true,
+   "detail": "code=3 ;2;255;215;0m[1/1]  AUTH__26-CP-000113\u001b[0m\n\n  \u001b[1;38;2;255;90;90mMiro problem: Not found (404): /v2/boards/uXjVNOSUCHBOARD%3D/frames {\"type\": \"error\", \"code\": \"404\", \"message\": \"board not found\"}\u001b[0m\n"
+  },
+  {
+   "test": "T10 no token -> preview drawn, exit 2, points to README",
+   "pass": true,
+   "detail": "code=2"
+  },
+  {
+   "test": "T11 empty folder still builds a placeholder board",
+   "pass": true,
+   "detail": "code=0"
+  },
+  {
+   "test": "T11 missing folder -> exit 8, plain message",
+   "pass": true,
+   "detail": "code=8"
+  },
+  {
+   "test": "T11 corrupt LEAD_SUMMARY / CONTACTS / lead.json / CASE_BOARD.json never crash it",
+   "pass": true,
+   "detail": "code=4   \u001b[1;38;2;255;215;0m[1/1]  JUNK__26-CP-000201\u001b[0m\n\n  \u001b[1;38;2;255;90;90mUnexpected problem on this lead (skipped): 'int' object is not iterable\u001b[0m\n  \u001b[38;2;130;130;130mDetails are in logs\\ - the other leads are not affected.\u001b[0m\n"
+  },
+  {
+   "test": "T14 apostrophes, & < > in names are escaped; spouse becomes the spouse card",
+   "pass": true,
+   "detail": "code=0"
+  },
+  {
+   "test": "T15 40 docs / 9 heirs / 30 contacts builds; every card inside the frame",
+   "pass": true,
+   "detail": "code=0 h=6088"
+  },
+  {
+   "test": "T16 CASE_BOARD.json fills parcel, offer, lien, timeline, heirs (+ circle for MISSING)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T12 two leads linked; the lead with no row is reported, not invented",
+   "pass": true,
+   "detail": "0mnote: no LEAD_SUMMARY.md (older folder) - using filenames and the master sheet only\u001b[0m\n\n  \u001b[1;38;2;60;220;120mSpreadsheet: wrote 2 Miro link(s) into MASTER_LEADS.xlsx (column miro_board).\u001b[0m\n  \u001b[38;2;255;215;90mSpreadsheet: 1 lead(s) have no row in the sheet (links kept in the lead folders)\u001b[0m\n"
+  },
+  {
+   "test": "T12 sheet backup kept",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "T12 sheet open in Excel -> exit 0, link queued, board still built",
+   "pass": true,
+   "detail": "jVTESTBOARD=/?moveToWidget=3458764000000001779\u001b[0m\n  \u001b[38;2;255;215;90mnote: no LEAD_SUMMARY.md (older folder) - using filenames and the master sheet only\u001b[0m\n\n  \u001b[38;2;255;215;90mSpreadsheet: Excel has the sheet open - link queued, it is written next time the sheet is closed and this tool runs\u001b[0m\n"
+  },
+  {
+   "test": "T12 next run after Excel closes merges the queued link",
+   "pass": true,
+   "detail": "  \u001b[1;38;2;60;220;120mSpreadsheet: merged 1 queued Miro link(s).\u001b[0m\n  \u001b[1;38;2;60;220;120mConnected.  Board: TEST BOARD\u001b[0m\n"
+  },
+  {
+   "test": "T13 second window -> ALREADY RUNNING, exit 1",
+   "pass": true,
+   "detail": "1"
+  },
+  {
+   "test": "T13 stale lock from a crashed run is ignored",
+   "pass": true,
+   "detail": "  \u001b[1;38;2;60;220;120mConnected.  Board: TEST BOARD\u001b[0m\n"
+  },
+  {
+   "test": "MENU 1 -> list -> pick 1 -> board built -> quit",
+   "pass": true,
+   "detail": "m\n  \u001b[1;38;2;240;240;240m6  Preview only (draw an SVG, no Miro, no token needed)\u001b[0m\n  \u001b[1;38;2;240;240;240mR  Restore cards I deleted on the board (next build)\u001b[0m\n  \u001b[1;38;2;240;240;240mQ  Quit\u001b[0m\n  \u001b[38;2;130;130;130m\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u001b[0m\n  > "
+  },
+  {
+   "test": "--update-all re-syncs known boards, no duplicates",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL JORGE_MANUEL_PADRON_PORTIER (15 PDFs): builds, a card per PDF",
+   "pass": true,
+   "detail": "code=0 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\u001b[0m\n  \u001b[38;2;130;130;130mBoard link:\u001b[0m\n  \u001b[38;2;80;200;230mhttps://miro.com/app/board/uXjVTESTBOARD=/?moveToWidget=3458764000000002099\u001b[0m\n\n  \u001b[38;2;255;215;90mSpreadsheet: MASTER_LEADS.xlsx not found at C:\\Users\\Owner\\AppData\\Local\\Temp\\cbtest_73am42sy\\LEADS\\MASTER_LEADS.xl"
+  },
+  {
+   "test": "REAL ANTONIO_HERNANDEZ_RODRIGUEZ (9 PDFs): builds, a card per PDF",
+   "pass": true,
+   "detail": "code=0 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\u001b[0m\n  \u001b[38;2;130;130;130mBoard link:\u001b[0m\n  \u001b[38;2;80;200;230mhttps://miro.com/app/board/uXjVTESTBOARD=/?moveToWidget=3458764000000002204\u001b[0m\n\n  \u001b[38;2;255;215;90mSpreadsheet: MASTER_LEADS.xlsx not found at C:\\Users\\Owner\\AppData\\Local\\Temp\\cbtest_73am42sy\\LEADS\\MASTER_LEADS.xl"
+  },
+  {
+   "test": "REAL BARRY_LEE_LAMONDS (8 PDFs): builds, a card per PDF",
+   "pass": true,
+   "detail": "code=0 \u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u256f\u001b[0m\n  \u001b[38;2;130;130;130mBoard link:\u001b[0m\n  \u001b[38;2;80;200;230mhttps://miro.com/app/board/uXjVTESTBOARD=/?moveToWidget=3458764000000002312\u001b[0m\n\n  \u001b[38;2;255;215;90mSpreadsheet: MASTER_LEADS.xlsx not found at C:\\Users\\Owner\\AppData\\Local\\Temp\\cbtest_73am42sy\\LEADS\\MASTER_LEADS.xl"
+  },
+  {
+   "test": "REAL re-run of 3 folders: zero writes, no duplicate frames",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "REAL frames stack without overlapping",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "test": "BAT: 'MIRO CASE BOARD.bat <folder>' builds the board end to end",
+   "pass": true,
+   "detail": "rc=0 0000002412\u001b[0m\n  \u001b[38;2;255;215;90mnote: no LEAD_SUMMARY.md (older folder) - using filenames and the master sheet only\u001b[0m\n\n  \u001b[38;2;255;215;90mSpreadsheet: MASTER_LEADS.xlsx not found at C:\\Users\\Owner\\AppData\\Local\\Temp\\cbtest_mm9hgh9a\\LEADS\\MASTER_LEADS.xlsx\u001b[0m\n\nPress any key to continue . "
+  },
+  {
+   "test": "BAT: a missing tool file is explained on one screen (exit 1)",
+   "pass": true,
+   "detail": "rc=1"
+  }
+ ]
+}

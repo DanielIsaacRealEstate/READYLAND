@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026140189",
+  "record_type": "CERTIFIED COPY OF A COURT JUDGMENT",
+  "filed_date": "11/16/2026",
+  "subject_name": "ROSADO HECTOR LUIS",
+  "petitioner_name": "WELLS FARGO BANK NA",
+  "property": "",
+  "amount": "",
+  "flags": "JUDGMENT; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\OFFICIAL_RECORDS\\2026-11-15_to_2026-12-07\\ROSADO_HECTOR_LUIS__2026140189",
+  "docs": "1",
+  "url": "https://officialrecords.lakecountyclerk.org/Details/Index/9399213",
+  "extra": "{\"book\": \"6847\", \"page\": \"1196\", \"book_type\": \"O\", \"case_number\": \"2025SC001137\", \"doc_id\": \"9399213\", \"grantors\": [\"WELLS FARGO BANK NA\"], \"grantees\": [\"ROSADO HECTOR LUIS\"], \"group\": \"Judgments\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_lake",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

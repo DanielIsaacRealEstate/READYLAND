@@ -1,0 +1,8 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "opening the county site", "ts": "07:54:19"}
+{"t": "progress", "done": 0, "total": 2, "msg": "LIS PENDENS 2026147601", "ts": "07:54:26"}
+{"t": "lead", "record_number": "2026147601", "subject": "BRADLEY ROBERT", "docs": "0", "ts": "07:54:31"}
+{"t": "progress", "done": 1, "total": 2, "msg": "", "ts": "07:54:31"}
+{"t": "progress", "done": 1, "total": 2, "msg": "LIS PENDENS 2026146133", "ts": "07:54:31"}
+{"t": "lead", "record_number": "2026146133", "subject": "FAIRCLOUGH ROHAN ANTHONY", "docs": "1", "ts": "07:54:33"}
+{"t": "progress", "done": 2, "total": 2, "msg": "", "ts": "07:54:34"}
+{"t": "done", "code": 0, "summary": "2 documents, 0 PDFs saved, 1 flagged DOC_NOT_RELEASED (the clerk has not released them)", "ts": "07:54:34"}

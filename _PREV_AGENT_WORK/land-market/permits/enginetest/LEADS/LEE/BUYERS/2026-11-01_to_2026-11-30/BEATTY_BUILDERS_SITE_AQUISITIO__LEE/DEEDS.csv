@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,104423C3036490200,BEATTY BUILDERS SITE AQUISITIO,09/25/2026,47500,1,47500.0,2026000252621,01,33993,CAPE CORAL,10629,0.244,CAPE CORAL UNIT 48 BLK 3649 PB 17 PG 141 LOTS 20 + 21,"1516 SW 32ND TER, CAPE CORAL, FL, 33914"

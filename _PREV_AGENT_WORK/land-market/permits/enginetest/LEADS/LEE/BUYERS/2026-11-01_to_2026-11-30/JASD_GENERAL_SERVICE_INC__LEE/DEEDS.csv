@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,084424C4015400360,JASD GENERAL SERVICE INC,09/28/2026,75000,1,75000.0,2026000261223,01,33909,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 17 BLK 1540 PB 14 PG 31 LOTS 36 + 37,"1826 NE 4TH PL, CAPE CORAL, FL, 33909"

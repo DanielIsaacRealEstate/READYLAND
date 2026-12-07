@@ -1,0 +1,106 @@
+{
+ "zpid": "295071780",
+ "palsId": "670004_224091207",
+ "id": "295071780",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/fc980fadaf85e8e2ae7a6f9a9a47eecc-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/11752-Bonita-Beach-Rd-SE-Bonita-Springs-FL-34135/295071780_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$5,999,995",
+ "unformattedPrice": 5999995,
+ "address": "11752 Bonita Beach RD SE, BONITA SPRINGS, FL 34135",
+ "addressStreet": "11752 Bonita Beach RD SE",
+ "addressCity": "Bonita Springs",
+ "addressState": "FL",
+ "addressZipcode": "34135",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "8.4 acres",
+ "latLong": {
+  "latitude": 26.332306,
+  "longitude": -81.75813
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "752 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 295071780,
+   "streetAddress": "11752 Bonita Beach RD SE",
+   "zipcode": "34135",
+   "city": "Bonita Springs",
+   "state": "FL",
+   "latitude": 26.332306,
+   "longitude": -81.75813,
+   "price": 5999995.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 752,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 5999995.0,
+   "timeOnZillow": 64983731000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 1873890.0,
+   "lotAreaValue": 8.4,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Compass Florida LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "fc980fadaf85e8e2ae7a6f9a9a47eecc"
+   },
+   {
+    "photoKey": "f58422cfaf08318dfe86b2cd81636072"
+   },
+   {
+    "photoKey": "2d50abc2be583b24869c42fb71251925"
+   },
+   {
+    "photoKey": "3f2f615429560a7726c4ac554eb02339"
+   },
+   {
+    "photoKey": "21ce308ce323433c66afac7e4c43f691"
+   },
+   {
+    "photoKey": "92a2b4fb53e874d001f40a7eec384a2f"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

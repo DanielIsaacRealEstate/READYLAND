@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,144423C1019480490,ALEXANDER JOHN INVESTMENTS INC,10/21/2026,100000,1,100000.0,2026000276953,01,33991,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 29 BLK.1948 PB 16 PG 23 LOTS 49 + 50,"430 SW 2ND ST #B, CAPE CORAL, FL, 33991"

@@ -1,0 +1,7 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "searching 01/01/2026..02/28/2026", "ts": "07:22:02"}
+{"t": "progress", "done": 0, "total": 2, "msg": "35-2026-CP-000211-AXXX-01 GODERIS, ROBERT ANTHONY", "ts": "07:22:36"}
+{"t": "lead", "record_number": "35-2026-CP-000211-AXXX-01", "subject": "GODERIS JR, ROBERT ANTHONY", "docs": "0", "ts": "07:22:40"}
+{"t": "progress", "done": 1, "total": 2, "msg": "35-2026-CP-000210-AXXX-01 LINN, HERBERT WAYNE", "ts": "07:22:40"}
+{"t": "lead", "record_number": "35-2026-CP-000210-AXXX-01", "subject": "LINN, HERBERT WAYNE", "docs": "0", "ts": "07:22:43"}
+{"t": "progress", "done": 2, "total": 2, "msg": "done", "ts": "07:22:43"}
+{"t": "done", "code": 0, "summary": "2 case(s) pulled now, 2 of 2 complete - but no documents were downloadable for these cases; 8 filing(s) are 'view on request' - flagged in the sheet, never requested", "ts": "07:22:43"}

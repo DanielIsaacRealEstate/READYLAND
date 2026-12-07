@@ -1,0 +1,13 @@
+{
+  "access_token": "",
+  "board_url": "",
+  "api_base": "https://api.miro.com",
+  "leads_root": "",
+  "master_path": "",
+  "legacy_lead_dirs": [],
+  "origin_x": null,
+  "origin_y": null,
+  "frame_gap": 400,
+  "request_pause_seconds": 0.12,
+  "_help": "Paste your Miro access token into access_token (see README.txt). Never share this file."
+}

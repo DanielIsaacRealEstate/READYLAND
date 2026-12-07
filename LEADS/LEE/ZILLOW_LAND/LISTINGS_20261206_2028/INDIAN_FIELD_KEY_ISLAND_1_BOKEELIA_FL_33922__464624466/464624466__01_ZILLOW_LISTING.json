@@ -1,0 +1,109 @@
+{
+ "zpid": "464624466",
+ "palsId": "670004_226029660",
+ "id": "464624466",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/b4a9bf5e27db2b080b49e88ed56808ca-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Indian-Field-Ky-1-Bokeelia-FL-33922/464624466_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,350,000",
+ "unformattedPrice": 1350000,
+ "address": " INDIAN FIELD KEY + ISLAND 1, BOKEELIA, FL 33922",
+ "addressStreet": " INDIAN FIELD KEY + ISLAND 1",
+ "addressCity": "Bokeelia",
+ "addressState": "FL",
+ "addressZipcode": "33922",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "73.97 acres",
+ "latLong": {
+  "latitude": 26.656689,
+  "longitude": -82.10552
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Saltwater forested mitigation parcel",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 464624466,
+   "streetAddress": " INDIAN FIELD KEY + ISLAND 1",
+   "zipcode": "33922",
+   "city": "Bokeelia",
+   "state": "FL",
+   "latitude": 26.656689,
+   "longitude": -82.10552,
+   "price": 1350000.0,
+   "datePriceChanged": 1791529200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 111,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$50,000 (Oct 9)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1350000.0,
+   "priceChange": -50000,
+   "timeOnZillow": 9607097000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "unit": "# 1",
+   "lotAreaValue": 73.97,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Development Realty, LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "b4a9bf5e27db2b080b49e88ed56808ca"
+   },
+   {
+    "photoKey": "668613a0419791f64cac60bc3bdd4f83"
+   },
+   {
+    "photoKey": "867fc7d203a5ce2fc694ae4ceb89a8a7"
+   },
+   {
+    "photoKey": "30d27a0e2cdcd19a384aa9fde6d3d825"
+   },
+   {
+    "photoKey": "220aa7fd87dbd55f1e0da111d63253a2"
+   },
+   {
+    "photoKey": "20e04ab8ac4bfc593091dee34a5edb84"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

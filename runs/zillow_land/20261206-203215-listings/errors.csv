@@ -1,0 +1,2 @@
+﻿time,record,stage,error,detail
+2026-12-06 20:32:20,Narnia,county-lookup,ValueError,no county called 'Narnia' in FL

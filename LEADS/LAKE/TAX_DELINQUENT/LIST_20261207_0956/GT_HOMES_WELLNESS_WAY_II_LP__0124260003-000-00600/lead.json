@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "0124260003-000-00600",
+  "record_type": "Real Estate - tax account",
+  "filed_date": "",
+  "subject_name": "GT HOMES WELLNESS WAY II LP",
+  "petitioner_name": "GT HOMES WELLNESS WAY II LP",
+  "petitioner_address": "5600 N FEDERAL HWY, FORT LAUDERDALE FL 33308",
+  "property": "15000 FRANK JARRELL RD, CLERMONT 34714",
+  "amount": "",
+  "flags": "PAID_IN_FULL; NO_ATTORNEY_LISTED",
+  "status": "PAID IN FULL",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\TAX_DELINQUENT\\LIST_20261207_0956\\GT_HOMES_WELLNESS_WAY_II_LP__0124260003-000-00600",
+  "docs": "0",
+  "url": "https://county-taxes.net/lake/property-tax/bGFrZTpyZWFsX2VzdGF0ZTpwYXJlbnRzOmRhODcwNWMwLWE5MGUtMTFmMC04ZGJlLTAwNTA1NjgxMzExNg==",
+  "extra": "{\"roll_parcel\": \"01-24-26-0003-000-00600\", \"years_unpaid\": [], \"total_due\": 0.0, \"land_use\": \"062\", \"just_value\": 52278302, \"legal\": \"BEGINNING AT THE SOUTHEAST COR\", \"bills\": [{\"year\": 2026, \"due\": 0.0, \"status\": \"Paid\", \"paid_amount\": 12275.4, \"paid_on\": \"11/30/2026\", \"receipt\": \"2026-00260366\", \"bill_id\": \"c7e6307f-c352-11f1-808d-00505681e562\"}, {\"year\": 2025, \"due\": 0.0, \"status\": \"Paid\", \"paid_amount\": 12503.99, \"paid_on\": \"11/20/2025\", \"receipt\": \"2025-00218561\", \"bill_id\": \"d3f9e3d2-a90f-11f0-8dbe-005056813116\"}], \"tax_deed\": {\"checked\": true, \"found\": false, \"cases\": [], \"sale_date\": \"\", \"flag\": \"NO_TAX_DEED_CASE\"}, \"account_url\": \"https://county-taxes.net/lake/property-tax/bGFrZTpyZWFsX2VzdGF0ZTpwYXJlbnRzOmRhODcwNWMwLWE5MGUtMTFmMC04ZGJlLTAwNTA1NjgxMzExNg==\"}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "TAX_DELINQUENT",
+  "engine": "tax_delinquent_lake",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

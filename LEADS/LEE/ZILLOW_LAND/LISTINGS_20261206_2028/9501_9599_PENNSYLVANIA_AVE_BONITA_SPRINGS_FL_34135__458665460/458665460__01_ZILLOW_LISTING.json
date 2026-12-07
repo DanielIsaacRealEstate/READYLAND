@@ -1,0 +1,99 @@
+{
+ "zpid": "458665460",
+ "palsId": "670004_225081804",
+ "id": "458665460",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/698833c0636a3a20ae0ea3e88ed44a28-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/95019599-Pennsylvania-Ave-Bonita-Springs-FL-34135/458665460_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$5,749,000",
+ "unformattedPrice": 5749000,
+ "address": "9501–9599 Pennsylvania AVE, BONITA SPRINGS, FL 34135",
+ "addressStreet": "9501–9599 Pennsylvania AVE",
+ "addressCity": "Bonita Springs",
+ "addressState": "FL",
+ "addressZipcode": "34135",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "8.01 acres",
+ "latLong": {
+  "latitude": 26.338127,
+  "longitude": -81.795425
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "369 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 458665460,
+   "streetAddress": "9501–9599 Pennsylvania AVE",
+   "zipcode": "34135",
+   "city": "Bonita Springs",
+   "state": "FL",
+   "latitude": 26.338127,
+   "longitude": -81.795425,
+   "price": 5749000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 369,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 5749000.0,
+   "timeOnZillow": 31963234000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 8.005,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "CoastalHaus Realty Inc",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "698833c0636a3a20ae0ea3e88ed44a28"
+   },
+   {
+    "photoKey": "846b3bc449e7230678d1488a1f434f31"
+   },
+   {
+    "photoKey": "60d4e03e084d09e4c85101ebd0daafd0"
+   },
+   {
+    "photoKey": "a063f21b4000344ce45620fcbe27d6b7"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

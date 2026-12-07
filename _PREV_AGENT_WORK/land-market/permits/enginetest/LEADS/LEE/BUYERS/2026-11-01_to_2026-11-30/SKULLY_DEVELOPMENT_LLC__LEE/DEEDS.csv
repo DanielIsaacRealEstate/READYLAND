@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,324423C1059720220,SKULLY DEVELOPMENT LLC,09/28/2026,295000,1,295000.0,2026000279908,01,33914,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 93 BLK 5972 PB 25 PG 11 LOTS 22 + 23,"11331 TIVERTON TRACE, FORT MYERS, FL, 33913"

@@ -1,0 +1,234 @@
+{
+ "zpid": "2097779373",
+ "palsId": "32138004_2026043308",
+ "id": "2097779373",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/2051a535776d660e9f7b000c8c72e8ba-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/3251-Bateman-Rd-Alva-FL-33920/2097779373_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$579,000",
+ "unformattedPrice": 579000,
+ "address": "3251 Bateman Rd, Alva, FL 33920",
+ "addressStreet": "3251 Bateman Rd",
+ "addressCity": "Alva",
+ "addressState": "FL",
+ "addressZipcode": "33920",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "7.39 acres",
+ "latLong": {
+  "latitude": 26.696966,
+  "longitude": -81.65008
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Price cut: $20,900 (12/3)",
+ "contentType": "priceCut",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2097779373,
+   "streetAddress": "3251 Bateman Rd",
+   "zipcode": "33920",
+   "city": "Alva",
+   "state": "FL",
+   "latitude": 26.696966,
+   "longitude": -81.65008,
+   "price": 579000.0,
+   "datePriceChanged": 1796284800000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 47,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$20,900 (Dec 3)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 579000.0,
+   "priceChange": -20900,
+   "timeOnZillow": 4062740000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 7.395,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Realty Executives of SWFL",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "2051a535776d660e9f7b000c8c72e8ba"
+   },
+   {
+    "photoKey": "c8dd9baa8e82fea8b46ab1da2f666e20"
+   },
+   {
+    "photoKey": "65eb73a2eac521bb2b8b11903fd4569d"
+   },
+   {
+    "photoKey": "9045b74017f70c7d37c4da4ac9918511"
+   },
+   {
+    "photoKey": "fb10cbacb59bb8a4d4fe4e0dcad88bfa"
+   },
+   {
+    "photoKey": "19bc29fed4dd9fd62862e57b55419551"
+   },
+   {
+    "photoKey": "a906a72c1c20e093778829da9d01ef7b"
+   },
+   {
+    "photoKey": "569a8922ad95921b0fc63632f3737c9a"
+   },
+   {
+    "photoKey": "df905e5888841bee169e54d176e11755"
+   },
+   {
+    "photoKey": "5918523312431a27c83209e69eb60b50"
+   },
+   {
+    "photoKey": "39233ca1dbe58a6ebf72b2a1183969b3"
+   },
+   {
+    "photoKey": "9f79cd7e1f1fc31847110649a092d9fc"
+   },
+   {
+    "photoKey": "a944038b43e8948fdec33df83e801053"
+   },
+   {
+    "photoKey": "3b1cb28a5a49b15877e197d06794f6be"
+   },
+   {
+    "photoKey": "20044eb0567772ada13de3916d316453"
+   },
+   {
+    "photoKey": "964018dd7971193f59cdb516d5afd140"
+   },
+   {
+    "photoKey": "7cb7809e4aa290ed99345e0e1845f2c2"
+   },
+   {
+    "photoKey": "8f08981232c50a19f4ed1b0e67456b43"
+   },
+   {
+    "photoKey": "f5be1fb74e724a9ed01fc0f3fdc1e7fa"
+   },
+   {
+    "photoKey": "99cce6b25396df699d82f7c14b30c3a1"
+   },
+   {
+    "photoKey": "cfce3206be1f17e4501704c7bb3c8497"
+   },
+   {
+    "photoKey": "fce370da631045b3469edaeb2350313f"
+   },
+   {
+    "photoKey": "78230ba9c691efe5739bad79e69ee0c3"
+   },
+   {
+    "photoKey": "b96235565c0f9d51a2373f0e4f92685f"
+   },
+   {
+    "photoKey": "ebccf40227f44736301af0859bb1c046"
+   },
+   {
+    "photoKey": "664329aef4408a56ee3ffcaf20508a95"
+   },
+   {
+    "photoKey": "8255587d52deb2fa1658556db798cbb2"
+   },
+   {
+    "photoKey": "627d055cd694e49532b07868f29b719b"
+   },
+   {
+    "photoKey": "1202da440fab6bf1aaf3e125121dfcfe"
+   },
+   {
+    "photoKey": "8a152a2a693b23f43923b4498494d58f"
+   },
+   {
+    "photoKey": "4a6117c4cc8cef729fe94e784ee96398"
+   },
+   {
+    "photoKey": "2d98046383c096a3bc9eb66db7c9fd0a"
+   },
+   {
+    "photoKey": "639b6e5a207b4a0edfeda040e51bc39c"
+   },
+   {
+    "photoKey": "9ec1660ea3ad125b9720aff43110f0ba"
+   },
+   {
+    "photoKey": "b6254da8c27c02f3bafff05fb6eceb08"
+   },
+   {
+    "photoKey": "85b85777c461b5fb558ae9de00321a59"
+   },
+   {
+    "photoKey": "46373bc3c36c33990f130937ab072382"
+   },
+   {
+    "photoKey": "2cf8ddde40bfe1df0ce5ec89b3768942"
+   },
+   {
+    "photoKey": "a44de7121e1374d6c528ad08bb455ff9"
+   },
+   {
+    "photoKey": "930c0a76131ab4ddd838df644f92c763"
+   },
+   {
+    "photoKey": "f40ca8b5983fc05ff626e069472b36ee"
+   },
+   {
+    "photoKey": "4dfa9a0322219149b80eb9865f97d94e"
+   },
+   {
+    "photoKey": "a8dc7586ce13f45e529bc060f0ed7542"
+   },
+   {
+    "photoKey": "bf6e151fc14ffd44049a96f8ac793fe2"
+   },
+   {
+    "photoKey": "cb1c0c09234189733ef43d1cc30841cb"
+   },
+   {
+    "photoKey": "242907716093b655b7640f21cd9df56b"
+   },
+   {
+    "photoKey": "c155890b72bd339fcfae93991ec1fb3d"
+   },
+   {
+    "photoKey": "c01a556a285c20189088fc944d88def6"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

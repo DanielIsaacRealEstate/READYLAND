@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "103333102",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "2600 Ida Ave N, Lehigh Acres, FL 33971",
+  "petitioner_name": "",
+  "petitioner_address": "Timeless Realty & Associates LLC",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "2600 Ida Ave N, Lehigh Acres, FL 33971 (14026.0 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "27000",
+  "flags": "STALE_262D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\2600_IDA_AVE_N_LEHIGH_ACRES_FL_33971__103333102",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/2600-Ida-Ave-N-Lehigh-Acres-FL-33971/103333102_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 14026.0, \"days_on_market\": 262, \"opening_offer_50pct\": 13500, \"mls_id\": null, \"motivation_score\": 8.7, \"zip\": \"33971\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,05452604000110130,ELITE RENTERS LLC,10/28/2026,55000,1,55000.0,2026000286812,01,33973,LEHIGH ACRES,12415,0.285,LEHIGH ESTATES UNIT 4 BLK 11 PB 15 PG 84 LOT 13,"1631 DEL PRADO BLVD S #300, CAPE CORAL, FL, 33990"

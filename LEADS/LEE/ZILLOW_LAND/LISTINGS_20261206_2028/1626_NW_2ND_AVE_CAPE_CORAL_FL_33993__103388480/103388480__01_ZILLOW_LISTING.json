@@ -1,0 +1,112 @@
+{
+ "zpid": "103388480",
+ "palsId": "32138004_2025012849",
+ "id": "103388480",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/42434f4966a389585cd47fd94e321c08-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/1626-NW-2nd-Ave-Cape-Coral-FL-33993/103388480_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,748,900",
+ "unformattedPrice": 1748900,
+ "address": "1626 NW 2nd Ave, Cape Coral, FL 33993",
+ "addressStreet": "1626 NW 2nd Ave",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33993",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.18 acres",
+ "latLong": {
+  "latitude": 26.683811,
+  "longitude": -81.97899
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Sizable parcel",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103388480,
+   "streetAddress": "1626 NW 2nd Ave",
+   "zipcode": "33993",
+   "city": "Cape Coral",
+   "state": "FL",
+   "latitude": 26.683811,
+   "longitude": -81.97899,
+   "price": 1748900.0,
+   "datePriceChanged": 1793084400000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 431,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$100 (Oct 27)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1748900.0,
+   "priceChange": -100,
+   "timeOnZillow": 37324245000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 225597.0,
+   "lotAreaValue": 5.179,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Sposen Realty & Development",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "42434f4966a389585cd47fd94e321c08"
+   },
+   {
+    "photoKey": "aaa2c7c9d0e1675f4104583d1ba0aaf9"
+   },
+   {
+    "photoKey": "4bdddbdb463a0234e9432f101d8d8bbb"
+   },
+   {
+    "photoKey": "899a0d7e589bbeb2a2d669f182847e13"
+   },
+   {
+    "photoKey": "db6831b4f1b077371260677278ed66e9"
+   },
+   {
+    "photoKey": "2430307ca284f6c109da9f43d13885dc"
+   },
+   {
+    "photoKey": "a61f3f5fcffd4d40f950103a313f9b0d"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

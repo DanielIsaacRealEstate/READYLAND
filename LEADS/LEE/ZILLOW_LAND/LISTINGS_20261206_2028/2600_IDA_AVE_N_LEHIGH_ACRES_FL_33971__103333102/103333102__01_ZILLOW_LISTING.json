@@ -1,0 +1,91 @@
+{
+ "zpid": "103333102",
+ "palsId": "128006_A11981236",
+ "id": "103333102",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/b9650aeb4c09a00e3067fbba868a0391-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/2600-Ida-Ave-N-Lehigh-Acres-FL-33971/103333102_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$27,000",
+ "unformattedPrice": 27000,
+ "address": "2600 Ida Ave N, Lehigh Acres, FL 33971",
+ "addressStreet": "2600 Ida Ave N",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33971",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "14,026 acres",
+ "latLong": {
+  "latitude": 26.637644,
+  "longitude": -81.67372
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "262 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103333102,
+   "streetAddress": "2600 Ida Ave N",
+   "zipcode": "33971",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "latitude": 26.637644,
+   "longitude": -81.67372,
+   "price": 27000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 262,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 27000.0,
+   "timeOnZillow": 22708521000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 15407.0,
+   "lotAreaValue": 14026.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "Timeless Realty & Associates LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "b9650aeb4c09a00e3067fbba868a0391"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

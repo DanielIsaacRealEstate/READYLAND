@@ -1,0 +1,31 @@
+19:50:37 == Lake County: LandWatch active land listings
+@@PROGRESS 25/195 Lake /acres-under-1 page 1
+@@PROGRESS 50/195 Lake /acres-under-1 page 2
+@@PROGRESS 75/195 Lake /acres-under-1 page 3
+@@PROGRESS 100/195 Lake /acres-under-1 page 4
+@@PROGRESS 125/195 Lake /acres-under-1 page 5
+@@PROGRESS 150/195 Lake /acres-under-1 page 6
+@@PROGRESS 175/195 Lake /acres-under-1 page 7
+@@PROGRESS 195/195 Lake /acres-under-1 page 8
+@@PROGRESS 216/270 Lake /acres-1-5 page 1
+@@PROGRESS 238/270 Lake /acres-1-5 page 2
+@@PROGRESS 261/270 Lake /acres-1-5 page 3
+@@PROGRESS 283/270 Lake /acres-1-5 page 4
+@@PROGRESS 306/270 Lake /acres-1-5 page 5
+@@PROGRESS 330/270 Lake /acres-1-5 page 6
+@@PROGRESS 352/270 Lake /acres-1-5 page 7
+@@PROGRESS 372/270 Lake /acres-1-5 page 8
+@@PROGRESS 393/270 Lake /acres-1-5 page 9
+@@PROGRESS 411/270 Lake /acres-1-5 page 10
+@@PROGRESS 430/270 Lake /acres-1-5 page 11
+@@PROGRESS 448/146 Lake /acres-5-20 page 1
+@@PROGRESS 471/146 Lake /acres-5-20 page 2
+@@PROGRESS 494/146 Lake /acres-5-20 page 3
+@@PROGRESS 514/146 Lake /acres-5-20 page 4
+@@PROGRESS 536/146 Lake /acres-5-20 page 5
+@@PROGRESS 553/146 Lake /acres-5-20 page 6
+@@PROGRESS 578/54 Lake /acres-over-20 page 1
+@@PROGRESS 603/54 Lake /acres-over-20 page 2
+@@PROGRESS 607/54 Lake /acres-over-20 page 3
+19:51:28   607 listings found; opening listing pages for listing date, phones, MLS id
+19:51:29   downloading FL DOR owner roll Lake 45 Final NAL 2026.zip (2026F) ...

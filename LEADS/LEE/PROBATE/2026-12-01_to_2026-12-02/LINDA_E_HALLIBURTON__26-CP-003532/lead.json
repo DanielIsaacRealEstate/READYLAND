@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "26-CP-003532",
+  "record_type": "Formal Administration",
+  "filed_date": "12/02/2026",
+  "subject_name": "Linda E. Halliburton",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\LINDA_E_HALLIBURTON__26-CP-003532",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254227950\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "Jeffrey McCoy",
+  "petitioner_address": "",
+  "attorney": "Thomas Tarsia",
+  "attorney_phone": "239-933-9383",
+  "date_of_death": "",
+  "heirs": "Jeffrey McCoy (Personal Representative & Beneficiary)",
+  "property": "",
+  "phones": "239-933-9383",
+  "emails": "",
+  "flags": "REAL_PROPERTY",
+  "docs": "10"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "Linda Halliburton",
+    "role": "Decedent",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "Jeffrey McCoy",
+    "role": "Personal Representative & Beneficiary",
+    "attorney": "Thomas Tarsia",
+    "attorney_phone": "239-933-9383",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002615-AXXX-01",
+  "record_type": "NOTICE OF TRUST",
+  "filed_date": "11/12/2026",
+  "subject_name": "BELLETTI, GEORGE WILLIAM",
+  "date_of_death": "10/23/2026",
+  "petitioner_name": "",
+  "attorney": "",
+  "attorney_phone": "",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\BELLETTI_GEORGE_WILLIAM__35-2026-CP-002615-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; NO_ATTORNEY_LISTED",
+  "extra": "{\"sid\": \"1w2LnhmQY9\", \"dockets\": 5, \"viewable\": 2, \"view_on_request\": [\"ACCEPTANCE OF TRUST\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"PAID $41.00 ON RECEIPT 3255135, FULLY PAID\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "BELLETTI, STEVEN MARK (Trustee)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "BELLETTI, GEORGE WILLIAM",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "11/16/1934"
+   },
+   {
+    "name": "BELLETTI, STEVEN MARK",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

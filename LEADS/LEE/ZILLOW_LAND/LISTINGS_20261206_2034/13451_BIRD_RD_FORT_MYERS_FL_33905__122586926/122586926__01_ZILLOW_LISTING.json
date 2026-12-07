@@ -1,0 +1,139 @@
+{
+ "zpid": "122586926",
+ "palsId": "32138004_2026030680",
+ "id": "122586926",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/473c02171e20ee0eea3b1e2edab8be14-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/13451-Bird-Rd-Fort-Myers-FL-33905/122586926_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$699,900",
+ "unformattedPrice": 699900,
+ "address": "13451 Bird Rd, Fort Myers, FL 33905",
+ "addressStreet": "13451 Bird Rd",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33905",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "6.09 acres",
+ "latLong": {
+  "latitude": 26.688068,
+  "longitude": -81.73692
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Price cut: $40,000 (11/13)",
+ "contentType": "priceCut",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 122586926,
+   "streetAddress": "13451 Bird Rd",
+   "zipcode": "33905",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.688068,
+   "longitude": -81.73692,
+   "price": 699900.0,
+   "datePriceChanged": 1794556800000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 141,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$40,000 (Nov 13)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 699900.0,
+   "priceChange": -40000,
+   "timeOnZillow": 12266241000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 317008.0,
+   "lotAreaValue": 6.091,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "KW Florida Living",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "473c02171e20ee0eea3b1e2edab8be14"
+   },
+   {
+    "photoKey": "191e687b946d02bd14952836580ae5e9"
+   },
+   {
+    "photoKey": "db2376bc9e1f8d86be07c13a1b7dc00f"
+   },
+   {
+    "photoKey": "d1e5f175dce4e13f2219466d2f3cb63d"
+   },
+   {
+    "photoKey": "22a0ff30120affcbde7a1edd6dbe4dd7"
+   },
+   {
+    "photoKey": "57beffa41121fb8e74dbf3f84ad7d1f8"
+   },
+   {
+    "photoKey": "b749cf93fdd3d281fcd3a64f831b2441"
+   },
+   {
+    "photoKey": "2f838a8d3156d1976ad0c6771328ff63"
+   },
+   {
+    "photoKey": "0c0946b758b0c42f0f040add04f3df1e"
+   },
+   {
+    "photoKey": "9ff0194f607381686fb6c4b9f34b7819"
+   },
+   {
+    "photoKey": "ef71c367b89735a6707996519eeeae6f"
+   },
+   {
+    "photoKey": "31ddba119994c3aa4081867faa22e9ac"
+   },
+   {
+    "photoKey": "2d40216b1314b1dcde6d09421d74f2c8"
+   },
+   {
+    "photoKey": "0ab0a6f3d6223573eb32621df6e58dfb"
+   },
+   {
+    "photoKey": "b841a57fb647564e5b8b877e7a992989"
+   },
+   {
+    "photoKey": "00dfc19e2538305035074359748eaef9"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

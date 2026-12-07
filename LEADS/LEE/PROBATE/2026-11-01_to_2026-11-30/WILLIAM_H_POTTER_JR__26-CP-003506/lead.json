@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "26-CP-003506",
+  "record_type": "Summary Administration, estate $1000 or more",
+  "filed_date": "11/30/2026",
+  "subject_name": "William H. Potter, Jr.",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-11-01_to_2026-11-30\\WILLIAM_H_POTTER_JR__26-CP-003506",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254227109\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "Bonnie Potter",
+  "petitioner_address": "",
+  "attorney": "Taylor Greenwald",
+  "attorney_phone": "239-945-3883",
+  "date_of_death": "",
+  "heirs": "Bonnie Potter (Petitioner)",
+  "property": "",
+  "phones": "239-945-3883",
+  "emails": "taylor@amymcgarrylaw.com; amy@amymcgarrylaw.com; service@amymcgarrylaw.com",
+  "flags": "SUMMARY_ADMIN",
+  "docs": "4"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "Bonnie Potter",
+    "role": "Petitioner",
+    "attorney": "Taylor Greenwald",
+    "attorney_phone": "239-945-3883",
+    "dob": ""
+   },
+   {
+    "name": "William Potter",
+    "role": "Decedent",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

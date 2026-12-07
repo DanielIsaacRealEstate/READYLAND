@@ -1,0 +1,20 @@
+{
+  "lee":          {"county": "Lee",          "state": "FL", "platform": "landmark", "transport": "browser", "base": "https://or.leeclerk.org/LandMarkWeb", "chunk_days": 7, "show_browser": true},
+  "hernando":     {"county": "Hernando",     "state": "FL", "platform": "landmark", "transport": "http",    "base": "https://or.hernandoclerk.com/LandmarkWeb"},
+  "martin":       {"county": "Martin",       "state": "FL", "platform": "landmark", "transport": "http",    "base": "https://or.martinclerk.com/LandmarkWeb"},
+  "citrus":       {"county": "Citrus",       "state": "FL", "platform": "landmark", "transport": "http",    "base": "https://search.citrusclerk.org/LandmarkWeb"},
+  "st_johns":     {"county": "St Johns",     "state": "FL", "platform": "landmark", "transport": "http",    "base": "https://apps.stjohnsclerk.com/Landmark"},
+  "escambia":     {"county": "Escambia",     "state": "FL", "platform": "landmark", "transport": "http",    "base": "https://dory.escambiaclerk.com/LandmarkWeb"},
+  "indian_river": {"county": "Indian River", "state": "FL", "platform": "landmark", "transport": "http",    "base": "https://landmark.indian-river.org/LandmarkWeb"},
+  "okeechobee":   {"county": "Okeechobee",   "state": "FL", "platform": "landmark", "transport": "http",    "base": "https://pioneer.okeechobeelandmark.com/LandmarkWebLive"},
+  "brevard":      {"county": "Brevard",      "state": "FL", "platform": "acclaim",  "transport": "http",    "base": "https://vaclmweb1.brevardclerk.us/AcclaimWeb"},
+  "lake":         {"county": "Lake",         "state": "FL", "platform": "acclaim",  "transport": "http",    "base": "https://officialrecords.lakecountyclerk.org"},
+  "broward":      {"county": "Broward",      "state": "FL", "platform": "acclaim",  "transport": "http",    "base": "https://officialrecords.broward.org/AcclaimWeb"},
+  "santa_rosa":   {"county": "Santa Rosa",   "state": "FL", "platform": "acclaim",  "transport": "http",    "base": "https://acclaim.srccol.com/AcclaimWeb"},
+  "charlotte":    {"county": "Charlotte",    "state": "FL", "platform": "charlotte","transport": "browser", "base": "https://recording.charlotteclerk.com", "chunk_days": 31},
+  "tarrant":      {"county": "Tarrant",      "state": "TX", "platform": "publicsearch", "transport": "browser", "base": "https://tarrant.tx.publicsearch.us"},
+  "dallas":       {"county": "Dallas",       "state": "TX", "platform": "publicsearch", "transport": "browser", "base": "https://dallas.tx.publicsearch.us"},
+  "collin":       {"county": "Collin",       "state": "TX", "platform": "publicsearch", "transport": "browser", "base": "https://collin.tx.publicsearch.us"},
+  "denton":       {"county": "Denton",       "state": "TX", "platform": "publicsearch", "transport": "browser", "base": "https://denton.tx.publicsearch.us"},
+  "bexar":        {"county": "Bexar",        "state": "TX", "platform": "publicsearch", "transport": "browser", "base": "https://bexar.tx.publicsearch.us"}
+}

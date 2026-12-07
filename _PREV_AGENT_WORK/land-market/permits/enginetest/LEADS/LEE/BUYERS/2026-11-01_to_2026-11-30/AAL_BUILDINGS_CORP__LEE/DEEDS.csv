@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,314324C3021220010,AAL BUILDINGS CORP,10/23/2026,53000,1,53000.0,2026000287775,01,33909,CAPE CORAL,12371,0.284,CAPE CORAL UNIT 32 BLK 2122 PB 16 PG 7 LOTS 1 + 2,"2104 NE 1ST AVE, CAPE CORAL, FL, 33909"

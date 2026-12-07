@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,254527L2030130130,VALERARESERVE LLC,09/15/2026,10500,1,10500.0,2026000248184,01,33974,LEHIGH ACRES,10001,0.2296,LEHIGH ACRES UNIT 3 BLK 13 PB 18 PG 109 LOT 13,"4500 BUCKINGHAM RD, FORT MYERS, FL, 33905"

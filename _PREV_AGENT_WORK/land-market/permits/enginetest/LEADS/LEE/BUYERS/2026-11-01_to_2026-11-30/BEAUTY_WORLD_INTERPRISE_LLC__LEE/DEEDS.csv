@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,134527L2040220170,BEAUTY WORLD INTERPRISE LLC,09/11/2026,15500,1,15500.0,2026000268805,01,33974,LEHIGH ACRES,10624,0.2439,LEHIGH ACRES UNIT 4 BLK 22 PB 18 PG 22 LOT 17,"206 65TH AVE W, BRADENTON, FL, 34203"

@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,224527L2080480070,LUNAMAX PARTNERS LLC,09/21/2026,20852,1,20852.0,2026000264484,11,33974,LEHIGH ACRES,10019,0.23,LEHIGH ACRES UNIT 8 BLK 48 PB 18 PG 78 LOT 7,"250 MAHOGANY TER, DAVIE, FL, 33325"

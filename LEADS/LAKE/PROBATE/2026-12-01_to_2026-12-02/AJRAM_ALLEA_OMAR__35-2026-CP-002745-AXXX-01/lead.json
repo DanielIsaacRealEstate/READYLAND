@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002745-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "12/01/2026",
+  "subject_name": "AJRAM, ALLEA OMAR",
+  "date_of_death": "03/05/2026",
+  "petitioner_name": "AJRAM, JAMEL KALIL",
+  "attorney": "HERRERA, SOFIA C",
+  "attorney_phone": "8139225293",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-12-01_to_2026-12-02\\AJRAM_ALLEA_OMAR__35-2026-CP-002745-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; REAL_PROPERTY; LAND_WORDS:lot 85",
+  "extra": "{\"sid\": \"KdgqxcW12z\", \"dockets\": 10, \"viewable\": 2, \"view_on_request\": [\"PETITION TO WAIVE BOND OF PERSONAL REPRESENTATIVE\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"DESIGNATION OF ELECTRONIC MAIL ADDRESS\", \"NOTICE OF CONFIDENTIAL INFORMATION WITHIN COURT FILING\", \"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"DEATH CERTIFICATE\", \"FORMAL NOTICE\", \"PAID $400.00 ON RECEIPT 3261924, FULLY PAID\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "AJRAM, JAMEL KALIL (Petitioner)",
+  "property": "",
+  "phones": "8139225293; 813-922-5293",
+  "emails": "sofia@awslaw.org; service@awslaw.org; brittney@awslaw.org",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "subject to probate in the State of Florida are: NATURE OF ASSETS APPROXIMATE VALUE Fifth Third Bank Account $ to be determined Property located at 12029 Willow Grove Lane, Clermont, $ 466,266.00 FL 34711, described as Lot 85, Bent Tree Phase II, a subdivision according to the plat thereof recorded at Plat Book 53,pages 57 and 58, in the Public Records of Lake County, Florida 2011 Honda Oddessy $ to be determined VIN 5FNRL5H65BB089427 10. This estate will not be required to file a federal estate tax return. 11. Domiciliary or principal probate proceedings are known to be pending in another state or country. Letters have been issued by the Iowa District Court for Linn County, the address of which is 51 Third Avenue Bridge, Cedar Rapids, IA 52401, to Jamel Kalil Ajram, whose address is 2225 River Bluff Dr. NW Apt 217, Cedar Rapids, IA 52405. 12. Authenticated copies of the decedent's las",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "AJRAM, ALLEA OMAR",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "04/10/1947"
+   },
+   {
+    "name": "AJRAM, JAMEL KALIL",
+    "role": "Petitioner",
+    "attorney": "HERRERA, SOFIA C",
+    "attorney_phone": "8139225293",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

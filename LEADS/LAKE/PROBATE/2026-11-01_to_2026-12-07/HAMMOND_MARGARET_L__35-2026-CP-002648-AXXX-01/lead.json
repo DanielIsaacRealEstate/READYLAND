@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002648-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/17/2026",
+  "subject_name": "HAMMOND, MARGARET L",
+  "date_of_death": "03/18/2025",
+  "petitioner_name": "DONOHUE, KATHERINE",
+  "attorney": "DONOHUE, KATHERINE H",
+  "attorney_phone": "5616558723",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\HAMMOND_MARGARET_L__35-2026-CP-002648-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; REAL_PROPERTY",
+  "extra": "{\"sid\": \"LnddbCDBPB\", \"dockets\": 10, \"viewable\": 2, \"view_on_request\": [\"NOTICE REGARDING ORIGINAL WILL\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\", \"PAID $400.00 ON RECEIPT 3256992, FULLY PAID\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"DEATH CERTIFICATE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "DONOHUE, KATHERINE (Petitioner)",
+  "property": "16528 Rockwell Heights Lane, Clermont, FL 34711",
+  "phones": "5616558723; 561-655-8723",
+  "emails": "katherine@khdonohuelaw.com",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "subject to probate in the State of Florida are: Florida Assets: Zero ($0.00) Sole probate asset is a 50% Tenant in Common interest in NY real property 6. Domiciliary or principal proceedings are not pending in another state or country. 7. This estate will not be required to file a federal estate tax return.",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "HAMMOND, MARGARET L",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "09/01/1930"
+   },
+   {
+    "name": "DONOHUE, KATHERINE H",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "DONOHUE, KATHERINE",
+    "role": "Petitioner",
+    "attorney": "DONOHUE, KATHERINE H",
+    "attorney_phone": "5616558723",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

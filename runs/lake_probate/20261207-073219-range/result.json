@@ -1,0 +1,13 @@
+{
+ "code": 0,
+ "leads": 1,
+ "summary": "1 case(s) pulled now, 6 of 6 complete; 2 document(s) downloaded (5 were already pulled in an earlier run, so nothing was downloaded twice); 8 filing(s) are 'view on request' - flagged in the sheet, never requested",
+ "errors": 0,
+ "finished": "2026-12-07 07:35:08",
+ "cases": 6,
+ "complete": 6,
+ "newly_pulled": 1,
+ "already_pulled": 5,
+ "view_on_request": 8,
+ "documents": 2
+}

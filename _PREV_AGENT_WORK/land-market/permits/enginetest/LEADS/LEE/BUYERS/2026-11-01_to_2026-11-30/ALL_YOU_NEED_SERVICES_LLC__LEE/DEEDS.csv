@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,224426L1030090230,MANAGEMENT OVERDRIVE LLC,10/13/2026,40000,1,40000.0,2026000270441,01,33971,LEHIGH ACRES,12502,0.287,LEHIGH PARK UNIT 3 BLK 9 PB 15 PG 66 LOT 23,"3014 12TH ST SW, LEHIGH ACRES, FL, 33976"

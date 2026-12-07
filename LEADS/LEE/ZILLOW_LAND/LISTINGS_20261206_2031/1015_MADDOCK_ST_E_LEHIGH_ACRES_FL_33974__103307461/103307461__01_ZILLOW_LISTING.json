@@ -1,0 +1,91 @@
+{
+ "zpid": "103307461",
+ "palsId": "128006_A12032685",
+ "id": "103307461",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/f9e75c51ef48f74f4a79cb3c74b4e4e2-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/1015-Maddock-St-E-Lehigh-Acres-FL-33974/103307461_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$29,000",
+ "unformattedPrice": 29000,
+ "address": "1015 Maddock St E, Lehigh Acres, FL 33974",
+ "addressStreet": "1015 Maddock St E",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33974",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "11,125 acres",
+ "latLong": {
+  "latitude": 26.56013,
+  "longitude": -81.58559
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Quiet residential area",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103307461,
+   "streetAddress": "1015 Maddock St E",
+   "zipcode": "33974",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "latitude": 26.56013,
+   "longitude": -81.58559,
+   "price": 29000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 165,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 29000.0,
+   "timeOnZillow": 14273404000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 15343.0,
+   "lotAreaValue": 11125.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "Lifestyle International Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "f9e75c51ef48f74f4a79cb3c74b4e4e2"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

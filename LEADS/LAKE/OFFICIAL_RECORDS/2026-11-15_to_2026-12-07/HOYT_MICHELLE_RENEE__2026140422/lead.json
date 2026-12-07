@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026140422",
+  "record_type": "CERTIFIED COPY OF A COURT JUDGMENT",
+  "filed_date": "11/16/2026",
+  "subject_name": "HOYT MICHELLE RENEE",
+  "petitioner_name": "STATE OF FL",
+  "property": "",
+  "amount": "",
+  "flags": "JUDGMENT; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\OFFICIAL_RECORDS\\2026-11-15_to_2026-12-07\\HOYT_MICHELLE_RENEE__2026140422",
+  "docs": "1",
+  "url": "https://officialrecords.lakecountyclerk.org/Details/Index/9399670",
+  "extra": "{\"book\": \"6847\", \"page\": \"1791\", \"book_type\": \"O\", \"case_number\": \"352026CT003978AXXX01\", \"doc_id\": \"9399670\", \"grantors\": [\"STATE OF FL\"], \"grantees\": [\"HOYT MICHELLE RENEE\"], \"group\": \"Judgments\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_lake",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "code": 4,
+ "leads": 0,
+ "summary": "NETWORK/PORTAL UNREACHABLE - check the internet connection (or proxy in config.json), then Resume. Lee: 0 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: /workspace/land-market/permits/enginetest/tw_lee/LEADS/LEE/BUYERS/netdown/BUYERS_LEE.xlsx | BLOCKED: City of Cape Coral (EnerGov open-data feed): Failed to perform, curl: (7) Failed to connect to services1.arcgis.com:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server. See https://curl.se/lib | County GIS sales layer: Failed to perform, curl: (7) Failed to connect to gismapserver.leegov.com:443 over proxy 127.0.0.1 after 0 ms: Could not connect to server. See https://curl.se/ | details missing: 1 (Resume)",
+ "errors": 0,
+ "finished": "2026-12-06 20:12:36",
+ "workbook": "/workspace/land-market/permits/enginetest/tw_lee/LEADS/LEE/BUYERS/netdown/BUYERS_LEE.xlsx"
+}

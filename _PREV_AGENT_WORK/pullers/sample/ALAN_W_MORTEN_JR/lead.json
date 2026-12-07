@@ -1,0 +1,24 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "record_number": "26-CP-003511",
+  "petitioner_name": "GLENN ALAN MORTEN",
+  "petitioner_address": "P.0. Box 81875, Pittsburgh, PA 15217",
+  "date_of_death": "April 28, 2025",
+  "heirs": "",
+  "property": "decedent last address: P.0. Box 81875, Pittsburgh, PA 15217; Official Records Book 1600 beginning at page 1265; Official Records Book 1853 beginning at page 4490",
+  "phones": "561-994-2212; 561-322-2965",
+  "emails": "larry.blair@gmlaw.com; maryann.zucker@gmlaw.com",
+  "flags": "REAL_PROPERTY; OUT_OF_STATE_PETITIONER; NO_ATTORNEY_LISTED",
+  "docs": "6",
+  "folder_path": "/workspace/pullers/sample/ALAN_W_MORTEN_JR"
+ },
+ "info": {
+  "assets_text": "in this estate and their estimated values: Assets Estimated Value Undivided one-half (1/2) interest in: $1,250.00 Unit week(s) 19, Condominium Parcel Number 91, and its undivided share of the Condominium elements of Building VI of LEHIGH RESORT CLUB, a Condominium according to the Declaration of Condominium and Exhibits thereof as recorded in Official Records Book 1600 beginning at page 1265. All of the Public Records of Lee County, Florida, and all amendments thereto, if any Undivided one-fourth (1/4) interest in: $625.00 Unit week(s) 37 & 38, Condominium Parcel Number 907, and its undivided share of the Condominium elements of Building IX of LEHIGH RESORT CLUB， a Condominium according to the Declaration of Condominium and Exhibits thereof as recorded in Official Records Book 1853 beginning at page 4490. All of the Public Records of Lee County, Florida, and all amendments thereto, if an",
+  "beneficiaries_text": "any who are minors, are: ADDRESS RELATIONSHIP NAME YEAR OF BIRTH (if Minor) Spouse 5226 Linda Vista Drive SHIRLEY MORTEN N/A Charleston, WV 25313",
+  "parties": [],
+  "decedent_address": "P.0. Box 81875, Pittsburgh, PA 15217"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "job_id": "missing_pkg",
+ "engine": "buyers_permits_lee",
+ "mode": "range",
+ "inputs": {
+  "date_from": "11/01/2026",
+  "date_to": "11/02/2026"
+ },
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lee_full2\\runs\\missing_pkg",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lee_full2\\LEADS",
+ "run_label": "missing_pkg",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lee_full2\\LEADS\\LEE\\BUYERS\\missing_pkg",
+ "master_path": "",
+ "creds_name": null,
+ "proxy": null,
+ "show_browser": false,
+ "limit": 0,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "buyers_permits_lee",
+  "name": "Lee County - BUYERS: builders & lot buyers (permits + recent lot deeds)",
+  "module": "other",
+  "county": "Lee",
+  "state": "FL",
+  "source": "BUYERS",
+  "portal": "https://aca-prod.accela.com/LEECO + Cape Coral EnerGov ArcGIS + Lee County GIS sales",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": null,
+  "creds_fields": [],
+  "browser_profile": null,
+  "requires": [
+   "scrapling[fetchers]",
+   "curl_cffi",
+   "pandas",
+   "openpyxl"
+  ],
+  "outputs": "LEADS\\LEE\\BUYERS\\<RUN>\\BUYERS_LEE.xlsx + one folder per buyer; LEADS\\BUYERS_MASTER.xlsx (buyers are NOT written to MASTER_LEADS)",
+  "modes": [
+   {
+    "id": "range",
+    "label": "New single-family permits (date range) + vacant-lot deeds to LLC/builders",
+    "inputs": [
+     {
+      "key": "date_from",
+      "label": "Permits applied FROM (mm/dd/yyyy, blank = 90 days ago)",
+      "type": "date",
+      "optional": true
+     },
+     {
+      "key": "date_to",
+      "label": "Permits applied TO (blank = today)",
+      "type": "date",
+      "optional": true
+     },
+     {
+      "key": "deed_days",
+      "label": "Vacant-lot deeds: last N days",
+      "type": "int",
+      "default": 90
+     },
+     {
+      "key": "sources",
+      "label": "Permit portals",
+      "type": "multi",
+      "choices": [
+       "Lee County unincorporated (Accela LEECO)",
+       "City of Cape Coral (EnerGov open-data feed)"
+      ],
+      "default": [
+       "Lee County unincorporated (Accela LEECO)",
+       "City of Cape Coral (EnerGov open-data feed)"
+      ]
+     },
+     {
+      "key": "details",
+      "label": "Open each permit for contractor/license/phone/email (slower)",
+      "type": "bool",
+      "default": true
+     },
+     {
+      "key": "sunbiz",
+      "label": "Look up Sunbiz principals for top buyers",
+      "type": "bool",
+      "default": true
+     },
+     {
+      "key": "top_buyers",
+      "label": "How many buyers get Sunbiz lookups",
+      "type": "int",
+      "default": 60
+     }
+    ]
+   }
+  ],
+  "fetch_layer": "Scrapling (rl_fetch.py; prefers core.fetch when present). Lake: StealthyFetcher solve_cloudflare. Browsers: 'scrapling install' once."
+ }
+}

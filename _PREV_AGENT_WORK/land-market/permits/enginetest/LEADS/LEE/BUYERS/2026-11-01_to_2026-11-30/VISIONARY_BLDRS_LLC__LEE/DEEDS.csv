@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,204426L4060330010,VISIONARY BLDRS LLC,09/10/2026,35000,1,35000.0,2026000249003,01,33971,LEHIGH ACRES,12859,0.2952,LEHIGH ACRES UNIT 6 BLK 33 PB 26 PG 33 LOT 1,"5335 BUTTE ST, LEHIGH ACRES, FL, 33971"

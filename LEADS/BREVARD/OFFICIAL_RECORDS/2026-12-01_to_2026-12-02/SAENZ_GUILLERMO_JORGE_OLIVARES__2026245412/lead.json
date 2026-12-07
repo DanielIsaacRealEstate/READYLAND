@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026245412",
+  "record_type": "LIS PENDENS",
+  "filed_date": "12/02/2026",
+  "subject_name": "SAENZ,GUILLERMO JORGE OLIVARES",
+  "petitioner_name": "ONITY MORTGAGE CORP",
+  "property": "LT 5 BLK 576 PB 15 PG 64  PORT MALABAR UNIT 14 S 34 T 28 R 36 SUBID EY",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\BREVARD\\OFFICIAL_RECORDS\\2026-12-01_to_2026-12-02\\SAENZ_GUILLERMO_JORGE_OLIVARES__2026245412",
+  "docs": "1",
+  "url": "https://vaclmweb1.brevardclerk.us/AcclaimWeb/Details/Index/16946776",
+  "extra": "{\"book\": \"10786\", \"page\": \"649\", \"book_type\": \"OR\", \"case_number\": \"05-2026-CA-060973-XXCA-BC\", \"doc_id\": \"16946776\", \"grantors\": [\"ONITY MORTGAGE CORP\"], \"grantees\": [\"SAENZ,GUILLERMO JORGE OLIVARES\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Brevard",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_brevard",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

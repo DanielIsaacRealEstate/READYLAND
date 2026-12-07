@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lake",
+  "state": "FL",
+  "source": "LISTINGS_STALE",
+  "record_number": "Z2054327211",
+  "record_type": "Stale land listing",
+  "subject_name": "SLOAN JIMMY H & BILLIE JANE",
+  "petitioner_name": "Monique McGuire",
+  "petitioner_address": "MONIQUE MCGUIRE REALTY INC",
+  "attorney": "MONIQUE MCGUIRE REALTY INC",
+  "attorney_phone": "352-348-5191",
+  "property": "09-22-26-0400-51B-00000; 14704 OLD HIGHWAY 50 LOT 00000, Clermont, 34711",
+  "phones": "352-348-5191",
+  "emails": "",
+  "amount": "2000000",
+  "flags": "LAND; LISTED_1YR_PLUS",
+  "status": "FOR_SALE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\LISTINGS_STALE\\COUNTY_20261206_2008\\SLOAN_JIMMY_H_BILLIE_JANE__Z2054327211",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/14704-Old-Highway-50-0-Clermont-FL-34711/2054327211_zpid/",
+  "engine": "listings_stale",
+  "missing_docs": "",
+  "extra": "{\"days_on_market\": 1632, \"price_cuts\": 0, \"motivation_score\": 44.0, \"opening_offer_50pct\": 1000000, \"flood_zone\": \"A\", \"list_to_just_value\": 8.69, \"owner_mailing\": \"14704 OLD HIGHWAY 50, CLERMONT, FL, 34711\", \"acres\": 17.629}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,8 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "opening the county site", "ts": "07:52:22"}
+{"t": "progress", "done": 0, "total": 2, "msg": "DEED 2026145253", "ts": "07:52:36"}
+{"t": "lead", "record_number": "2026145253", "subject": "JACKSON ALLEN LILLIAM IVETTE", "docs": "1", "ts": "07:52:43"}
+{"t": "progress", "done": 1, "total": 2, "msg": "", "ts": "07:52:43"}
+{"t": "progress", "done": 1, "total": 2, "msg": "DEED 2026145377", "ts": "07:52:43"}
+{"t": "lead", "record_number": "2026145377", "subject": "BARRETT ANTHONY WILLIAM", "docs": "1", "ts": "07:52:49"}
+{"t": "progress", "done": 2, "total": 2, "msg": "", "ts": "07:52:49"}
+{"t": "done", "code": 0, "summary": "2 documents, 0 PDFs saved", "ts": "07:52:49"}

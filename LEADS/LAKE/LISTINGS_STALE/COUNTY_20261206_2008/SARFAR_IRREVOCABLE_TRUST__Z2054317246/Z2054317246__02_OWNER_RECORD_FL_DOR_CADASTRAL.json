@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.769032,
+ "lon": -81.69004,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "02-20-26-0500-000-06700",
+  "OWN_NAME": "SARFAR IRREVOCABLE TRUST",
+  "OWN_ADDR1": "11157 ROCKLEDGE VIEW DR",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "WEST PALM BEACH",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 33412,
+  "PHY_ADDR1": "3412 LAKE DIANE RD",
+  "PHY_ZIPCD": 32778,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 92009,
+  "JV": 230000,
+  "LND_VAL": 230000,
+  "DOR_UC": "000"
+ }
+}

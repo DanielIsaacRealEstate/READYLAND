@@ -1,0 +1,25 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "record_number": "26-CP-000954",
+  "subject_name": "ADAM LEE JOHNSON",
+  "petitioner_name": "",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "property": "1700 Monroe Street, Fort Myers, FL 33901; 12585 New Brittany Blvd., Fort Myers, FL 33907",
+  "phones": "239-268-4669",
+  "emails": "notice@absolutelaw.net; emily@absolutelaw.net",
+  "flags": "REAL_PROPERTY; NO_ATTORNEY_LISTED",
+  "docs": "6",
+  "folder_path": "/workspace/pullers/sample/ADAM_LEE_JOHNSON"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

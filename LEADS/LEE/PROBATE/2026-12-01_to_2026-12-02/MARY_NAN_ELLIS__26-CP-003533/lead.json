@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "26-CP-003533",
+  "record_type": "Summary Administration, estate $1000 or more",
+  "filed_date": "12/02/2026",
+  "subject_name": "MARY NAN ELLIS",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\MARY_NAN_ELLIS__26-CP-003533",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254227951\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "KAREN CODDING",
+  "petitioner_address": "14300 Binghampton Dr., Fort Myers, FL 33905",
+  "attorney": "W. Willkomm",
+  "attorney_phone": "239-262-5303",
+  "date_of_death": "",
+  "heirs": "KAREN CODDING (Petitioner)",
+  "property": "decedent last address: 2619 Forum Blvd., Fort Myers, FL 33905",
+  "phones": "239-262-5303; 239-262-6030",
+  "emails": "vic@swfloridalaw.com",
+  "flags": "REAL_PROPERTY; SUMMARY_ADMIN",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "in this estate and their estimated values, together with those assets claimed to be exempt: Assets Estimated Value Fifth Third Bank $5,497.00 100 Stock Shares 10.",
+  "beneficiaries_text": "NAME ADDRESS RELATIONSHIP YEAR OF BIRTH (if Minor) MICHAEL VERNON 9801 Spruce Woods Dr. Son N/A ELLIS Boynton Beach, FL 33473 JOSHUA ELLIS 1011 Kupulau Dr. Grandson N/A Kihei, Hawaii 96753 JORDAN LEE 3051 Hebron Rd. Granddaughter N/A ALEXANDER Hendersonville, NC 287 39 BRIAN DANIEL ELLIS 923ElanDr. Grandson N/A Hood River, OR 97031",
+  "parties": [
+   {
+    "name": "KAREN CODDING",
+    "role": "Petitioner",
+    "attorney": "W. Willkomm",
+    "attorney_phone": "239-262-5303",
+    "dob": ""
+   },
+   {
+    "name": "MARY ELLIS",
+    "role": "Decedent",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": "2619 Forum Blvd., Fort Myers, FL 33905"
+ }
+}

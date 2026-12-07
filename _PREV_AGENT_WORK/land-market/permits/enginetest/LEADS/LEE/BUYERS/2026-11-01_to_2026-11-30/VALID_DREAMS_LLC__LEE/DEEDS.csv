@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,214527L2020090100,VALID DREAMS LLC,10/20/2026,14919,1,14919.0,2026000277420,11,33974,LEHIGH ACRES,10341,0.2374,LEHIGH ACRES UNIT 2 BLK 9 PB 18 PG 55 LOT 10 LESS SUBSURFACE RIGHTS ASSESSED UND,"4164 AUSTIN BLUFFS PKWY #177, COLORADO SPRINGS, CO, 80918"

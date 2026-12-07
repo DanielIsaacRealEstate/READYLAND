@@ -1,0 +1,11 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "opening the county site", "ts": "07:51:23"}
+{"t": "progress", "done": 0, "total": 3, "msg": "DEED 2026145253", "ts": "07:51:33"}
+{"t": "lead", "record_number": "2026145253", "subject": "JACKSON ALLEN LILLIAM IVETTE", "docs": "1", "ts": "07:51:39"}
+{"t": "progress", "done": 1, "total": 3, "msg": "", "ts": "07:51:39"}
+{"t": "progress", "done": 1, "total": 3, "msg": "DEED 2026145377", "ts": "07:51:39"}
+{"t": "lead", "record_number": "2026145377", "subject": "BARRETT ANTHONY WILLIAM", "docs": "1", "ts": "07:51:44"}
+{"t": "progress", "done": 2, "total": 3, "msg": "", "ts": "07:51:44"}
+{"t": "progress", "done": 2, "total": 3, "msg": "DEED 2026145535", "ts": "07:51:44"}
+{"t": "lead", "record_number": "2026145535", "subject": "PRIOLA RITA A", "docs": "1", "ts": "07:51:48"}
+{"t": "progress", "done": 3, "total": 3, "msg": "", "ts": "07:51:48"}
+{"t": "done", "code": 0, "summary": "3 documents, 3 PDFs saved", "ts": "07:51:48"}

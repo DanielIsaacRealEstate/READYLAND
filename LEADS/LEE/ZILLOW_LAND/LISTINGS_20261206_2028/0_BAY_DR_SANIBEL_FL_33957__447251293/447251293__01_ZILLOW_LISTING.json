@@ -1,0 +1,145 @@
+{
+ "zpid": "447251293",
+ "palsId": "17711002_2260569",
+ "id": "447251293",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/1d335c6dbac102a5387158ded72f234e-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/0-Bay-Dr-Sanibel-FL-33957/447251293_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$2,500,000",
+ "unformattedPrice": 2500000,
+ "address": "0 Bay Dr, Sanibel, FL 33957",
+ "addressStreet": "0 Bay Dr",
+ "addressCity": "Sanibel",
+ "addressState": "FL",
+ "addressZipcode": "33957",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "19.15 acres",
+ "latLong": {
+  "latitude": 26.4428,
+  "longitude": -82.0801
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Abundant wildlife",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 447251293,
+   "streetAddress": "0 Bay Dr",
+   "zipcode": "33957",
+   "city": "Sanibel",
+   "state": "FL",
+   "latitude": 26.4428,
+   "longitude": -82.0801,
+   "price": 2500000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 149,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 2500000.0,
+   "timeOnZillow": 12894851000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 19.15,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/31845675ce71dd1de8b3f5778b7599c2-zillow_web_48_23.jpg",
+ "info6String": "Louise Hammarberg",
+ "brokerName": "Premier Sotheby's Int'l Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "1d335c6dbac102a5387158ded72f234e"
+   },
+   {
+    "photoKey": "6a099883fd73b90b4b4f34718a4f4bb0"
+   },
+   {
+    "photoKey": "fe6d123045f10681076b835856e30a08"
+   },
+   {
+    "photoKey": "30ea82c73ae1479977f06f6ec77cec49"
+   },
+   {
+    "photoKey": "915b72532ac6bc4de20d085690eeec29"
+   },
+   {
+    "photoKey": "11c347a239fe3b3030079a3bbcf1e39f"
+   },
+   {
+    "photoKey": "b7d994feb611796af0fdba61d03a346d"
+   },
+   {
+    "photoKey": "f72d3f88d9ba32627e67bfca7e8ee268"
+   },
+   {
+    "photoKey": "44658e6ccfda6ac9cbf6eb70e9782a94"
+   },
+   {
+    "photoKey": "00b494ff08db5d746fefd63c7fe73839"
+   },
+   {
+    "photoKey": "38543d8286bf8780896933844e89ff12"
+   },
+   {
+    "photoKey": "b3fa7f1efd2eaa0b98096fa71a9cfda5"
+   },
+   {
+    "photoKey": "a0a518079898decb598c95256ed6200d"
+   },
+   {
+    "photoKey": "65bd13d8fb53cdeb26840d45b50e9e28"
+   },
+   {
+    "photoKey": "6274b4e15626faa2c25ad40d0b0274a0"
+   },
+   {
+    "photoKey": "c1e6e33a6aad5ba13f3c876c6176647a"
+   },
+   {
+    "photoKey": "c11a69905a5ba0a0215674389a3b044f"
+   },
+   {
+    "photoKey": "e4c79c7e2e6659732f335b0db2eae33c"
+   },
+   {
+    "photoKey": "aa5f79745a09ee18a29821082326aac6"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

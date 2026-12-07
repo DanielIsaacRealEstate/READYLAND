@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,294524L4000030110,REYNAERT CONTRACTING INC,09/16/2026,94500,1,94500.0,2026000248052,01,33908,FORT MYERS,15246,0.35,LOT AS DESC IN INST# 2023000250052,"10104 SUGAR MAPLE LN, FORT MYERS, FL, 33913"

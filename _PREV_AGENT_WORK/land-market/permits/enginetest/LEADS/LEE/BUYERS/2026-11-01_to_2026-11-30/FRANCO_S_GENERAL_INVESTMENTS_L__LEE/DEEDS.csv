@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,134426L1060550110,FRANCO'S GENERAL INVESTMENTS L,10/29/2026,18000,1,18000.0,2026000285262,01,33971,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 6 BLK 55 PB 15 PG 62 LOT 11,"217 SE 47TH TER, CAPE CORAL, FL, 33904"

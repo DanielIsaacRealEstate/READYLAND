@@ -1,0 +1,6 @@
+20:26:11 fetch layer: scrapling
+20:26:11 Lee: permits 2026-11-16..2026-11-30, deeds last 30 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:27:23   LEECO: 153 new SFR permits; details=on
+20:35:02    detail fail RES2026-09532: HTTP 429 from https://aca-prod.accela.com/LEECO/Cap/CapHome.aspx
+20:36:13    detail fail RES2026-09530: HTTP 429 from https://aca-prod.accela.com/LEECO/Cap/CapHome.aspx
+20:37:24    detail fail RES2026-09528: HTTP 429 from https://aca-prod.accela.com/LEECO/Cap/CapHome.aspx

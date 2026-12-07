@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,16432600000050030,MCP INV LLC,09/09/2026,165000,1,165000.0,2026000242446,01,33920,ALVA,72615,1.667,S 1/2 OF N 1/2 OF SE 1/4 OF SE 1/4 SECT 16 LESS 5.0020 LESS R/W OR 2026/2985,"14350 DUKE HWY, ALVA, FL, 33920"

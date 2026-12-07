@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "103269960",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "536 Evergreen Rd, North Fort Myers, FL 33903",
+  "petitioner_name": "",
+  "petitioner_address": "Compass Florida LLC",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "536 Evergreen Rd, North Fort Myers, FL 33903 (11.155 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "990000",
+  "flags": "STALE_366D; PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2034\\536_EVERGREEN_RD_NORTH_FORT_MYERS_FL_33903__103269960",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/536-Evergreen-Rd-North-Fort-Myers-FL-33903/103269960_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 11.155, \"days_on_market\": 366, \"opening_offer_50pct\": 495000, \"mls_id\": null, \"motivation_score\": 13.0, \"zip\": \"33903\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

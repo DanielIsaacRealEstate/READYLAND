@@ -1,0 +1,8 @@
+21:45:00 portal reachable (scrapling-http, HTTP 200)
+21:45:24 STOPPED: unexpected error: Exception: 
+                ---------------------
+                Failed to connect to browser
+                ---------------------
+                One of the causes coul
+21:45:24 NEXT STEP: RESUME; if it repeats, send the log to Grok Bot.
+21:45:24 (technical details saved to C:\Users\Owner\Desktop\READYLAND\runs\lee_probate\20261206-214455-range\crash.txt)

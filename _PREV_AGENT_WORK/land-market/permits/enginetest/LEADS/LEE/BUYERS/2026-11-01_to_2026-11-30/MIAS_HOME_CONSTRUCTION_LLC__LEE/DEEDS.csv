@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,014423C3024230260,MIAS HOME CONSTRUCTION LLC,09/25/2026,58000,1,58000.0,2026000258840,01,33909,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 34 BLK 2423 PB 16 PG 76 LOTS 26 + 27,"9 NW 8TH TER, CAPE CORAL, FL, 33993"

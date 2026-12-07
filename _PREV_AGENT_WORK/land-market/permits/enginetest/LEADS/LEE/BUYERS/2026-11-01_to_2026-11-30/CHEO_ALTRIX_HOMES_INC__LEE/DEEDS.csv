@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,284427L2080300170,RA CONSTRUCTION HOLDING LLC,10/29/2026,30000,1,30000.0,2026000285007,01,33972,LEHIGH ACRES,21784,0.5001,LEHIGH ACRES UNIT 8 BLK 30 DB 252 PG 466 LOT 17,"327 PEERLESS ST, LEHIGH ACRES, FL, 33974"

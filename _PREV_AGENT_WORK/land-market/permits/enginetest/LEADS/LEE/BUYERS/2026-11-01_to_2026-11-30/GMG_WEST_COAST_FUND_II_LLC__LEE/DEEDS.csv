@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,234527L4090210120,GMG WEST COAST FUND II LLC,10/29/2026,13267,1,13267.0,2026000288889,01,33974,LEHIGH ACRES,9801,0.225,LEHIGH ACRES UNIT 9 BLK 21 PB 20 PG 29 LOT 12,"12601 NEW BRITTANY BLVD #19, FORT MYERS, FL, 33907"

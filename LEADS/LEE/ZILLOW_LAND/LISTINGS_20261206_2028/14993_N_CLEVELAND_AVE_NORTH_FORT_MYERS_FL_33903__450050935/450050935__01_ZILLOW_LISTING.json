@@ -1,0 +1,101 @@
+{
+ "zpid": "450050935",
+ "palsId": "670004_225018429",
+ "id": "450050935",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/7c25d532f1558e89d7aac63eb0766b11-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/14993-N-Cleveland-Ave-North-Fort-Myers-FL-33903/450050935_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$10,000,000",
+ "unformattedPrice": 10000000,
+ "address": "14993 N Cleveland AVE, NORTH FORT MYERS, FL 33903",
+ "addressStreet": "14993 N Cleveland AVE",
+ "addressCity": "North Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33903",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "9.71 acres",
+ "latLong": {
+  "latitude": 26.68149,
+  "longitude": -81.90225
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "656 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 450050935,
+   "streetAddress": "14993 N Cleveland AVE",
+   "zipcode": "33903",
+   "city": "North Fort Myers",
+   "state": "FL",
+   "latitude": 26.68149,
+   "longitude": -81.90225,
+   "price": 10000000.0,
+   "datePriceChanged": 1746082800000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 656,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 10000000.0,
+   "priceChange": 1500000,
+   "timeOnZillow": 56694777000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 9.71,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Premiere Plus Realty Company",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "7c25d532f1558e89d7aac63eb0766b11"
+   },
+   {
+    "photoKey": "fab63207e0de53a53227c08c5a832930"
+   },
+   {
+    "photoKey": "6418dfe2abec10d0cb52559c695e4d9b"
+   },
+   {
+    "photoKey": "37a0033b0fbe184a09b49fdccf32fdb6"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

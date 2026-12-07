@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,144527L1020090120,KINGDOM FAITH BUILDERS LLC,10/09/2026,16000,1,16000.0,2026000277022,30,33974,LEHIGH ACRES,11117,0.2552,LEHIGH ACRES UNIT 2 BLK 9 PB 15 PG 130 LOT 12,"4507 9TH ST W #J11, BRADENTON, FL, 34207"

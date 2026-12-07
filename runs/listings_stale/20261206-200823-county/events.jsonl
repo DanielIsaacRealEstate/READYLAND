@@ -1,0 +1,132 @@
+{"t": "progress", "done": 7, "total": 7, "msg": "Lake Zillow $0-9999 page 1", "ts": "20:11:32"}
+{"t": "progress", "done": 25, "total": 25, "msg": "Lake Zillow $10000-19999 page 1", "ts": "20:11:33"}
+{"t": "progress", "done": 66, "total": 66, "msg": "Lake Zillow $20000-29999 page 1", "ts": "20:11:34"}
+{"t": "progress", "done": 74, "total": 74, "msg": "Lake Zillow $20000-29999 page 2", "ts": "20:11:35"}
+{"t": "progress", "done": 99, "total": 99, "msg": "Lake Zillow $30000-44999 page 1", "ts": "20:11:37"}
+{"t": "progress", "done": 127, "total": 127, "msg": "Lake Zillow $45000-59999 page 1", "ts": "20:11:38"}
+{"t": "progress", "done": 168, "total": 168, "msg": "Lake Zillow $60000-79999 page 1", "ts": "20:11:39"}
+{"t": "progress", "done": 178, "total": 178, "msg": "Lake Zillow $60000-79999 page 2", "ts": "20:11:40"}
+{"t": "progress", "done": 215, "total": 215, "msg": "Lake Zillow $80000-99999 page 1", "ts": "20:11:41"}
+{"t": "progress", "done": 256, "total": 256, "msg": "Lake Zillow $100000-149999 page 1", "ts": "20:11:42"}
+{"t": "progress", "done": 263, "total": 263, "msg": "Lake Zillow $100000-149999 page 2", "ts": "20:11:44"}
+{"t": "progress", "done": 304, "total": 304, "msg": "Lake Zillow $150000-249999 page 1", "ts": "20:11:45"}
+{"t": "progress", "done": 343, "total": 343, "msg": "Lake Zillow $150000-249999 page 2", "ts": "20:11:46"}
+{"t": "progress", "done": 384, "total": 384, "msg": "Lake Zillow $250000-499999 page 1", "ts": "20:11:48"}
+{"t": "progress", "done": 425, "total": 425, "msg": "Lake Zillow $250000-499999 page 2", "ts": "20:11:49"}
+{"t": "progress", "done": 466, "total": 466, "msg": "Lake Zillow $250000-499999 page 3", "ts": "20:11:50"}
+{"t": "progress", "done": 483, "total": 483, "msg": "Lake Zillow $250000-499999 page 4", "ts": "20:11:51"}
+{"t": "progress", "done": 524, "total": 524, "msg": "Lake Zillow $500000-999999 page 1", "ts": "20:11:52"}
+{"t": "progress", "done": 553, "total": 553, "msg": "Lake Zillow $500000-999999 page 2", "ts": "20:11:54"}
+{"t": "progress", "done": 594, "total": 594, "msg": "Lake Zillow $1000000-99999999 page 1", "ts": "20:11:55"}
+{"t": "progress", "done": 616, "total": 616, "msg": "Lake Zillow $1000000-99999999 page 2", "ts": "20:11:56"}
+{"t": "progress", "done": 25, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 1", "ts": "20:11:58"}
+{"t": "progress", "done": 50, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 2", "ts": "20:11:59"}
+{"t": "progress", "done": 75, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 3", "ts": "20:11:59"}
+{"t": "progress", "done": 100, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 4", "ts": "20:12:00"}
+{"t": "progress", "done": 125, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 5", "ts": "20:12:01"}
+{"t": "progress", "done": 150, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 6", "ts": "20:12:03"}
+{"t": "progress", "done": 175, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 7", "ts": "20:12:03"}
+{"t": "progress", "done": 195, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 8", "ts": "20:12:05"}
+{"t": "progress", "done": 216, "total": 270, "msg": "Lake LandWatch /acres-1-5 page 1", "ts": "20:12:06"}
+{"t": "progress", "done": 238, "total": 270, "msg": "Lake LandWatch /acres-1-5 page 2", "ts": "20:12:07"}
+{"t": "progress", "done": 261, "total": 270, "msg": "Lake LandWatch /acres-1-5 page 3", "ts": "20:12:08"}
+{"t": "progress", "done": 283, "total": 283, "msg": "Lake LandWatch /acres-1-5 page 4", "ts": "20:12:09"}
+{"t": "progress", "done": 306, "total": 306, "msg": "Lake LandWatch /acres-1-5 page 5", "ts": "20:12:10"}
+{"t": "progress", "done": 330, "total": 330, "msg": "Lake LandWatch /acres-1-5 page 6", "ts": "20:12:11"}
+{"t": "progress", "done": 352, "total": 352, "msg": "Lake LandWatch /acres-1-5 page 7", "ts": "20:12:12"}
+{"t": "progress", "done": 372, "total": 372, "msg": "Lake LandWatch /acres-1-5 page 8", "ts": "20:12:13"}
+{"t": "progress", "done": 393, "total": 393, "msg": "Lake LandWatch /acres-1-5 page 9", "ts": "20:12:14"}
+{"t": "progress", "done": 411, "total": 411, "msg": "Lake LandWatch /acres-1-5 page 10", "ts": "20:12:15"}
+{"t": "progress", "done": 430, "total": 430, "msg": "Lake LandWatch /acres-1-5 page 11", "ts": "20:12:16"}
+{"t": "progress", "done": 448, "total": 448, "msg": "Lake LandWatch /acres-5-20 page 1", "ts": "20:12:17"}
+{"t": "progress", "done": 471, "total": 471, "msg": "Lake LandWatch /acres-5-20 page 2", "ts": "20:12:18"}
+{"t": "progress", "done": 494, "total": 494, "msg": "Lake LandWatch /acres-5-20 page 3", "ts": "20:12:20"}
+{"t": "progress", "done": 514, "total": 514, "msg": "Lake LandWatch /acres-5-20 page 4", "ts": "20:12:21"}
+{"t": "progress", "done": 536, "total": 536, "msg": "Lake LandWatch /acres-5-20 page 5", "ts": "20:12:22"}
+{"t": "progress", "done": 553, "total": 553, "msg": "Lake LandWatch /acres-5-20 page 6", "ts": "20:12:23"}
+{"t": "progress", "done": 578, "total": 578, "msg": "Lake LandWatch /acres-over-20 page 1", "ts": "20:12:24"}
+{"t": "progress", "done": 603, "total": 603, "msg": "Lake LandWatch /acres-over-20 page 2", "ts": "20:12:25"}
+{"t": "progress", "done": 607, "total": 607, "msg": "Lake LandWatch /acres-over-20 page 3", "ts": "20:12:26"}
+{"t": "lead", "record_number": "Z2054315186", "subject": "DEBAR PROPERTIES LLC", "docs": "0", "ts": "20:12:49"}
+{"t": "progress", "done": 1, "total": 15, "msg": "Lake listings (1 stale)", "ts": "20:12:49"}
+{"t": "lead", "record_number": "Z2054315020", "subject": "MC LEOD JOHN D JR & SHERRY S", "docs": "0", "ts": "20:12:56"}
+{"t": "progress", "done": 2, "total": 15, "msg": "Lake listings (2 stale)", "ts": "20:12:56"}
+{"t": "lead", "record_number": "Z2054327211", "subject": "SLOAN JIMMY H & BILLIE JANE", "docs": "0", "ts": "20:13:09"}
+{"t": "progress", "done": 3, "total": 15, "msg": "Lake listings (3 stale)", "ts": "20:13:09"}
+{"t": "progress", "done": 7, "total": 7, "msg": "Lake Zillow $0-9999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 25, "total": 25, "msg": "Lake Zillow $10000-19999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 66, "total": 66, "msg": "Lake Zillow $20000-29999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 74, "total": 74, "msg": "Lake Zillow $20000-29999 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 99, "total": 99, "msg": "Lake Zillow $30000-44999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 127, "total": 127, "msg": "Lake Zillow $45000-59999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 168, "total": 168, "msg": "Lake Zillow $60000-79999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 178, "total": 178, "msg": "Lake Zillow $60000-79999 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 215, "total": 215, "msg": "Lake Zillow $80000-99999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 256, "total": 256, "msg": "Lake Zillow $100000-149999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 263, "total": 263, "msg": "Lake Zillow $100000-149999 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 304, "total": 304, "msg": "Lake Zillow $150000-249999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 343, "total": 343, "msg": "Lake Zillow $150000-249999 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 384, "total": 384, "msg": "Lake Zillow $250000-499999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 425, "total": 425, "msg": "Lake Zillow $250000-499999 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 466, "total": 466, "msg": "Lake Zillow $250000-499999 page 3", "ts": "20:16:18"}
+{"t": "progress", "done": 483, "total": 483, "msg": "Lake Zillow $250000-499999 page 4", "ts": "20:16:18"}
+{"t": "progress", "done": 524, "total": 524, "msg": "Lake Zillow $500000-999999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 553, "total": 553, "msg": "Lake Zillow $500000-999999 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 594, "total": 594, "msg": "Lake Zillow $1000000-99999999 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 616, "total": 616, "msg": "Lake Zillow $1000000-99999999 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 25, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 50, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 75, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 3", "ts": "20:16:18"}
+{"t": "progress", "done": 100, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 4", "ts": "20:16:18"}
+{"t": "progress", "done": 125, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 5", "ts": "20:16:18"}
+{"t": "progress", "done": 150, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 6", "ts": "20:16:18"}
+{"t": "progress", "done": 175, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 7", "ts": "20:16:18"}
+{"t": "progress", "done": 195, "total": 195, "msg": "Lake LandWatch /acres-under-1 page 8", "ts": "20:16:18"}
+{"t": "progress", "done": 216, "total": 270, "msg": "Lake LandWatch /acres-1-5 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 238, "total": 270, "msg": "Lake LandWatch /acres-1-5 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 261, "total": 270, "msg": "Lake LandWatch /acres-1-5 page 3", "ts": "20:16:18"}
+{"t": "progress", "done": 283, "total": 283, "msg": "Lake LandWatch /acres-1-5 page 4", "ts": "20:16:18"}
+{"t": "progress", "done": 306, "total": 306, "msg": "Lake LandWatch /acres-1-5 page 5", "ts": "20:16:18"}
+{"t": "progress", "done": 330, "total": 330, "msg": "Lake LandWatch /acres-1-5 page 6", "ts": "20:16:18"}
+{"t": "progress", "done": 352, "total": 352, "msg": "Lake LandWatch /acres-1-5 page 7", "ts": "20:16:18"}
+{"t": "progress", "done": 372, "total": 372, "msg": "Lake LandWatch /acres-1-5 page 8", "ts": "20:16:18"}
+{"t": "progress", "done": 393, "total": 393, "msg": "Lake LandWatch /acres-1-5 page 9", "ts": "20:16:18"}
+{"t": "progress", "done": 411, "total": 411, "msg": "Lake LandWatch /acres-1-5 page 10", "ts": "20:16:18"}
+{"t": "progress", "done": 430, "total": 430, "msg": "Lake LandWatch /acres-1-5 page 11", "ts": "20:16:18"}
+{"t": "progress", "done": 448, "total": 448, "msg": "Lake LandWatch /acres-5-20 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 471, "total": 471, "msg": "Lake LandWatch /acres-5-20 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 494, "total": 494, "msg": "Lake LandWatch /acres-5-20 page 3", "ts": "20:16:18"}
+{"t": "progress", "done": 514, "total": 514, "msg": "Lake LandWatch /acres-5-20 page 4", "ts": "20:16:18"}
+{"t": "progress", "done": 536, "total": 536, "msg": "Lake LandWatch /acres-5-20 page 5", "ts": "20:16:18"}
+{"t": "progress", "done": 553, "total": 553, "msg": "Lake LandWatch /acres-5-20 page 6", "ts": "20:16:18"}
+{"t": "progress", "done": 578, "total": 578, "msg": "Lake LandWatch /acres-over-20 page 1", "ts": "20:16:18"}
+{"t": "progress", "done": 603, "total": 603, "msg": "Lake LandWatch /acres-over-20 page 2", "ts": "20:16:18"}
+{"t": "progress", "done": 607, "total": 607, "msg": "Lake LandWatch /acres-over-20 page 3", "ts": "20:16:18"}
+{"t": "progress", "done": 1, "total": 15, "msg": "Lake listings", "ts": "20:16:18"}
+{"t": "progress", "done": 2, "total": 15, "msg": "Lake listings", "ts": "20:16:18"}
+{"t": "progress", "done": 3, "total": 15, "msg": "Lake listings", "ts": "20:16:18"}
+{"t": "lead", "record_number": "Z2054318564", "subject": "STAMEY JOHN W", "docs": "0", "ts": "20:16:27"}
+{"t": "progress", "done": 4, "total": 15, "msg": "Lake listings (4 stale)", "ts": "20:16:27"}
+{"t": "lead", "record_number": "Z448995302", "subject": "SUMMERALL AVE & SR 19 LOT 00000, Tavares, 32778", "docs": "0", "ts": "20:16:31"}
+{"t": "progress", "done": 5, "total": 15, "msg": "Lake listings (5 stale)", "ts": "20:16:31"}
+{"t": "lead", "record_number": "Z2060270619", "subject": "STILLING JERRY & JUNE", "docs": "0", "ts": "20:16:35"}
+{"t": "progress", "done": 6, "total": 15, "msg": "Lake listings (6 stale)", "ts": "20:16:35"}
+{"t": "lead", "record_number": "Z2060270629", "subject": "STILLING GERALD & JUNE E", "docs": "0", "ts": "20:16:39"}
+{"t": "progress", "done": 7, "total": 15, "msg": "Lake listings (7 stale)", "ts": "20:16:39"}
+{"t": "lead", "record_number": "Z2060270626", "subject": "STILLING GERALD A &", "docs": "0", "ts": "20:16:42"}
+{"t": "progress", "done": 8, "total": 15, "msg": "Lake listings (8 stale)", "ts": "20:16:42"}
+{"t": "lead", "record_number": "Z2054091308", "subject": "RICCI DAVID HOWARD", "docs": "0", "ts": "20:16:47"}
+{"t": "progress", "done": 9, "total": 15, "msg": "Lake listings (9 stale)", "ts": "20:16:47"}
+{"t": "lead", "record_number": "Z2054317246", "subject": "SARFAR IRREVOCABLE TRUST", "docs": "0", "ts": "20:16:51"}
+{"t": "progress", "done": 10, "total": 15, "msg": "Lake listings (10 stale)", "ts": "20:16:51"}
+{"t": "lead", "record_number": "Z441281281", "subject": "TANG CHARLIE & VAN C", "docs": "0", "ts": "20:16:56"}
+{"t": "progress", "done": 11, "total": 15, "msg": "Lake listings (11 stale)", "ts": "20:16:56"}
+{"t": "lead", "record_number": "Z2052856517", "subject": "TODD MARY K", "docs": "0", "ts": "20:17:00"}
+{"t": "progress", "done": 12, "total": 15, "msg": "Lake listings (12 stale)", "ts": "20:17:00"}
+{"t": "lead", "record_number": "Z339923526", "subject": "TODD MARY K", "docs": "0", "ts": "20:17:05"}
+{"t": "progress", "done": 13, "total": 15, "msg": "Lake listings (13 stale)", "ts": "20:17:05"}
+{"t": "lead", "record_number": "Z449723834", "subject": "ARNOLD INDUSTRIES INC  ET AL", "docs": "0", "ts": "20:17:09"}
+{"t": "progress", "done": 14, "total": 15, "msg": "Lake listings (14 stale)", "ts": "20:17:09"}
+{"t": "lead", "record_number": "Z103281143", "subject": "SAWH DANNY D", "docs": "0", "ts": "20:17:12"}
+{"t": "progress", "done": 15, "total": 15, "msg": "Lake listings (15 stale)", "ts": "20:17:12"}
+{"t": "done", "code": 0, "summary": "15 stale land listings in Lake; skipped (bot wall): Realtor.com, Redfin; sheet: C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\LISTINGS_STALE\\LISTINGS_STALE_LAKE.xlsx", "ts": "20:17:13"}

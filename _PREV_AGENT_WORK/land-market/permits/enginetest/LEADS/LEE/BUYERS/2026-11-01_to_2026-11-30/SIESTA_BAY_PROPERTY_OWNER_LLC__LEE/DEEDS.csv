@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,124623010000A0030,SIESTA BAY PROPERTY OWNER LLC,09/24/2026,50000,1,50000.0,2026000254945,01,,FORT MYERS BEACH,12807,0.294,GULF CITY BLK A PB 8 PG 60 LOTS 3 + 5,"601 S HARBOUR ISLAND BLVD #109, TAMPA, FL, 33602"

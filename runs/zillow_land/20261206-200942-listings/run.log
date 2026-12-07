@@ -1,0 +1,31 @@
+20:10:12 Lee County, FL: Zillow region 80 - searching for-sale land
+20:10:15   tile has 7748 results (over Zillow's cap) - splitting into 4
+20:10:15   tile has 1491 results (over Zillow's cap) - splitting into 4
+20:10:17   Lee: tile done - 1 results (1 new), 1 listings so far
+20:10:19   Lee: tile done - 47 results (47 new), 48 listings so far
+20:10:21   tile has 923 results (over Zillow's cap) - splitting into 4
+20:10:21   Lee: tile done - 0 results (0 new), 48 listings so far
+20:10:23   Lee: tile done - 5 results (5 new), 53 listings so far
+20:10:48   Lee: tile done - 704 results (704 new), 757 listings so far
+20:10:55   Lee: tile done - 214 results (214 new), 971 listings so far
+20:11:05   short pause (16s) so Zillow does not flag the run
+20:11:29   Lee: tile done - 520 results (520 new), 1491 listings so far
+20:11:37   Lee: tile done - 208 results (208 new), 1699 listings so far
+20:11:38   tile has 4344 results (over Zillow's cap) - splitting into 4
+20:11:40   tile has 3077 results (over Zillow's cap) - splitting into 4
+20:11:41   tile has 1191 results (over Zillow's cap) - splitting into 4
+20:11:42   Lee: tile done - 0 results (0 new), 1699 listings so far
+20:12:06   Lee: tile done - 718 results (718 new), 2417 listings so far
+20:12:08   Lee: tile done - 0 results (0 new), 2417 listings so far
+20:12:13   short pause (18s) so Zillow does not flag the run
+20:12:40   Lee: tile done - 473 results (473 new), 2890 listings so far
+20:12:42   tile has 1381 results (over Zillow's cap) - splitting into 4
+20:12:50   Lee: tile done - 226 results (226 new), 3116 listings so far
+20:12:59   Lee: tile done - 249 results (249 new), 3365 listings so far
+20:13:00   blocked - cooling 20s
+20:13:20   blocked - cooling 39s
+20:14:00   blocked - cooling 83s
+20:15:23   Zillow blocked the fast method (bot check / HTTP 403 on https://www.zillow.com/async-create-) - trying the stealth browser
+20:19:19   blocked - cooling 16s
+20:19:36   blocked - cooling 31s
+20:20:08   blocked - cooling 89s

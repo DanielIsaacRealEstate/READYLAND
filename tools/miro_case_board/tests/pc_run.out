@@ -1,0 +1,53 @@
+PASS  T1 first build exits 0
+PASS  T1 exactly one frame; every shape is inside it; connectors attached
+PASS  T1 frame title has subject + case #
+PASS  T1 summary/contacts parsed onto the board
+PASS  T1 PR who is also a daughter = one merged person card
+PASS  T1 predeceased son is grey DECEASED
+PASS  T1 missing heir placeholder is red + circled
+PASS  T1 one pinned card per document with its local path
+PASS  T1 every document is wired to a person
+PASS  T1 8 red flags + liens + offer + timeline present
+PASS  T1 token not in output or logs
+PASS  T1 memory saved (state + lead folder + .url shortcut)
+PASS  T1 MASTER_LEADS: miro_board hyperlink on the right row; notes untouched
+PASS  T2 re-run: no duplicates and ZERO write calls
+PASS  T3 a new document adds exactly one document card (+ its string, + its timeline node); no duplicate frame
+PASS  T4 text you edited is never overwritten
+PASS  T4 STATUS: SIGNED -> green; UNSIGNED -> yellow; MISSING -> red
+PASS  T4 red circle follows the status (one dropped, one added)
+PASS  T5 a card you deleted stays deleted
+PASS  T5 a card you moved stays where you put it
+PASS  T5 --restore brings the deleted card back (no second frame)
+PASS  T7 frame deleted in Miro -> rebuilt once, with a note
+PASS  T8a state file lost -> recovered from lead folder, no duplicates
+PASS  T8b both memories lost -> frame found by title, nothing duplicated, user told
+PASS  T9 survives 429 + 500/503 + dropped connections and completes
+PASS  T9 a refused frame create is retried and succeeds
+PASS  T9 --dry-run draws an SVG preview and makes no Miro call
+PASS  T10 wrong token -> exit 2, plain advice, nothing built
+PASS  T10 wrong board -> exit 3
+PASS  T10 no token -> preview drawn, exit 2, points to README
+PASS  T11 empty folder still builds a placeholder board
+PASS  T11 missing folder -> exit 8, plain message
+PASS  T11 corrupt LEAD_SUMMARY / CONTACTS / lead.json / CASE_BOARD.json never crash it
+PASS  T14 apostrophes, & < > in names are escaped; spouse becomes the spouse card
+PASS  T15 40 docs / 9 heirs / 30 contacts builds; every card inside the frame
+PASS  T16 CASE_BOARD.json fills parcel, offer, lien, timeline, heirs (+ circle for MISSING)
+PASS  T12 two leads linked; the lead with no row is reported, not invented
+PASS  T12 sheet backup kept
+PASS  T12 sheet open in Excel -> exit 0, link queued, board still built
+PASS  T12 next run after Excel closes merges the queued link
+PASS  T13 second window -> ALREADY RUNNING, exit 1
+PASS  T13 stale lock from a crashed run is ignored
+PASS  MENU 1 -> list -> pick 1 -> board built -> quit
+PASS  --update-all re-syncs known boards, no duplicates
+PASS  REAL JORGE_MANUEL_PADRON_PORTIER (15 PDFs): builds, a card per PDF
+PASS  REAL ANTONIO_HERNANDEZ_RODRIGUEZ (9 PDFs): builds, a card per PDF
+PASS  REAL BARRY_LEE_LAMONDS (8 PDFs): builds, a card per PDF
+PASS  REAL re-run of 3 folders: zero writes, no duplicate frames
+PASS  REAL frames stack without overlapping
+PASS  BAT: 'MIRO CASE BOARD.bat <folder>' builds the board end to end
+PASS  BAT: a missing tool file is explained on one screen (exit 1)
+
+51/51 passed in 546s

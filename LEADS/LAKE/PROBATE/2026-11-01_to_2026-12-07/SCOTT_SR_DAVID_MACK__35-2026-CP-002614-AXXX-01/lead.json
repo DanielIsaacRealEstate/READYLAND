@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002614-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/12/2026",
+  "subject_name": "SCOTT SR, DAVID MACK",
+  "date_of_death": "04/30/2015",
+  "petitioner_name": "SCOTT, DAVID MACK",
+  "attorney": "SHIRLEY, RYAN",
+  "attorney_phone": "5616608613",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\SCOTT_SR_DAVID_MACK__35-2026-CP-002614-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"VyrpnFDOvV\", \"dockets\": 14, \"viewable\": 2, \"view_on_request\": [\"AFFIDAVIT OF SURVIVING HEIRS\", \"NOTICE REGARDING ORIGINAL WILL\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"PAID $345.00 ON RECEIPT 3255132, FULLY PAID\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\", \"COVER LETTER DATED\", \"ORDER OF SUMMARY ADMINISTRATION BOOK 6858 PAGE 815-816\", \"PETITIONER: SCOTT, DAVID MACK\", \"REPRESENTATIVE ATTORNEY: SHIRLEY, RYAN\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"ERECORDED DOCUMENT - ORDER OF SUMMARY ADMINISTRATION BOOK 6858 PAGE 815-816\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "SCOTT, DAVID MACK (Petitioner)",
+  "property": "",
+  "phones": "5616608613",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "SCOTT SR, DAVID MACK",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "12/11/1946"
+   },
+   {
+    "name": "SCOTT, DAVID MACK",
+    "role": "Petitioner",
+    "attorney": "SHIRLEY, RYAN",
+    "attorney_phone": "5616608613",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

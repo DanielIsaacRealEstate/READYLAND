@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002536-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/03/2026",
+  "subject_name": "COFFEY, MARY LOUISE WILLIAMS",
+  "date_of_death": "04/14/2026",
+  "petitioner_name": "EMERSON, TRAVIS",
+  "attorney": "BERGHOLTZ, RICHARD S",
+  "attorney_phone": "3527291523",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\COFFEY_MARY_LOUISE_WILLIAMS__35-2026-CP-002536-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; REAL_PROPERTY",
+  "extra": "{\"sid\": \"4wk7Rs1OPO\", \"dockets\": 15, \"viewable\": 2, \"view_on_request\": [\"NOTICE OF CONFIDENTIAL INFORMATION WITHIN COURT FILING\", \"DEATH CERTIFICATE\", \"DEATH CERTIFICATE\", \"DEATH CERTIFICATE\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"FORMAL NOTICE\", \"PAID $400.00 ON RECEIPT 3251484, FULLY PAID\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"NOTICE REGARDING ORIGINAL WILL\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "EMERSON, TRAVIS (Petitioner)",
+  "property": "23702 Wolf Branch Rd., Sorrento, FL 32776",
+  "phones": "3527291523; 352-383-4186",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "COFFEY, MARY LOUISE WILLIAMS",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "11/10/1941"
+   },
+   {
+    "name": "EMERSON, TRAVIS",
+    "role": "Petitioner",
+    "attorney": "BERGHOLTZ, RICHARD S",
+    "attorney_phone": "3527291523",
+    "dob": ""
+   },
+   {
+    "name": "BERGHOLTZ, RICHARD S",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

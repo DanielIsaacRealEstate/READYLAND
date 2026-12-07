@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "99337379",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "726 Gaylord Ave S, Lehigh Acres, FL 33974",
+  "petitioner_name": "",
+  "petitioner_address": "La Belle Mar Corp",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "726 Gaylord Ave S, Lehigh Acres, FL 33974 (10713.0 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "42000",
+  "flags": "STALE_144D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2031\\726_GAYLORD_AVE_S_LEHIGH_ACRES_FL_33974__99337379",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/726-Gaylord-Ave-S-Lehigh-Acres-FL-33974/99337379_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 10713.0, \"days_on_market\": 144, \"opening_offer_50pct\": 21000, \"mls_id\": null, \"motivation_score\": 4.8, \"zip\": \"33974\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

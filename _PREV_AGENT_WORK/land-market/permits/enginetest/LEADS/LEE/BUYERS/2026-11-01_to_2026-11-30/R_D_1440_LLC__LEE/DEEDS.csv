@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,064423C1042510240,R&D 1440 LLC,10/15/2026,135000,1,135000.0,2026000282802,01,33993,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 60 BLK 4251 PB 19 PG 167 LOTS 24 + 25,"5258 NW 110TH AVE, CORAL SPRINGS, FL, 33076"

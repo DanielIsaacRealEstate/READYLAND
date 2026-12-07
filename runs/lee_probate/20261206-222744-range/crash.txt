@@ -1,0 +1,43 @@
+=== 2026-12-06 22:29:49
+Traceback (most recent call last):
+  File "C:\Users\Owner\Desktop\READYLAND\engines\lee_probate\engine.py", line 420, in main
+    res = await pull_case(job, sess, creds, c, idx, len(rows))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\lee_probate\engine.py", line 224, in pull_case
+    detail = c.get("detail_html") or await watchdog(L.open_case(page, c["cid"], out), 90, "case page")
+                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\core\safety.py", line 85, in watchdog
+    return await asyncio.wait_for(coro, timeout=seconds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\tasks.py", line 520, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\lee_probate\lee_matrix_pull.py", line 284, in open_case
+    log("  case page %s len=%d head=%r" % (head.strip()[:20], len(resp), snippet), out)
+  File "C:\Users\Owner\Desktop\READYLAND\engines\lee_probate\lee_matrix_pull.py", line 34, in log
+    print(line, flush=True)
+OSError: [Errno 22] Invalid argument
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Owner\Desktop\READYLAND\core\job.py", line 133, in run
+    rc = asyncio.run(main_fn(self)) if asyncio.iscoroutinefunction(main_fn) else main_fn(self)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\lee_probate\engine.py", line 425, in main
+    job.record_error(cn, "case", e)
+  File "C:\Users\Owner\Desktop\READYLAND\core\job.py", line 122, in record_error
+    self.log("  SKIPPED %s at %s: %s (logged to errors.csv; Resume retries it)"
+  File "C:\Users\Owner\Desktop\READYLAND\core\job.py", line 65, in log
+    print(line, flush=True)
+OSError: [Errno 22] Invalid argument
+

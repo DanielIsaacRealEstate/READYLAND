@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,304424C3006780670,AVM AIR CONDITIONING INC +,09/30/2026,70000,1,70000.0,2026000260583,01,33990,CAPE CORAL,10498,0.241,CAPE CORAL UNIT 21 BLK 678 PB 13 PG 164 LOTS 67 + 68,"1440 SE 22ND TER, CAPE CORAL, FL, 33990"

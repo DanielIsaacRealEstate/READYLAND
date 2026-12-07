@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,364327L3010120380,HAMUTAN LLC,09/29/2026,8219,1,8219.0,2026000257478,11,33920,ALVA,12502,0.287,LEHIGH ACRES BLK 12 PB 15 PG 101 LOT 38,"1235 E BLVD, CHARLOTTE, NC, 28203"

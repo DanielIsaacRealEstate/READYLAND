@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,164427L209036013B,RAMSEL INVESTMENTS LLC,10/16/2026,16500,1,16500.0,2026000277021,01,33972,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 9 BLK 36 DB 254 PG 70 LOT 13 E 1/2,"1541 NW 118TH AVE, PEMBROKE PINES, FL, 33026"

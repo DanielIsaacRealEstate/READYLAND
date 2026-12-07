@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "26-CP-003238",
+  "record_type": "Formal Administration",
+  "filed_date": "10/30/2026",
+  "subject_name": "Richard J Stabile",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\RICHARD_J_STABILE__26-CP-003238",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254213295\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "Meredith Contente",
+  "petitioner_address": "",
+  "attorney": "Chad Brocato",
+  "attorney_phone": "954-998-7914",
+  "date_of_death": "",
+  "heirs": "Meredith Contente (Personal Representative)",
+  "property": "",
+  "phones": "954-998-7914; 786-800-9488; 866-344-9646; 877-709-3008",
+  "emails": "chad@mylawyer.legal; service@mylawyer.legal; fabian@mylawyer.legal; info@probaterecovery.com",
+  "flags": "",
+  "docs": "20"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "Richard Stabile",
+    "role": "Decedent",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "Meredith Contente",
+    "role": "Personal Representative",
+    "attorney": "Chad Brocato",
+    "attorney_phone": "954-998-7914",
+    "dob": ""
+   },
+   {
+    "name": "Patricia Stabile",
+    "role": "aka",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "Lee Health",
+    "role": "Creditor",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

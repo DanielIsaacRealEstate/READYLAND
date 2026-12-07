@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.760975,
+ "lon": -81.75659,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "01-20-25-0400-025-00000",
+  "OWN_NAME": "RICCI DAVID HOWARD",
+  "OWN_ADDR1": "19 WALNUT AVE",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "BALTIMORE",
+  "OWN_STATE": "MD",
+  "OWN_ZIPCD": 21206,
+  "PHY_ADDR1": "28432 S EICHELBERGER RD",
+  "PHY_ZIPCD": 32778,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 1212574,
+  "JV": 948951,
+  "LND_VAL": 948700,
+  "DOR_UC": "002"
+ }
+}

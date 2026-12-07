@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,144527L3140730350,AKG CONSTRUCTION INC,09/22/2026,13500,1,13500.0,2026000252668,01,33974,LEHIGH ACRES,10019,0.23,LEHIGH ACRES UNIT 14 BLK 73 PB 15 PG 147 LOT 35,"507 CALVIN AVE, LEHIGH ACRES, FL, 33972"

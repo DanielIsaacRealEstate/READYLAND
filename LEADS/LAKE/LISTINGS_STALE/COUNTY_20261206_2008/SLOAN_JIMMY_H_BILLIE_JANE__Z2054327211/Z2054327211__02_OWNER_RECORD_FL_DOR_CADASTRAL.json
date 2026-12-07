@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.566347,
+ "lon": -81.713005,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "09-22-26-0400-51B-00000",
+  "OWN_NAME": "SLOAN JIMMY H & BILLIE JANE",
+  "OWN_ADDR1": "14704 OLD HIGHWAY 50",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "CLERMONT",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 34711,
+  "PHY_ADDR1": "14704 OLD HIGHWAY 50",
+  "PHY_ZIPCD": 34711,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 1317680,
+  "JV": 230242,
+  "LND_VAL": 93928,
+  "DOR_UC": "001"
+ }
+}

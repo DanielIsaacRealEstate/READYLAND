@@ -1,0 +1,90 @@
+{
+ "zpid": "2096655401",
+ "palsId": "670004_226029686",
+ "id": "2096655401",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/2bb212928b9bc1ce71417b0e3bd8b3e0-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Happy-Dale-Ln-Estero-FL-33928/2096655401_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,031,568",
+ "unformattedPrice": 1031568,
+ "address": "HAPPY DALE RD, ESTERO, FL 33928",
+ "addressStreet": "HAPPY DALE RD",
+ "addressCity": "Estero",
+ "addressState": "FL",
+ "addressZipcode": "33928",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "20.06 acres",
+ "latLong": {
+  "latitude": 26.448969,
+  "longitude": -81.78143
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Expansive parcel",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2096655401,
+   "streetAddress": "HAPPY DALE RD",
+   "zipcode": "33928",
+   "city": "Estero",
+   "state": "FL",
+   "latitude": 26.448969,
+   "longitude": -81.78143,
+   "price": 1031568.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 110,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1031568.0,
+   "timeOnZillow": 9527978000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 20.06,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "EXP Realty LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "2bb212928b9bc1ce71417b0e3bd8b3e0"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

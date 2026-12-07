@@ -1,0 +1,7 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "searching 12/01/2026..12/02/2026", "ts": "07:19:56"}
+{"t": "progress", "done": 0, "total": 2, "msg": "35-2026-CP-002750-AXXX-01 NOBLES, CLYDE G.", "ts": "07:19:57"}
+{"t": "lead", "record_number": "35-2026-CP-002750-AXXX-01", "subject": "NOBLES, CLYDE G.", "docs": "0", "ts": "07:20:06"}
+{"t": "progress", "done": 1, "total": 2, "msg": "35-2026-CP-002749-AXXX-01 BABCOCK, ERNEST G.", "ts": "07:20:06"}
+{"t": "lead", "record_number": "35-2026-CP-002749-AXXX-01", "subject": "BABCOCK, ERNEST G.", "docs": "0", "ts": "07:20:09"}
+{"t": "progress", "done": 2, "total": 2, "msg": "done", "ts": "07:20:09"}
+{"t": "done", "code": 0, "summary": "2 case(s) pulled now, 2 of 2 complete with every viewable document; 6 filing(s) are 'view on request' and were flagged, not requested", "ts": "07:20:09"}

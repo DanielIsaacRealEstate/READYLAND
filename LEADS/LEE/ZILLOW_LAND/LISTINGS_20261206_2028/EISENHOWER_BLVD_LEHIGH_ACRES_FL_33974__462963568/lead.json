@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "462963568",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "Eisenhower Blvd, LEHIGH ACRES, FL 33974",
+  "petitioner_name": "",
+  "petitioner_address": "NRT Commercial LLC",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "Eisenhower Blvd, LEHIGH ACRES, FL 33974 (14.46 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "2892000",
+  "flags": "STALE_184D; PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\EISENHOWER_BLVD_LEHIGH_ACRES_FL_33974__462963568",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/Eisenhower-Blvd-Lehigh-Acres-FL-33974/462963568_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 14.46, \"days_on_market\": 184, \"opening_offer_50pct\": 1446000, \"mls_id\": null, \"motivation_score\": 9.1, \"zip\": \"33974\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

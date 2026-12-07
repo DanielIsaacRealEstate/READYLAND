@@ -1,0 +1,46 @@
+{
+ "row": {
+  "record_number": "26-CP-003239",
+  "record_type": "Disposition of Personal Property without Administration",
+  "filed_date": "10/30/2026",
+  "subject_name": "Anthony F Rubinski, Jr.",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\ANTHONY_F_RUBINSKI_JR__26-CP-003239",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254213469\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "Catherine Rubinski",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "Catherine Rubinski (Petitioner)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "flags": "NO_ATTORNEY_LISTED",
+  "docs": "5"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "Catherine Rubinski",
+    "role": "Petitioner",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "Anthony Rubinski",
+    "role": "Decedent",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "zpid": "103263605",
+ "palsId": "670004_222040060",
+ "id": "103263605",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/0d16f789abc6f093553627b5f9d1fc5a-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/17210-Wildcat-Dr-Fort-Myers-FL-33913/103263605_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$485,000",
+ "unformattedPrice": 485000,
+ "address": "17210 Wildcat DR, FORT MYERS, FL 33913",
+ "addressStreet": "17210 Wildcat DR",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33913",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "11 acres",
+ "latLong": {
+  "latitude": 26.49086,
+  "longitude": -81.57319
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Fabulous property",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103263605,
+   "streetAddress": "17210 Wildcat DR",
+   "zipcode": "33913",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.49086,
+   "longitude": -81.57319,
+   "price": 485000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 1082,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 485000.0,
+   "timeOnZillow": 93566244000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 129676.0,
+   "lotAreaValue": 11.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Realty World J. PAVICH R.E.",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "0d16f789abc6f093553627b5f9d1fc5a"
+   },
+   {
+    "photoKey": "fc3187189e6095085c04c8c1f8e72b5c"
+   },
+   {
+    "photoKey": "bffed9487a72e0a1a41ddd48650d9fc8"
+   },
+   {
+    "photoKey": "e9766673cf85d20b4b5c00358beaa46e"
+   },
+   {
+    "photoKey": "2c107a0d64372af28fb6cc15da50b403"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

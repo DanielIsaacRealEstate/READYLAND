@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,184423C2053030030,IRON B3 LLC,10/01/2026,88000,1,88000.0,2026000257686,01,33991,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 58 BLK 5303 PB 23 PG 141 LOTS 3 + 4,"9738 SW 135TH TER, MIAMI, FL, 33176"

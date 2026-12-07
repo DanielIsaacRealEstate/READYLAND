@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,0545211500000006A,SHM PINELAND LLC,09/25/2026,1423000,2,711500.0,2026000255736,05,33924,CAPTIVA,7606,0.1746,PARCEL OF LAND IN GOVT 1 SEC 05 TWP 45 RNG 15 AS DESC IN INSTRUMENT 202600025573,"14785 PRESTON RD #975, DALLAS, TX, 75254"

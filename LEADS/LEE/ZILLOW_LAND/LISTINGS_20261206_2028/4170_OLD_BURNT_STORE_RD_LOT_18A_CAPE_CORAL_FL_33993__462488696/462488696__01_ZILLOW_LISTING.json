@@ -1,0 +1,189 @@
+{
+ "zpid": "462488696",
+ "palsId": "24001_C7526132",
+ "id": "462488696",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/a37663780fae2193604f24ec72ba53fb-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/4170-Old-Burnt-Store-Rd-N-LOT-18A-Cape-Coral-FL-33993/462488696_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$350,000",
+ "unformattedPrice": 350000,
+ "address": "4170 OLD BURNT STORE RD LOT 18A, CAPE CORAL, FL 33993",
+ "addressStreet": "4170 OLD BURNT STORE RD LOT 18A",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33993",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "baths": 0.0,
+ "lotAreaString": "5.05 acres",
+ "latLong": {
+  "latitude": 26.736795,
+  "longitude": -82.05515
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Uninterrupted western exposure",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 462488696,
+   "streetAddress": "4170 OLD BURNT STORE RD LOT 18A",
+   "zipcode": "33993",
+   "city": "Cape Coral",
+   "state": "FL",
+   "latitude": 26.736795,
+   "longitude": -82.05515,
+   "price": 350000.0,
+   "bathrooms": 0.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 204,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 350000.0,
+   "timeOnZillow": 17637889000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "unit": "Lot 18A",
+   "lotAreaValue": 5.054,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/e39375731b4bce0deb161dcc85f92017-zillow_web_48_23.jpg",
+ "brokerName": "JOHN R. WOOD PROPERTIES",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "a37663780fae2193604f24ec72ba53fb"
+   },
+   {
+    "photoKey": "da95cb5987d1476a5fd219ab893e8331"
+   },
+   {
+    "photoKey": "56c1c64011b7a4ccef0dfbc3a05db295"
+   },
+   {
+    "photoKey": "2cf840f52256768833c46654c64ca9db"
+   },
+   {
+    "photoKey": "aaa24f0c42a60434c7c72d2c7b6870db"
+   },
+   {
+    "photoKey": "9bff5798771647d7ac130db26da4f96c"
+   },
+   {
+    "photoKey": "7aec1d741bcda3c200fd688edba22a94"
+   },
+   {
+    "photoKey": "7b050d797e060ac7aecbae8066dda4a6"
+   },
+   {
+    "photoKey": "fd2f74a87f6a7ebf698354ecb837ee7f"
+   },
+   {
+    "photoKey": "f9adb00d461ba2b8cadf8314dd3110eb"
+   },
+   {
+    "photoKey": "1dc6fd4aa58b0f4004ba0d38ad298e58"
+   },
+   {
+    "photoKey": "8eef775d58d7194bc78766372cddb99a"
+   },
+   {
+    "photoKey": "d4312810ef054edb43bc095222dfaea3"
+   },
+   {
+    "photoKey": "44c72bc48854fc2fb8c36560dd7bcc35"
+   },
+   {
+    "photoKey": "f6fe2ab244ba284d7976e95e0ed86b14"
+   },
+   {
+    "photoKey": "8b5d07c9ae10d1f99d8a0050fbc9d32c"
+   },
+   {
+    "photoKey": "478f62bdd2361d4c499611f92f9f1e63"
+   },
+   {
+    "photoKey": "7fe4d15c7417ab7ddbfa3e755156d927"
+   },
+   {
+    "photoKey": "9f9e2db2826d1de931b09d3900546c7f"
+   },
+   {
+    "photoKey": "66e87d8ef31fd95108a7781e22abc181"
+   },
+   {
+    "photoKey": "f09ebd33614f16e6cee0f444ffa4f850"
+   },
+   {
+    "photoKey": "619d41d3508ced6c1bb16311b4dde73e"
+   },
+   {
+    "photoKey": "73781f01485fbf526e99d8e74d612f5c"
+   },
+   {
+    "photoKey": "b9fe18d360593b92ec4abe1a878ba9b5"
+   },
+   {
+    "photoKey": "654916bc5d02f35e219ac678b50fb9d7"
+   },
+   {
+    "photoKey": "917925f3cd1e021c99b5da1d1faddcbb"
+   },
+   {
+    "photoKey": "e20e029d6093a66c72774f46acd1f680"
+   },
+   {
+    "photoKey": "7a0ee7e61ef59cbc7bebe2f48b79b6a3"
+   },
+   {
+    "photoKey": "1ca0f25df756d2526734a572f00a3044"
+   },
+   {
+    "photoKey": "71006001f249d68808e4301f41152198"
+   },
+   {
+    "photoKey": "d2dee7f94976e99eae9f6b22055ca226"
+   },
+   {
+    "photoKey": "7f99e913f91fb81c56f362daad8cd8be"
+   },
+   {
+    "photoKey": "aef7c2cffafa139a4173592c3b404982"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

@@ -1,0 +1,83 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002619-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/12/2026",
+  "subject_name": "GIANGROSSI, JEAN DELORES",
+  "date_of_death": "09/08/2026",
+  "petitioner_name": "WHETRO, VERONICA",
+  "attorney": "ROSENBERG, JOSHUA",
+  "attorney_phone": "3527223114",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\GIANGROSSI_JEAN_DELORES__35-2026-CP-002619-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"oy1wyFmAoR\", \"dockets\": 17, \"viewable\": 1, \"view_on_request\": [\"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"PAID FUNERAL BILL\", \"NOTICE REGARDING ORIGINAL WILL\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"PAID $345.00 ON RECEIPT 3255168, FULLY PAID\", \"FORMAL NOTICE\", \"DEATH CERTIFICATE\", \"DEATH CERTIFICATE\", \"PROOF OF SERVICE\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\", \"CHECKLIST FOR DETERMINING HOMESTEAD STATUS\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "WHETRO, VERONICA (Petitioner); PACHOKAS, GEORGE JOSEPH (Interested party); ARMAN, PAMELA (Interested party); GIANGROSSI, GENE MICHAEL (Interested party); GIANGROSSI, JOHN JOSEPH (Interested party)",
+  "property": "",
+  "phones": "3527223114; 352-722-3114",
+  "emails": "service@roselegalgroup.com",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "GIANGROSSI, JEAN DELORES",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "WHETRO, VERONICA",
+    "role": "Petitioner",
+    "attorney": "ROSENBERG, JOSHUA",
+    "attorney_phone": "3527223114",
+    "dob": ""
+   },
+   {
+    "name": "PACHOKAS, GEORGE JOSEPH",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "ARMAN, PAMELA",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "GIANGROSSI, GENE MICHAEL",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "GIANGROSSI, JOHN JOSEPH",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "ROSENBERG, JOSHUA",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "zpid": "2053595438",
+ "palsId": "32138004_2026005318",
+ "id": "2053595438",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/a92ebe380cc1062de66b14559043f7bf-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/17440-Richard-Rd-Fort-Myers-FL-33913/2053595438_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$245,000",
+ "unformattedPrice": 245000,
+ "address": "17440 Richard Rd, Fort Myers, FL 33913",
+ "addressStreet": "17440 Richard Rd",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33913",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.02 acres",
+ "latLong": {
+  "latitude": 26.541676,
+  "longitude": -81.66984
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Spacious property",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2053595438,
+   "streetAddress": "17440 Richard Rd",
+   "zipcode": "33913",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.541676,
+   "longitude": -81.66984,
+   "price": 245000.0,
+   "datePriceChanged": 1793257200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 310,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$5,000 (Oct 29)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 245000.0,
+   "priceChange": -5000,
+   "timeOnZillow": 26797946000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 5.018,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Starlink Realty, Inc",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "a92ebe380cc1062de66b14559043f7bf"
+   },
+   {
+    "photoKey": "e110d0dfb05b63ec5002f78803a8db52"
+   },
+   {
+    "photoKey": "7b9515a00a2218215576e7210a23adb9"
+   },
+   {
+    "photoKey": "195ecd8ebd21bc1b90e97cc11ef84eb0"
+   },
+   {
+    "photoKey": "c4fc6a7b567efb57b59a696591d8bcd0"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

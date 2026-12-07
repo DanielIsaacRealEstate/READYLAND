@@ -1,0 +1,126 @@
+{
+ "zpid": "462110948",
+ "palsId": "670004_226017994",
+ "id": "462110948",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/6970b1014eaaa4a251a518d9df80dd2c-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/12880-Tower-Rd-Bonita-Springs-FL-34135/462110948_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,500,000",
+ "unformattedPrice": 1500000,
+ "address": "12880 Tower RD, BONITA SPRINGS, FL 34135",
+ "addressStreet": "12880 Tower RD",
+ "addressCity": "Bonita Springs",
+ "addressState": "FL",
+ "addressZipcode": "34135",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "8.89 acres",
+ "latLong": {
+  "latitude": 26.350624,
+  "longitude": -81.73974
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Bonita grande frontage",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 462110948,
+   "streetAddress": "12880 Tower RD",
+   "zipcode": "34135",
+   "city": "Bonita Springs",
+   "state": "FL",
+   "latitude": 26.350624,
+   "longitude": -81.73974,
+   "price": 1500000.0,
+   "datePriceChanged": 1787036400000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 219,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1500000.0,
+   "priceChange": -300000,
+   "timeOnZillow": 18923847000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 8.89,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "John R Wood Properties",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "6970b1014eaaa4a251a518d9df80dd2c"
+   },
+   {
+    "photoKey": "e5d12a6180b940d325ecda0a0cd23fa9"
+   },
+   {
+    "photoKey": "ed435ba6bbfb260d7b3a02fc15a2eabf"
+   },
+   {
+    "photoKey": "a9b10357ece0246f44a10ad2483b7b56"
+   },
+   {
+    "photoKey": "8e9671474a5b8b14482033629631c2a5"
+   },
+   {
+    "photoKey": "0e7d47e8e7fc8d4a546405640ad2eef2"
+   },
+   {
+    "photoKey": "46aa582eef6da4f355abfd8bdffae659"
+   },
+   {
+    "photoKey": "8a38293a874de0a654c63d601536bd1d"
+   },
+   {
+    "photoKey": "22a101c36b56b813a925a4a2d3ce36c4"
+   },
+   {
+    "photoKey": "595581ca6b50d1db380fc3fd7719bc2f"
+   },
+   {
+    "photoKey": "d21a29b37b27209f496ca6d74588bde1"
+   },
+   {
+    "photoKey": "6fa3fcb5f07b884eb3ec3d915652d8ac"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

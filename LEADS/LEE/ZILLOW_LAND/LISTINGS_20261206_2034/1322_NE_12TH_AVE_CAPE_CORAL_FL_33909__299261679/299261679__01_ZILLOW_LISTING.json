@@ -1,0 +1,97 @@
+{
+ "zpid": "299261679",
+ "palsId": "32138004_2026015934",
+ "id": "299261679",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/eb9f016d4a935bf11bab607cf43852d9-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/1322-NE-12th-Ave-Cape-Coral-FL-33909/299261679_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$6,990,000",
+ "unformattedPrice": 6990000,
+ "address": "1322 NE 12th Ave, Cape Coral, FL 33909",
+ "addressStreet": "1322 NE 12th Ave",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33909",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "24.66 acres",
+ "latLong": {
+  "latitude": 26.677622,
+  "longitude": -81.951004
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Price cut: $510,000 (12/4)",
+ "contentType": "priceCut",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 299261679,
+   "streetAddress": "1322 NE 12th Ave",
+   "zipcode": "33909",
+   "city": "Cape Coral",
+   "state": "FL",
+   "latitude": 26.677622,
+   "longitude": -81.951004,
+   "price": 6990000.0,
+   "datePriceChanged": 1796371200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 241,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$510,000 (Dec 4)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 6990000.0,
+   "priceChange": -510000,
+   "timeOnZillow": 20852259000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 4091304.0,
+   "lotAreaValue": 24.665,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Century 21 AllPoints Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "eb9f016d4a935bf11bab607cf43852d9"
+   },
+   {
+    "photoKey": "9fe515bd0e84153eb05101ce26716a64"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

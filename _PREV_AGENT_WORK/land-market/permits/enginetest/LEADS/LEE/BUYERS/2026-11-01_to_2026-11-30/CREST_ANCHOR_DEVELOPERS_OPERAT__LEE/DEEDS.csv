@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,254322C1051890030,CREST ANCHOR DEVELOPERS OPERAT,09/15/2026,31719,1,31719.0,2026000244326,11,33993,CAPE CORAL,10629,0.244,CAPE CORAL UNIT 83 BLK 5189 PB 23 PG 49 LOTS 3 + 4,"1840 SE 18TH TER, HOMESTEAD, FL, 33035"

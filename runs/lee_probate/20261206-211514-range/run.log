@@ -1,0 +1,16 @@
+21:15:21 portal reachable (scrapling-http, HTTP 200)
+21:15:28 signed in
+21:20:09   submit by click: clicked
+21:20:33   window 12/01/2026..12/02/2026: 30 rows
+21:20:33 kept status FILED: 19 of 30
+21:20:33 6 case(s) to pull
+21:20:33 [1/6] 26-CP-003527 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-12-01_to_2026-12-02\PETER_JON_SECURE__26-CP-003527)
+21:20:33 [2/6] 26-CP-003528 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-12-01_to_2026-12-02\PAULETTE_C_WEATHERS__26-CP-003528)
+21:20:34   case page 200 len=46974 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+21:20:34 [3/6] 26-CP-003529 -> MANUEL_R_ROMAN__26-CP-003529 (1 docs)
+21:20:39   case page 200 len=50078 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+21:20:39 [4/6] 26-CP-003531 -> JOHN_EDWARD_MAYR__26-CP-003531 (3 docs)
+21:20:48   case page 200 len=86362 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+21:20:48 [5/6] 26-CP-003532 -> LINDA_E_HALLIBURTON__26-CP-003532 (10 docs)
+21:21:06   case page 200 len=48320 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+21:21:06 [6/6] 26-CP-003533 -> MARY_NAN_ELLIS__26-CP-003533 (2 docs)

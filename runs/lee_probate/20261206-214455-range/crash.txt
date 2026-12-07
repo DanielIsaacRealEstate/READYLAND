@@ -1,0 +1,35 @@
+=== 2026-12-06 21:45:24
+Traceback (most recent call last):
+  File "C:\Users\Owner\Desktop\READYLAND\core\job.py", line 133, in run
+    rc = asyncio.run(main_fn(self)) if asyncio.iscoroutinefunction(main_fn) else main_fn(self)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\lee_probate\engine.py", line 313, in main
+    page = await sess.open()
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\lee_probate\lee_matrix_pull.py", line 484, in open
+    self.browser = await zd.start(headless=not self.args.show,
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\zendriver\core\util.py", line 96, in start
+    return await Browser.create(config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\zendriver\core\browser.py", line 102, in create
+    await instance.start()
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\zendriver\core\browser.py", line 392, in start
+    raise Exception(
+Exception: 
+                ---------------------
+                Failed to connect to browser
+                ---------------------
+                One of the causes could be when you are running as root.
+                In that case you need to pass no_sandbox=True
+                
+

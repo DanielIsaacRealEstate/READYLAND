@@ -1,0 +1,7 @@
+{
+ "code": 1,
+ "leads": 0,
+ "summary": "BAD INPUT: invalid literal for int() with base 10: 'abc'",
+ "errors": 0,
+ "finished": "2026-12-06 20:37:52"
+}

@@ -1,0 +1,17 @@
+{
+ "source": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query",
+ "lat": 28.566347,
+ "lon": -81.713005,
+ "zones": [
+  "A"
+ ],
+ "features": [
+  {
+   "attributes": {
+    "FLD_ZONE": "A",
+    "ZONE_SUBTY": null,
+    "SFHA_TF": "T"
+   }
+  }
+ ]
+}

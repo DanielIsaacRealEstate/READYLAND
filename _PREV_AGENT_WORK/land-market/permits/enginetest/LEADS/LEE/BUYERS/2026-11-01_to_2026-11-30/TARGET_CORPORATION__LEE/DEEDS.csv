@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,094526L20300A0000,TARGET CORPORATION,10/28/2026,9000000,1,9000000.0,2026000280403,01,33913,FORT MYERS,912582,20.95,CREEKSIDE MARKETPLACE ANCHOR TRACT AS DESC IN INSTRUMENT 2026000258597,"1000 NICOLLET MALL TPN12H, MINNEAPOLIS, MN, 55403"

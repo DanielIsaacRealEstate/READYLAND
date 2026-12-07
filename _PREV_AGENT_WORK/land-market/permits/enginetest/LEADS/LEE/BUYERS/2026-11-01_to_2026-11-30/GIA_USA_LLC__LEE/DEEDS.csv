@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,254427L4060220150,GIA USA LLC,09/15/2026,25500,1,25500.0,2026000247107,01,33972,LEHIGH ACRES,21780,0.5,LEHIGH ACRES UNIT 6 BLK 22 DB 254 PG 45 LOT 15,"8042 SILVER BIRCH WAY, LEHIGH ACRES, FL, 33971"

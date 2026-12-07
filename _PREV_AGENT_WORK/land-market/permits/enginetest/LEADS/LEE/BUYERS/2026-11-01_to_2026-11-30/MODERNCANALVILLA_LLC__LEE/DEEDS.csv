@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,034523C1032880220,MODERNCANALVILLA LLC,10/22/2026,98000,1,98000.0,2026000278169,01,33914,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 66 BLK 3288 PB 22 PG 13 LOTS 22 + 23,"6443 SW 162ND AVE, MIAMI, FL, 33193"

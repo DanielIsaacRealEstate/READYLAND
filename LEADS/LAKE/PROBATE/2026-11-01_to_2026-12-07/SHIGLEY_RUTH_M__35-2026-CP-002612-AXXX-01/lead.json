@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002612-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/12/2026",
+  "subject_name": "SHIGLEY, RUTH M",
+  "date_of_death": "01/03/2026",
+  "petitioner_name": "GRAFFENBERG, LINDA 4712 BOILING BROOK PARKWAY",
+  "attorney": "PAUL, JONATHAN J A",
+  "attorney_phone": "3213840515",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\SHIGLEY_RUTH_M__35-2026-CP-002612-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"RJBWVFVzgA\", \"dockets\": 10, \"viewable\": 1, \"view_on_request\": [\"PETITION TO WAIVE BOND OF PERSONAL REPRESENTATIVE\", \"NOTICE OF TRUST FILED\", \"NOTICE OF FILING -\", \"DEATH CERTIFICATE\", \"NOTICE OF FILING -\", \"PAID FUNERAL BILL\", \"NOTICE OF CONFIDENTIAL INFORMATION\", \"PAID $400.00 ON RECEIPT 3254982, FULLY PAID\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "GRAFFENBERG, LINDA 4712 BOILING BROOK PARKWAY (Petitioner); GRAFFENBERG, LINDA (Trustee)",
+  "property": "",
+  "phones": "3213840515; 321-384-0515",
+  "emails": "jonathan@weissmanpaul.com",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "SHIGLEY, RUTH M",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "08/04/1933"
+   },
+   {
+    "name": "PAUL, JONATHAN J A",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "GRAFFENBERG, LINDA 4712 BOILING BROOK PARKWAY",
+    "role": "Petitioner",
+    "attorney": "PAUL, JONATHAN J A",
+    "attorney_phone": "3213840515",
+    "dob": ""
+   },
+   {
+    "name": "GRAFFENBERG, LINDA",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

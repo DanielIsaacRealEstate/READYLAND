@@ -1,0 +1,4 @@
+20:32:26 Lee County, FL: Zillow region 80 - searching for-sale land
+20:32:26 STOPPED search for Lee: TEST: simulated bot wall
+20:32:26 Lee: 0 matching listings
+20:32:26 STOPPED: Zillow blocked the search. The county site is rate-limiting / showing a bot check. Wait 20-30 min, then RESUME.

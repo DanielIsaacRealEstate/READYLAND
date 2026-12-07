@@ -1,0 +1,819 @@
+07:48:16 signed in
+07:48:16   court type Probate
+07:48:23   11/01/2026..12/07/2026 hit the 201-row cap - splitting
+07:48:28     the date range was split 1 time(s) to stay under the portal cap
+07:48:28 skipped 66 WILL ON DEPOSIT case(s) - no estate, not a lead
+07:48:28 129 case(s) to pull
+07:48:34 [1/129] 35-2026-CP-002650-AXXX-01 -> WRIGHT_RALPH_GEORGE__35-2026-CP-002650-AXXX-01 (2 open doc(s), 9 need a records request)
+07:49:21 [2/129] 35-2026-CP-002649-AXXX-01 -> VANNESS_RUSSELL_M__35-2026-CP-002649-AXXX-01 (2 open doc(s), 5 need a records request)
+07:49:45 [3/129] 35-2026-CP-002648-AXXX-01 -> HAMMOND_MARGARET_L__35-2026-CP-002648-AXXX-01 (2 open doc(s), 7 need a records request)
+07:51:17 [4/129] 35-2026-CP-002647-AXXX-01 -> WIDICAN_WILLIAM_M__35-2026-CP-002647-AXXX-01 (2 open doc(s), 23 need a records request)
+07:51:46 [5/129] 35-2026-CP-002646-AXXX-01 -> BLOODSWORTH_HUNTER_JOSEPH__35-2026-CP-002646-AXXX-01 (3 open doc(s), 15 need a records request)
+07:52:41 [6/129] 35-2026-CP-002643-AXXX-01 -> GROSS_SHEILA_DEANE__35-2026-CP-002643-AXXX-01 (2 open doc(s), 4 need a records request)
+07:53:06 [7/129] 35-2026-CP-002642-AXXX-01 -> RAHM_WILLIAM_OSWALD__35-2026-CP-002642-AXXX-01 (2 open doc(s), 10 need a records request)
+07:54:23 [8/129] 35-2026-CP-002641-AXXX-01 -> ROUGHGARDEN_STEPHEN_ADAM__35-2026-CP-002641-AXXX-01 (1 open doc(s), 3 need a records request)
+07:54:43 [9/129] 35-2026-CP-002640-AXXX-01 -> LOWERY_MARY__35-2026-CP-002640-AXXX-01 (2 open doc(s), 10 need a records request)
+07:55:59 [10/129] 35-2026-CP-002639-AXXX-01 -> TOUCHTON_UNA_B__35-2026-CP-002639-AXXX-01 (1 open doc(s), 5 need a records request)
+07:56:06 [11/129] 35-2026-CP-002638-AXXX-01 -> PIETRI_RONALD__35-2026-CP-002638-AXXX-01 (0 open doc(s), 4 need a records request)
+07:56:10 [12/129] 35-2026-CP-002637-AXXX-01 -> WHITE_RANDI_M__35-2026-CP-002637-AXXX-01 (1 open doc(s), 8 need a records request)
+07:56:20 [13/129] 35-2026-CP-002634-AXXX-01 -> QUIRK_GRACE_L__35-2026-CP-002634-AXXX-01 (6 open doc(s), 25 need a records request)
+07:56:53 [14/129] 35-2026-CP-002633-AXXX-01 -> CREMEANS_GARY_LEE__35-2026-CP-002633-AXXX-01 (2 open doc(s), 7 need a records request)
+07:57:09 [15/129] 35-2026-CP-002631-AXXX-01 -> ENGLEHART_MICHAEL_R__35-2026-CP-002631-AXXX-01 (2 open doc(s), 9 need a records request)
+07:57:47 [16/129] 35-2026-CP-002630-AXXX-01 -> PARHAM_WILLIAM__35-2026-CP-002630-AXXX-01 (1 open doc(s), 13 need a records request)
+07:57:58 [17/129] 35-2026-CP-002629-AXXX-01 -> SCOTT_GARY_A__35-2026-CP-002629-AXXX-01 (3 open doc(s), 13 need a records request)
+08:01:24 [18/129] 35-2026-CP-002628-AXXX-01 -> RODRIGUEZ_RAUL_F__35-2026-CP-002628-AXXX-01 (2 open doc(s), 10 need a records request)
+08:02:31 [19/129] 35-2026-CP-002627-AXXX-01 -> GEORGE_JOYCE_ANN__35-2026-CP-002627-AXXX-01 (2 open doc(s), 10 need a records request)
+08:04:45 [20/129] 35-2026-CP-002626-AXXX-01 -> ROSADO_RANDALL__35-2026-CP-002626-AXXX-01 (2 open doc(s), 2 need a records request)
+08:05:07 [21/129] 35-2026-CP-002622-AXXX-01 -> WIMMER_MARGARET__35-2026-CP-002622-AXXX-01 (2 open doc(s), 26 need a records request)
+08:05:44 [22/129] 35-2026-CP-002619-AXXX-01 -> GIANGROSSI_JEAN_DELORES__35-2026-CP-002619-AXXX-01 (1 open doc(s), 16 need a records request)
+08:06:05 [23/129] 35-2026-CP-002617-AXXX-01 -> GARCIA_LUZ_MARIA__35-2026-CP-002617-AXXX-01 (1 open doc(s), 15 need a records request)
+08:06:54 [24/129] 35-2026-CP-002616-AXXX-01 -> DAVIS_MATTHEW_AUTHOR__35-2026-CP-002616-AXXX-01 (2 open doc(s), 8 need a records request)
+08:07:11 [25/129] 35-2026-CP-002615-AXXX-01 -> BELLETTI_GEORGE_WILLIAM__35-2026-CP-002615-AXXX-01 (2 open doc(s), 3 need a records request)
+08:07:26 [26/129] 35-2026-CP-002614-AXXX-01 -> SCOTT_SR_DAVID_MACK__35-2026-CP-002614-AXXX-01 (2 open doc(s), 12 need a records request)
+08:08:25 [27/129] 35-2026-CP-002613-AXXX-01 -> BAILEY_JAMES_E__35-2026-CP-002613-AXXX-01 (2 open doc(s), 5 need a records request)
+08:08:40 [28/129] 35-2026-CP-002612-AXXX-01 -> SHIGLEY_RUTH_M__35-2026-CP-002612-AXXX-01 (1 open doc(s), 9 need a records request)
+08:08:49 [29/129] 35-2026-CP-002610-AXXX-01 -> EHSTER_JANET_Y__35-2026-CP-002610-AXXX-01 (1 open doc(s), 2 need a records request)
+08:08:56 [30/129] 35-2026-CP-002609-AXXX-01 -> FOX_BARI_W__35-2026-CP-002609-AXXX-01 (2 open doc(s), 11 need a records request)
+08:10:21 [31/129] 35-2026-CP-002608-AXXX-01 -> WEINBERG_ROGER_PETER__35-2026-CP-002608-AXXX-01 (1 open doc(s), 2 need a records request)
+08:10:30 [32/129] 35-2026-CP-002604-AXXX-01 -> SKEDEL_MARTIN_PAUL__35-2026-CP-002604-AXXX-01 (1 open doc(s), 10 need a records request)
+08:10:49 [33/129] 35-2026-CP-002603-AXXX-01 -> RAST_JAMES_DAVID__35-2026-CP-002603-AXXX-01 (2 open doc(s), 8 need a records request)
+08:11:07 [34/129] 35-2026-CP-002602-AXXX-01 -> HILL_PHYLLIS_E__35-2026-CP-002602-AXXX-01 (0 open doc(s), 4 need a records request)
+08:11:11 [35/129] 35-2026-CP-002601-AXXX-01 -> FIGUEROA_MARQUEZ_JOSEPHINE__35-2026-CP-002601-AXXX-01 (2 open doc(s), 12 need a records request)
+08:12:18 [36/129] 35-2026-CP-002600-AXXX-01 -> CASH_ROBERT_W__35-2026-CP-002600-AXXX-01 (1 open doc(s), 7 need a records request)
+08:12:27 [37/129] 35-2026-CP-002598-AXXX-01 -> GRACE_FRANK_V__35-2026-CP-002598-AXXX-01 (3 open doc(s), 7 need a records request)
+08:14:11 [38/129] 35-2026-CP-002597-AXXX-01 -> SHARPE_RUSSELL_EDWARD__35-2026-CP-002597-AXXX-01 (3 open doc(s), 10 need a records request)
+08:15:33 [39/129] 35-2026-CP-002593-AXXX-01 -> MINORI_THERESA_VERONICA__35-2026-CP-002593-AXXX-01 (1 open doc(s), 1 need a records request)
+08:16:03 [40/129] 35-2026-CP-002589-AXXX-01 -> KUTZLI_MARILYN_CLAY__35-2026-CP-002589-AXXX-01 (2 open doc(s), 17 need a records request)
+08:17:15 [41/129] 35-2026-CP-002588-AXXX-01 -> HUMPHREY_LINDA_MARCIA__35-2026-CP-002588-AXXX-01 (3 open doc(s), 22 need a records request)
+08:17:32 [42/129] 35-2026-CP-002587-AXXX-01 -> DENSLOW_LINDA_W__35-2026-CP-002587-AXXX-01 (2 open doc(s), 4 need a records request)
+08:17:45 [43/129] 35-2026-CP-002584-AXXX-01 -> HUMPHREY_THOMAS_RAY__35-2026-CP-002584-AXXX-01 (2 open doc(s), 21 need a records request)
+08:18:14 [44/129] 35-2026-CP-002581-AXXX-01 -> RADFORD_RONNIE_LEE__35-2026-CP-002581-AXXX-01 (2 open doc(s), 15 need a records request)
+08:19:19 [45/129] 35-2026-CP-002580-AXXX-01 -> BISHOP_JOHN_W__35-2026-CP-002580-AXXX-01 (2 open doc(s), 10 need a records request)
+08:19:59 [46/129] 35-2026-CP-002579-AXXX-01 -> WILSON_ANNETTE_ALICE__35-2026-CP-002579-AXXX-01 (3 open doc(s), 8 need a records request)
+08:20:53 [47/129] 35-2026-CP-002576-AXXX-01 -> GAY_JEANNINE_H__35-2026-CP-002576-AXXX-01 (2 open doc(s), 7 need a records request)
+08:21:54 [48/129] 35-2026-CP-002572-AXXX-01 -> RALBAG_ANNY__35-2026-CP-002572-AXXX-01 (1 open doc(s), 21 need a records request)
+08:22:04 [49/129] 35-2026-CP-002571-AXXX-01 -> SHIRANI_HEDAYAT__35-2026-CP-002571-AXXX-01 (2 open doc(s), 17 need a records request)
+08:24:05 [50/129] 35-2026-CP-002566-AXXX-01 -> STROKUS_MATTHEW_GENE__35-2026-CP-002566-AXXX-01 (2 open doc(s), 10 need a records request)
+08:24:25 [51/129] 35-2026-CP-002565-AXXX-01 -> TUCKER_JR_GEORGE_V__35-2026-CP-002565-AXXX-01 (2 open doc(s), 10 need a records request)
+08:24:40 [52/129] 35-2026-CP-002562-AXXX-01 -> JUSZKIEWICZ_ELIZABETH_RAE__35-2026-CP-002562-AXXX-01 (0 open doc(s), 4 need a records request)
+08:24:44 [53/129] 35-2026-CP-002559-AXXX-01 -> JONES_PEARLIE_M__35-2026-CP-002559-AXXX-01 (2 open doc(s), 5 need a records request)
+08:26:11 [54/129] 35-2026-CP-002558-AXXX-01 -> BRIGGS_JR_KENNETH_CLARK__35-2026-CP-002558-AXXX-01 (4 open doc(s), 6 need a records request)
+08:27:28 [55/129] 35-2026-CP-002555-AXXX-01 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LAKE\PROBATE\2026-11-01_to_2026-11-05\BAXTER_CHARLES_MULLANE__35-2026-CP-002555-AXXX-01)
+08:27:30 [56/129] 35-2026-CP-002554-AXXX-01 -> TUCKER_KATHRYN_MARGARET__35-2026-CP-002554-AXXX-01 (2 open doc(s), 21 need a records request)
+08:27:53 [57/129] 35-2026-CP-002549-AXXX-01 -> SMITH_CLAYTON_KENDAL__35-2026-CP-002549-AXXX-01 (1 open doc(s), 9 need a records request)
+08:28:19 [58/129] 35-2026-CP-002548-AXXX-01 -> SMITH_GWENDOLYN_P__35-2026-CP-002548-AXXX-01 (2 open doc(s), 6 need a records request)
+08:28:29 [59/129] 35-2026-CP-002547-AXXX-01 -> MCMURTREY_BETTY_J__35-2026-CP-002547-AXXX-01 (2 open doc(s), 15 need a records request)
+08:28:46 [60/129] 35-2026-CP-002546-AXXX-01 -> STETSON_GEOFFRY__35-2026-CP-002546-AXXX-01 (2 open doc(s), 9 need a records request)
+08:29:23 [61/129] 35-2026-CP-002545-AXXX-01 -> RICHARDS_KEITH__35-2026-CP-002545-AXXX-01 (1 open doc(s), 4 need a records request)
+08:29:29 [62/129] 35-2026-CP-002543-AXXX-01 -> HERRMAN_BLANCA_ROSA__35-2026-CP-002543-AXXX-01 (2 open doc(s), 14 need a records request)
+08:30:45 [63/129] 35-2026-CP-002541-AXXX-01 -> GREGORY_TERESA_ANN__35-2026-CP-002541-AXXX-01 (2 open doc(s), 18 need a records request)
+08:32:14 [64/129] 35-2026-CP-002538-AXXX-01 -> CASE_CORA_JEAN__35-2026-CP-002538-AXXX-01 (2 open doc(s), 10 need a records request)
+08:33:27 [65/129] 35-2026-CP-002537-AXXX-01 -> KAGALIS_EDITH__35-2026-CP-002537-AXXX-01 (2 open doc(s), 10 need a records request)
+08:34:06 [66/129] 35-2026-CP-002536-AXXX-01 -> COFFEY_MARY_LOUISE_WILLIAMS__35-2026-CP-002536-AXXX-01 (2 open doc(s), 12 need a records request)
+08:36:00 [67/129] 35-2026-CP-002535-AXXX-01 -> WEISS_MARY_ANN__35-2026-CP-002535-AXXX-01 (3 open doc(s), 18 need a records request)
+08:36:18 [68/129] 35-2026-CP-002533-AXXX-01 -> FOLSOM_JOHN_B__35-2026-CP-002533-AXXX-01 (4 open doc(s), 6 need a records request)
+08:36:58 [69/129] 35-2026-CP-002529-AXXX-01 -> HALL_MARK_STEVEN__35-2026-CP-002529-AXXX-01 (2 open doc(s), 3 need a records request)
+08:39:35   fetch error (Timeout, tier 1) Failed to perform, curl: (28) Failed to connect to courtreco - retry in 3s
+08:56:09   fetch error (Timeout, tier 1) Failed to perform, curl: (28) Connection timed out after 990 - retry in 9s
+08:57:45   fetch error (Error, tier 2) Page.goto: net::ERR_NETWORK_CHANGED at https://courtrecords. - retry in 17s
+08:58:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+08:58:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+08:58:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+08:58:48   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+08:59:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+08:59:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+08:59:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+08:59:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+09:00:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+09:00:41   SKIPPED 35-2026-CP-002525-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/1wkqYcmP93/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:00:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:00:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:00:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+09:01:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+09:01:41   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:01:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:01:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+09:02:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+09:02:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:02:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:02:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+09:03:04   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 35s
+09:03:46   SKIPPED 35-2026-CP-002524-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/bz0MpHp1Rl/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:03:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:03:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:03:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+09:04:17   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+09:04:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:04:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:04:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+09:05:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+09:05:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:05:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:05:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+09:06:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 31s
+09:06:51   SKIPPED 35-2026-CP-002523-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/7dkjmIPlBd/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:06:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:06:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:07:04   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+09:07:22   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+09:07:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:07:56   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:08:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+09:08:22   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+09:08:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:08:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:09:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+09:09:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+09:09:57   SKIPPED 35-2026-CP-002514-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/vvA2bT4pOb/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:09:57 [74/129] 35-2026-CP-002765-AXXX-01 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LAKE\PROBATE\NAME_WALTER_ROGELLS_JR\ROGELLS_JR_WALTER_F__35-2026-CP-002765-AXXX-01)
+09:09:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:10:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:10:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+09:10:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+09:10:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:11:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:11:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+09:11:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+09:12:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:12:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:12:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+09:12:41   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+09:13:15   SKIPPED 35-2026-CP-002764-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/rLRDksnv5x/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:13:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:13:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:13:28   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:13:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+09:14:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:14:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:14:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+09:14:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+09:15:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:15:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:15:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:15:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+09:16:14   SKIPPED 35-2026-CP-002763-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/3wLJnh4P8J/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:16:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:16:17   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:16:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+09:16:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+09:17:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:17:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:17:28   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:17:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+09:18:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:18:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:18:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+09:18:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+09:19:15   SKIPPED 35-2026-CP-002762-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/q9d7YfRpgD/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:19:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:19:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:19:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+09:19:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 37s
+09:20:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:20:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:20:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+09:20:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+09:21:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:21:32   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:21:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:21:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+09:22:25   SKIPPED 35-2026-CP-002761-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/wQBnrTZJ4Z/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:22:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:22:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:22:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+09:22:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+09:23:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:23:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:23:41   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+09:24:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 32s
+09:24:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:24:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:24:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+09:25:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+09:25:43   SKIPPED 35-2026-CP-002758-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/Dd1JLF3ylK/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:25:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:25:48   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:25:56   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:26:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+09:26:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:26:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:26:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:26:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+09:27:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:27:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:27:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:27:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+09:28:29   SKIPPED 35-2026-CP-002757-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/eDzAeTN5DQ/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:28:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:28:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:28:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+09:29:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+09:29:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:29:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:29:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+09:30:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+09:30:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:30:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:30:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+09:31:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+09:31:48   SKIPPED 35-2026-CP-002756-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/Bd8YoixMo5/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:31:48   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:31:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:32:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:32:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+09:32:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:32:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:32:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+09:33:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+09:33:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:33:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:33:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+09:34:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 32s
+09:34:45   SKIPPED 35-2026-CP-002755-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/wQB97cZJrd/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:34:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:34:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:34:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:35:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+09:35:48   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:35:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:36:01   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+09:36:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+09:36:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:36:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:37:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+09:37:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+09:37:50   SKIPPED 35-2026-CP-002754-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/8dQN9UJWzl/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:37:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:37:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:38:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+09:38:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+09:38:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:38:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:39:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+09:39:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+09:39:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:39:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:40:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+09:40:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+09:41:04   SKIPPED 35-2026-CP-002753-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/jrVXKHvkJD/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:41:04   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:41:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:41:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+09:41:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+09:42:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:42:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:42:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+09:42:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+09:43:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:43:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:43:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+09:43:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 31s
+09:44:11   SKIPPED 35-2026-CP-002752-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/Qr3Y8fQRgw/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:44:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:44:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+09:44:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+09:44:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+09:45:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:45:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:45:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+09:45:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+09:46:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:46:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:46:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+09:46:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+09:47:23   SKIPPED 35-2026-CP-002751-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/mM15Jf9ypw/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:47:23 [87/129] 35-2026-CP-002746-AXXX-01 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LAKE\PROBATE\NUMBER_35-2026-CP-002746-AXXX-01\WILLIAMS_ANNA_LOIS__35-2026-CP-002746-AXXX-01)
+09:47:23 [88/129] 35-2026-CP-002745-AXXX-01 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LAKE\PROBATE\2026-12-01_to_2026-12-02\AJRAM_ALLEA_OMAR__35-2026-CP-002745-AXXX-01)
+09:47:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:47:28   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:47:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+09:47:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+09:48:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:48:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:48:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+09:48:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+09:49:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:49:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:49:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+09:49:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+09:50:37   SKIPPED 35-2026-CP-002744-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/ZXe9Mc40Rv/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:50:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:50:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:50:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+09:51:04   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+09:51:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:51:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:51:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+09:52:04   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 32s
+09:52:41   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:52:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:52:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+09:53:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+09:53:45   SKIPPED 35-2026-CP-002743-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/Qr35BcQMPM/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:53:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:53:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:53:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+09:54:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+09:54:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:54:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:54:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:55:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+09:55:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:55:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:56:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+09:56:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+09:56:59   SKIPPED 35-2026-CP-002742-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/eDzkniNvLM/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+09:56:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:57:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+09:57:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+09:57:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+09:57:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+09:57:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+09:58:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+09:58:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+09:58:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+09:58:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+09:59:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+09:59:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+10:00:01   SKIPPED 35-2026-CP-002740-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/X9AZytKlRb/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:00:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:00:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:00:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+10:00:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+10:01:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:01:04   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:01:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:01:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+10:02:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:02:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:02:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+10:02:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 35s
+10:03:17   SKIPPED 35-2026-CP-002739-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/mM17Jc9Ddx/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:03:17   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:03:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:03:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:03:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+10:04:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:04:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:04:22   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+10:04:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+10:05:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:05:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:05:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+10:05:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+10:06:25   SKIPPED 35-2026-CP-002732-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/5dgbefpdmO/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:06:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:06:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:06:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:06:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+10:07:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:07:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:07:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:07:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+10:08:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:08:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:08:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:08:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 35s
+10:09:33   SKIPPED 35-2026-CP-002730-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/Ploq2cry9e/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:09:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:09:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:09:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:10:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+10:10:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:10:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:10:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:10:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 35s
+10:11:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:11:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:11:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+10:12:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+10:12:40   SKIPPED 35-2026-CP-002729-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/jryy7svzv8/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:12:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:12:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:12:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:13:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+10:13:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:13:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:13:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+10:14:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+10:14:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:14:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:15:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:15:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+10:15:58   SKIPPED 35-2026-CP-002728-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/RJOB3uVJ23/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:15:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:16:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:16:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:16:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+10:16:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:16:56   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:17:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:17:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+10:17:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:17:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:18:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:18:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 37s
+10:19:07   SKIPPED 35-2026-CP-002727-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/O5Pb7IKrz2/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:19:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:19:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:19:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+10:19:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+10:20:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:20:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:20:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:20:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+10:21:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:21:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:21:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+10:21:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 32s
+10:22:25   SKIPPED 35-2026-CP-002725-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/MdjLwTlJpD/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:22:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:22:28   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:22:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+10:22:48   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 35s
+10:23:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:23:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:23:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:23:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+10:24:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:24:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:24:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:25:01   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+10:25:40   SKIPPED 35-2026-CP-002724-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/nAXygtAO5y/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:25:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:25:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:25:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:26:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+10:26:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:26:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:26:56   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+10:27:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+10:27:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:27:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:27:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:28:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+10:28:43   SKIPPED 35-2026-CP-002723-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/AdAReHwq7R/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:28:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:28:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:28:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+10:29:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+10:29:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:29:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:29:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+10:30:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+10:30:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:30:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:31:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:31:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+10:31:58   SKIPPED 35-2026-CP-002722-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/g32bYFj7lM/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:31:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:32:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:32:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+10:32:31   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+10:32:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:33:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:33:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:33:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+10:34:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:34:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:34:22   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:34:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+10:35:12   SKIPPED 35-2026-CP-002721-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/YL0RBh10Wk/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:35:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:35:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:35:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+10:35:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+10:36:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:36:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:36:17   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:36:32   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+10:37:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:37:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:37:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+10:37:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+10:38:14   SKIPPED 35-2026-CP-002719-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/AdAv4twqmb/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:38:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:38:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:38:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:38:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+10:39:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:39:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:39:22   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:39:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 31s
+10:40:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:40:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:40:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+10:40:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+10:41:29   SKIPPED 35-2026-CP-002718-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/kJerehqPnV/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:41:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:41:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:41:41   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+10:41:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+10:42:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:42:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:42:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+10:42:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+10:43:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:43:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:43:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:43:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+10:44:39   SKIPPED 35-2026-CP-002717-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/nAXMoUAOv1/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:44:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:44:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:44:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:45:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+10:45:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:45:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:45:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:46:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+10:46:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:46:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:46:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:46:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+10:47:44   SKIPPED 35-2026-CP-002716-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/7dm2wIP2eK/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:47:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:47:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:47:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+10:48:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+10:48:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:48:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:48:48   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+10:49:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+10:49:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:49:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:49:59   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+10:50:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 37s
+10:51:02   SKIPPED 35-2026-CP-002714-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/3wRloU4lm1/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:51:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:51:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:51:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+10:51:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 31s
+10:52:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:52:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:52:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:52:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 32s
+10:53:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:53:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:53:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:53:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+10:54:13   SKIPPED 35-2026-CP-002713-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/pWN7KiykDk/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:54:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:54:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+10:54:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+10:54:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+10:55:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:55:17   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:55:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+10:55:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 37s
+10:56:17   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:56:22   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+10:56:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+10:56:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+10:57:26   SKIPPED 35-2026-CP-002712-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/rLQjnin0Xj/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+10:57:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:57:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:57:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+10:57:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+10:58:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+10:58:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+10:58:32   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+10:58:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+10:59:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+10:59:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+10:59:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+10:59:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+11:00:15   SKIPPED 35-2026-CP-002709-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/q9v5PTRZ2O/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:00:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:00:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:00:28   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:00:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+11:01:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:01:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:01:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+11:01:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+11:02:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:02:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:02:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+11:02:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+11:03:32   SKIPPED 35-2026-CP-002707-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/ZXd7yH40VJ/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:03:32   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:03:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:03:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+11:04:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+11:04:29   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:04:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:04:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+11:04:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+11:05:41   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:05:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:05:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:06:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+11:06:42   SKIPPED 35-2026-CP-002706-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/7dmKLFP2Dm/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:06:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:06:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:06:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:07:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+11:07:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:07:41   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:07:48   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+11:08:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+11:08:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:08:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:09:01   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+11:09:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+11:09:49   SKIPPED 35-2026-CP-002705-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/PloANSryR3/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:09:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:09:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:10:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:10:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 35s
+11:10:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:10:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:11:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:11:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+11:11:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:11:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:12:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:12:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+11:12:55   SKIPPED 35-2026-CP-002704-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/N3z2pc3yrb/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:12:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:12:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:13:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+11:13:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+11:13:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:13:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:14:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+11:14:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 25s
+11:14:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:14:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:15:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:15:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+11:15:50   SKIPPED 35-2026-CP-002700-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/Bdy1OhxqKV/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:15:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:15:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:16:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+11:16:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 35s
+11:16:56   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:17:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:17:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:17:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+11:17:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:18:00   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:18:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+11:18:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+11:19:08   SKIPPED 35-2026-CP-002699-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/vvzojS4Kkv/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:19:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:19:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:19:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:19:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+11:20:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:20:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:20:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+11:20:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+11:21:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:21:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:21:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:21:31   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+11:22:06   SKIPPED 35-2026-CP-002698-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/JdQXJuJwkK/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:22:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:22:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:22:17   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+11:22:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+11:23:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:23:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:23:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:23:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+11:24:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:24:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:24:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+11:24:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+11:25:19   SKIPPED 35-2026-CP-002695-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/q9vV2uRKA8/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:25:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:25:23   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:25:32   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:25:48   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 37s
+11:26:28   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:26:31   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:26:41   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+11:26:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+11:27:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:27:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:27:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+11:28:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+11:28:51   SKIPPED 35-2026-CP-002689-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/LnpV9TDBNJ/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:28:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:28:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:29:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:29:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+11:29:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:29:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:30:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+11:30:20   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+11:30:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:31:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:31:08   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 13s
+11:31:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+11:31:54   SKIPPED 35-2026-CP-002688-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/ypD82H4X3D/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:31:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:31:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:32:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+11:32:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+11:33:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:33:10   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:33:19   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+11:33:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 32s
+11:34:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:34:17   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:34:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+11:34:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+11:35:16   SKIPPED 35-2026-CP-002686-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/kJevoTqR33/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:35:16   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:35:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:35:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+11:35:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 31s
+11:36:21   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:36:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:36:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:36:51   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 31s
+11:37:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:37:31   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:37:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+11:37:55   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+11:38:35   SKIPPED 35-2026-CP-002684-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/RJO8VFVr9r/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:38:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:38:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:38:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+11:39:01   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+11:39:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:39:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:39:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:40:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 24s
+11:40:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:40:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:40:49   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+11:41:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 32s
+11:41:40   SKIPPED 35-2026-CP-002675-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/X9YzyCKQOe/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:41:40   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:41:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:41:50   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+11:42:03   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 26s
+11:42:31   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:42:36   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:42:45   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+11:43:01   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 37s
+11:43:43   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:43:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:43:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 19s
+11:44:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 37s
+11:44:57   SKIPPED 35-2026-CP-002674-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/3wRyAh4NAr/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:44:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:45:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:45:11   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+11:45:27   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 34s
+11:46:04   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:46:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:46:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 14s
+11:46:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 27s
+11:47:02   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:47:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 7s
+11:47:14   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:47:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+11:48:05   SKIPPED 35-2026-CP-002673-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/x7o1vC1KoZ/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:48:05   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:48:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:48:18   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 15s
+11:48:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 36s
+11:49:12   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:49:15   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:49:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+11:49:42   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 37s
+11:50:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:50:28   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 6s
+11:50:35   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+11:50:47   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 33s
+11:51:26   SKIPPED 35-2026-CP-002670-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/g32DlhjWBN/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:51:26   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:51:30   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:51:38   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+11:51:56   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 35s
+11:52:33   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:52:37   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:52:46   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+11:53:04   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 30s
+11:53:39   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:53:44   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:53:52   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 16s
+11:54:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 38s
+11:54:53   SKIPPED 35-2026-CP-002669-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/7dmPgfPmBW/parties after 4 tries (I (logged to errors.csv; Resume retries it)
+11:54:53   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 3s
+11:54:57   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:55:06   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 17s
+11:55:24   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 28s
+11:55:54   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:55:58   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 8s
+11:56:07   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 18s
+11:56:25   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 39s
+11:57:09   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 4s
+11:57:13   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 9s
+11:57:22   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 12s
+11:57:34   fetch error (Error, tier 3) It looks like you are using Playwright Sync API inside the a - retry in 29s
+11:58:09   SKIPPED 35-2026-CP-002668-AXXX-01 at case: could not load https://courtrecords.lakecountyclerk.org/sci/case/mMLP0h9KMb/parties after 4 tries (I (logged to errors.csv; Resume retries it)

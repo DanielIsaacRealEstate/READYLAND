@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,31452502000000530,SUNSHINE STATE GC LLC,10/30/2026,167000,1,167000.0,2026000286437,01,33912,FORT MYERS,13242,0.304,BRIARCREST S/D PB 42 PG 41 LOT 53,"15831 QUAIL TRAIL, FORT MYERS, FL, 33912"

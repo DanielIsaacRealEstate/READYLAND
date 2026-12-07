@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002637-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/16/2026",
+  "subject_name": "WHITE, RANDI M",
+  "date_of_death": "10/09/2026",
+  "petitioner_name": "MORRISON, MATTHEW T",
+  "attorney": "MORRISON, MATTHEW T",
+  "attorney_phone": "",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\WHITE_RANDI_M__35-2026-CP-002637-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"x7m3OT14je\", \"dockets\": 9, \"viewable\": 1, \"view_on_request\": [\"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"PAID $400.00 ON RECEIPT 3256276, FULLY PAID\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\", \"NOTICE OF FILING -\", \"WAIVER OF ACCOUNTING; PORTIONS OF PETITION FOR DISCHARGE; WAIVER OF SERVICE PETITION FOR DISCHARGE; RECEIPT OF BENEFICIARY; CONSENT TO DISCHARGE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "MORRISON, MATTHEW T (Petitioner); CAPITAL ONE, N.A. (Interested party)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "WHITE, RANDI M",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "MORRISON, MATTHEW T",
+    "role": "Petitioner",
+    "attorney": "MORRISON, MATTHEW T",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "CAPITAL ONE, N.A.",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

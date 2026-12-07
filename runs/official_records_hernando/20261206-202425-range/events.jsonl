@@ -1,0 +1,26 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "opening the county site", "ts": "20:24:27"}
+{"t": "progress", "done": 0, "total": 8, "msg": "LIS PENDENS1 2026075042", "ts": "20:24:35"}
+{"t": "lead", "record_number": "2026075042", "subject": "AANONSEN ERIC", "docs": "1", "ts": "20:24:49"}
+{"t": "progress", "done": 1, "total": 8, "msg": "", "ts": "20:24:49"}
+{"t": "progress", "done": 1, "total": 8, "msg": "LIS PENDENS 2026075089", "ts": "20:24:49"}
+{"t": "lead", "record_number": "2026075089", "subject": "DAVIS DARTHANIAL L", "docs": "1", "ts": "20:24:55"}
+{"t": "progress", "done": 2, "total": 8, "msg": "", "ts": "20:24:55"}
+{"t": "progress", "done": 2, "total": 8, "msg": "LIS PENDENS 2026075090", "ts": "20:24:55"}
+{"t": "lead", "record_number": "2026075090", "subject": "OBRIEN DONNA L", "docs": "1", "ts": "20:25:03"}
+{"t": "progress", "done": 3, "total": 8, "msg": "", "ts": "20:25:03"}
+{"t": "progress", "done": 3, "total": 8, "msg": "LIS PENDENS 2026075091", "ts": "20:25:03"}
+{"t": "lead", "record_number": "2026075091", "subject": "ROWE STEPHEN A", "docs": "1", "ts": "20:25:11"}
+{"t": "progress", "done": 4, "total": 8, "msg": "", "ts": "20:25:11"}
+{"t": "progress", "done": 4, "total": 8, "msg": "LIS PENDENS 2026075092", "ts": "20:25:11"}
+{"t": "lead", "record_number": "2026075092", "subject": "VAZQUEZ ANGEL LUIS RIVERA", "docs": "1", "ts": "20:25:17"}
+{"t": "progress", "done": 5, "total": 8, "msg": "", "ts": "20:25:17"}
+{"t": "progress", "done": 5, "total": 8, "msg": "LIS PENDENS 2026075093", "ts": "20:25:17"}
+{"t": "lead", "record_number": "2026075093", "subject": "SKINNER FRANK JOHN", "docs": "1", "ts": "20:25:25"}
+{"t": "progress", "done": 6, "total": 8, "msg": "", "ts": "20:25:25"}
+{"t": "progress", "done": 6, "total": 8, "msg": "LIS PENDENS 2026075094", "ts": "20:25:25"}
+{"t": "lead", "record_number": "2026075094", "subject": "RIVERA REIDY", "docs": "1", "ts": "20:25:31"}
+{"t": "progress", "done": 7, "total": 8, "msg": "", "ts": "20:25:31"}
+{"t": "progress", "done": 7, "total": 8, "msg": "LIS PENDENS1 2026075597", "ts": "20:25:31"}
+{"t": "lead", "record_number": "2026075597", "subject": "GIL HENRY FABIAN JIMENEZ", "docs": "1", "ts": "20:25:38"}
+{"t": "progress", "done": 8, "total": 8, "msg": "", "ts": "20:25:38"}
+{"t": "done", "code": 0, "summary": "8 documents, 8 PDFs saved", "ts": "20:25:38"}

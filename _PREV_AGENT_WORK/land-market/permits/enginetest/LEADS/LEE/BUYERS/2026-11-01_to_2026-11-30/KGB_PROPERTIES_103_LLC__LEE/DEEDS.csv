@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,25432701000070150,KGB PROPERTIES 103 LLC,10/21/2026,10000,1,10000.0,2026000290381,01,33920,ALVA,6011,0.138,CHARLESTON PARK BLK 7 PB 8 PG 44 LOT 15,"351 PRODUCTION BLVD, NAPLES, FL, 34104"

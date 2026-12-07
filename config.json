@@ -1,0 +1,13 @@
+{
+  "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS",
+  "proxy": {
+    "default": null
+  },
+  "ocr": false,
+  "ocr_max_pages_per_doc": 4,
+  "ocr_max_pages_per_lead": 30,
+  "show_browser": false,
+  "legacy_lead_dirs": [
+    "C:\\Users\\Owner\\Desktop\\LEE PROBATE\\leads"
+  ]
+}

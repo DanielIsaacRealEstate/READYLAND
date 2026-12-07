@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,054424C1035410170,ROYAL PARADISE CORP,10/07/2026,37000,1,37000.0,2026000262012,01,33909,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 47 PT 2 BLK 3541 PB 23 PG 119 LOTS 17 + 18,"1107 NE 17TH PL, CAPE CORAL, FL, 33909"

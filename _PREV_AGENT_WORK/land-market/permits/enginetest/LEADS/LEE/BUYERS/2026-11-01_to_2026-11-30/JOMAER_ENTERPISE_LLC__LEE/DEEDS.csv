@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,354426L1020130180,JOMAER ENTERPISE LLC,10/09/2026,29000,1,29000.0,2026000270697,01,33976,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 2 BLK 13 PB 15 PG 91 LOT 18,"3613 5TH ST SW, LEHIGH ACRES, FL, 33976"

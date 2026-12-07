@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026243978",
+  "record_type": "LIS PENDENS",
+  "filed_date": "12/01/2026",
+  "subject_name": "PALMER,YVONNE BRASTER",
+  "petitioner_name": "LAKEVIEW LOAN SERVICING LLC",
+  "property": "LT 59 PB 11 PG 38  COCOA HILLS SUBD S 20 T 24 R 36 SUBID BV",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\BREVARD\\OFFICIAL_RECORDS\\2026-12-01_to_2026-12-02\\PALMER_YVONNE_BRASTER__2026243978",
+  "docs": "1",
+  "url": "https://vaclmweb1.brevardclerk.us/AcclaimWeb/Details/Index/16943892",
+  "extra": "{\"book\": \"10784\", \"page\": \"1413\", \"book_type\": \"OR\", \"case_number\": \"05-2026-CA-060708-XXCA-BC\", \"doc_id\": \"16943892\", \"grantors\": [\"LAKEVIEW LOAN SERVICING LLC\"], \"grantees\": [\"PALMER,YVONNE BRASTER\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Brevard",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_brevard",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

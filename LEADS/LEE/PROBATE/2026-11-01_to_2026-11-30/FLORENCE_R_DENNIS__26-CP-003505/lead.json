@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "26-CP-003505",
+  "record_type": "Summary Administration, estate $1000 or more",
+  "filed_date": "11/30/2026",
+  "subject_name": "Florence R Dennis",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-11-01_to_2026-11-30\\FLORENCE_R_DENNIS__26-CP-003505",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254227107\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "M Bailey",
+  "petitioner_address": "",
+  "attorney": "Alexis Faulkner",
+  "attorney_phone": "239-542-0700",
+  "date_of_death": "",
+  "heirs": "M Bailey (Petitioner)",
+  "property": "",
+  "phones": "239-542-0700",
+  "emails": "",
+  "flags": "SUMMARY_ADMIN",
+  "docs": "10"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "M Bailey",
+    "role": "Petitioner",
+    "attorney": "Alexis Faulkner",
+    "attorney_phone": "239-542-0700",
+    "dob": ""
+   },
+   {
+    "name": "Florence Dennis",
+    "role": "aka",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

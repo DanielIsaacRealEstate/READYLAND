@@ -1,0 +1,202 @@
+{
+ "zpid": "2075809346",
+ "palsId": "32138004_225004135",
+ "id": "2075809346",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/f10ed80f008a7cbd701a7b99a0b575d0-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Cape-Coral-FL-33993/2075809346_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$350,000",
+ "unformattedPrice": 350000,
+ "address": "(undisclosed Address), Cape Coral, FL 33993",
+ "addressStreet": "(undisclosed Address)",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33993",
+ "isUndisclosedAddress": true,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.05 acres",
+ "latLong": {},
+ "isZillowOwned": false,
+ "flexFieldText": "Uninterrupted western exposure",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2075809346,
+   "streetAddress": "(undisclosed Address)",
+   "zipcode": "33993",
+   "city": "Cape Coral",
+   "state": "FL",
+   "price": 350000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 690,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 350000.0,
+   "timeOnZillow": 59624279000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 5.054,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "John R. Wood Properties",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "f10ed80f008a7cbd701a7b99a0b575d0"
+   },
+   {
+    "photoKey": "075b5ca790f02dc408b236bce12731ca"
+   },
+   {
+    "photoKey": "e1125d0cdc250c95e5836590818878df"
+   },
+   {
+    "photoKey": "dd584b155a04ee290fcc93aad9787749"
+   },
+   {
+    "photoKey": "69999800ec0498f0a331055b7cdd724a"
+   },
+   {
+    "photoKey": "451a3a4a9725204ba4beb611b067e1f7"
+   },
+   {
+    "photoKey": "25f6132d5d351d783656a9d089035e6f"
+   },
+   {
+    "photoKey": "b10c51046f5b95fe77f18e1cfcbcd3d3"
+   },
+   {
+    "photoKey": "0f575cef40da393ced40eb44648287d1"
+   },
+   {
+    "photoKey": "75c2804e029e291aae877dcbbacbdad8"
+   },
+   {
+    "photoKey": "06bd0b835a29fa676eaa858110f9aee4"
+   },
+   {
+    "photoKey": "1157f658bb307e79f0c63eda4ed4a1db"
+   },
+   {
+    "photoKey": "74c367aadd13b944ac8c8be23603d4c3"
+   },
+   {
+    "photoKey": "ef6ea24f6a8545880a48174c72e3c30e"
+   },
+   {
+    "photoKey": "21c6a3591c2cb79f0c9ebc92d87a2b4f"
+   },
+   {
+    "photoKey": "03ed5da6b9370570cd1dd4bb0fd552d3"
+   },
+   {
+    "photoKey": "315835338f29bbcb570b37d9fe4bb160"
+   },
+   {
+    "photoKey": "30f965a32b364d6c1f7eeb00b7cc5296"
+   },
+   {
+    "photoKey": "d4a5081afa87dc7f49f807c87ee4af60"
+   },
+   {
+    "photoKey": "dad1919283bdbe52424c7ef0089cc099"
+   },
+   {
+    "photoKey": "a2469c5aa3bcc66d7fca06d48e82db15"
+   },
+   {
+    "photoKey": "dbcec90c8b41b17389675e605a522e25"
+   },
+   {
+    "photoKey": "98428268ebac74e8a78f60d35d1abcff"
+   },
+   {
+    "photoKey": "3e5a61add1962097cf1afc6983baee37"
+   },
+   {
+    "photoKey": "b45584d78b74dc17e1b6d0649accb3d7"
+   },
+   {
+    "photoKey": "4628ec779a94c75c70388a37284e63e2"
+   },
+   {
+    "photoKey": "5ffde6593927d3ff2abaa26d3842047b"
+   },
+   {
+    "photoKey": "720206cb24b447fe25fe5967bfa71fb8"
+   },
+   {
+    "photoKey": "fd6f5421224957bf2c7274c4b3ea69f2"
+   },
+   {
+    "photoKey": "59515dbe3996febd28baf8f5cdf7b4ee"
+   },
+   {
+    "photoKey": "3316e0208ee55b4594ce3a0212b54f45"
+   },
+   {
+    "photoKey": "a304c2d2b656ebb1eb24a3e4444a8f46"
+   },
+   {
+    "photoKey": "4e58d6d49fa306ff4b54be422563f5cf"
+   },
+   {
+    "photoKey": "9112788995de5e91d3066a40f9dff309"
+   },
+   {
+    "photoKey": "8a9dbef563c20a6b38f2c34e28ffb30d"
+   },
+   {
+    "photoKey": "205c6a77e62c2340d1a95e72d71e207a"
+   },
+   {
+    "photoKey": "3a4765f328900147b63626a48039346e"
+   },
+   {
+    "photoKey": "325e01581147ad32f790b333a2044b51"
+   },
+   {
+    "photoKey": "82b6885c80c5e5314ffd6d233ac260c7"
+   },
+   {
+    "photoKey": "2100cddbf4182baa82de90db3e47df68"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

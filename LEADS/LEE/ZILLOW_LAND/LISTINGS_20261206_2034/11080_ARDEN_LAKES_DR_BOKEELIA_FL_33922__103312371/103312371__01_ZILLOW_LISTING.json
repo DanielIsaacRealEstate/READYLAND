@@ -1,0 +1,91 @@
+{
+ "zpid": "103312371",
+ "palsId": "32138004_2025020588",
+ "id": "103312371",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/3552ce3cd5f963782a5bc608fcd75104-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/11080-Arden-Lakes-Dr-Bokeelia-FL-33922/103312371_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$359,000",
+ "unformattedPrice": 359000,
+ "address": "11080 Arden Lakes Dr, Bokeelia, FL 33922",
+ "addressStreet": "11080 Arden Lakes Dr",
+ "addressCity": "Bokeelia",
+ "addressState": "FL",
+ "addressZipcode": "33922",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "19 acres",
+ "latLong": {
+  "latitude": 26.705627,
+  "longitude": -82.15898
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "381 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103312371,
+   "streetAddress": "11080 Arden Lakes Dr",
+   "zipcode": "33922",
+   "city": "Bokeelia",
+   "state": "FL",
+   "latitude": 26.705627,
+   "longitude": -82.15898,
+   "price": 359000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 381,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 359000.0,
+   "timeOnZillow": 32998886000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 646573.0,
+   "lotAreaValue": 19.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Rossman Realty Group Inc",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "3552ce3cd5f963782a5bc608fcd75104"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

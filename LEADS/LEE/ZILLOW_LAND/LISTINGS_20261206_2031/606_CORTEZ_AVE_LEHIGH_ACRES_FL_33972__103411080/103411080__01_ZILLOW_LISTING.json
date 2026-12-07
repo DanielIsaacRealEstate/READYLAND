@@ -1,0 +1,96 @@
+{
+ "zpid": "103411080",
+ "palsId": "128006_A12015098",
+ "id": "103411080",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/ed9bc24b811beb6589255f2810c44267-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/606-Cortez-Ave-Lehigh-Acres-FL-33972/103411080_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$45,000",
+ "unformattedPrice": 45000,
+ "address": "606 Cortez Ave, Lehigh Acres, FL 33972",
+ "addressStreet": "606 Cortez Ave",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33972",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "21,780 acres",
+ "latLong": {
+  "latitude": 26.622307,
+  "longitude": -81.63436
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Clean flat parcel",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103411080,
+   "streetAddress": "606 Cortez Ave",
+   "zipcode": "33972",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "latitude": 26.622307,
+   "longitude": -81.63436,
+   "price": 45000.0,
+   "datePriceChanged": 1780902000000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 209,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 45000.0,
+   "priceChange": 10000,
+   "timeOnZillow": 18064539000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 27455.0,
+   "lotAreaValue": 21780.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "Real Time Finders, LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "ed9bc24b811beb6589255f2810c44267"
+   },
+   {
+    "photoKey": "e5ea2b874ba6de07b473faa036638527"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

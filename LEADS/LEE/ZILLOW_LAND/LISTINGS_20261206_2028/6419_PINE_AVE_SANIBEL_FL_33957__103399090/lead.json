@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "103399090",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "6419 Pine Ave, Sanibel, FL 33957",
+  "petitioner_name": "",
+  "petitioner_address": "John R. Wood Properties",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "6419 Pine Ave, Sanibel, FL 33957 (5.15 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "4995000",
+  "flags": "STALE_198D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\6419_PINE_AVE_SANIBEL_FL_33957__103399090",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/6419-Pine-Ave-Sanibel-FL-33957/103399090_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 5.15, \"days_on_market\": 198, \"opening_offer_50pct\": 2497500, \"mls_id\": null, \"motivation_score\": 6.6, \"zip\": \"33957\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

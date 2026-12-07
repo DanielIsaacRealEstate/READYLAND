@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,064423C1042400450,THUNDER PRIME BUILDERS LLC,10/30/2026,55000,1,55000.0,2026000290086,01,33993,CAPE CORAL,14985,0.344,CAPE CORAL UNIT 60 BLK 4240 PB 19 PG 161 LOTS 45 THRU 47,"4122 SW 27TH PL, CAPE CORAL, FL, 33914"

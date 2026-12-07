@@ -1,0 +1,13 @@
+22:14:45 portal reachable (scrapling-http, HTTP 200)
+22:14:51 signed in
+22:15:12   submit by click: clicked
+22:15:46   window 10/01/2026..11/30/2026: 500 rows
+22:15:46   hit the 450-row cap - splitting into 10/01/2026..10/31/2026 and 11/01/2026..11/30/2026
+22:16:07   submit by click: clicked
+22:16:40   window 10/01/2026..10/31/2026: 444 rows
+22:17:01   submit by click: clicked
+22:17:31   window 11/01/2026..11/30/2026: 393 rows
+22:17:31 kept status FILED: 306 of 837
+22:17:31 2 case(s) to pull
+22:17:31 [1/2] 26-CP-003250 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-10-01_to_2026-10-31\AURELIA_CINTRON__26-CP-003250)
+22:17:31 [2/2] 26-CP-003234 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-10-01_to_2026-10-31\THEODORE_MINASSIAN__26-CP-003234)

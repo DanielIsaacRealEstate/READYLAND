@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002647-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/17/2026",
+  "subject_name": "WIDICAN, WILLIAM M.",
+  "date_of_death": "10/06/2026",
+  "petitioner_name": "WIDICAN, LISA",
+  "attorney": "HORTON, MICHAEL G",
+  "attorney_phone": "3523944008",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\WIDICAN_WILLIAM_M__35-2026-CP-002647-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"mM88vf9KPM\", \"dockets\": 25, \"viewable\": 2, \"view_on_request\": [\"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"PETITION TO DETERMINE EXEMPT PROPERTY\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"NOTICE REGARDING ORIGINAL WILL\", \"PAID FUNERAL BILL\", \"PAID $345.00 ON RECEIPT 3256971, FULLY PAID\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\", \"CHECKLIST FOR DETERMINING HOMESTEAD STATUS\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM SENT\", \"ORDER DETERMINING EXEMPT PROPERTY BOOK 6858 PAGE 459-459\", \"ORDER DETERMINING HOMESTEAD - REAL PROPERTY BOOK 6858 PAGE 460-461\", \"ORDER OF SUMMARY ADMINISTRATION BOOK 6858 PAGE 485-486\", \"PETITIONER: WIDICAN, LISA\", \"REPRESENTATIVE ATTORNEY: HORTON, MICHAEL G\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"ERECORDED DOCUMENT - ORDER DETERMINING EXEMPT PROPERTY BOOK 6858 PAGE 459-459\", \"ERECORDED DOCUMENT - ORDER DETERMINING HOMESTEAD - REAL PROPERTY BOOK 6858 PAGE 460-461\", \"ERECORDED DOCUMENT - ORDER OF SUMMARY ADMINISTRATION BOOK 6858 PAGE 485-486\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "WIDICAN, LISA (Petitioner); FRESENIUS KIDNEY CARE CLERMONT WEST, PBS PROBATE (Interested party)",
+  "property": "",
+  "phones": "3523944008",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "WIDICAN, WILLIAM M.",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "06/10/1964"
+   },
+   {
+    "name": "HORTON, MICHAEL G.",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "WIDICAN, LISA",
+    "role": "Petitioner",
+    "attorney": "HORTON, MICHAEL G",
+    "attorney_phone": "3523944008",
+    "dob": ""
+   },
+   {
+    "name": "FRESENIUS KIDNEY CARE CLERMONT WEST, PBS PROBATE",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

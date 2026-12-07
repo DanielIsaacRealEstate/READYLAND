@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002630-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION < $1000",
+  "filed_date": "11/13/2026",
+  "subject_name": "PARHAM, WILLIAM",
+  "date_of_death": "01/11/2026",
+  "petitioner_name": "PARHAM, JULLIETTA",
+  "attorney": "BOTTEX, MICHELLE",
+  "attorney_phone": "",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\PARHAM_WILLIAM__35-2026-CP-002630-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; HOMESTEAD_MENTIONED; REAL_PROPERTY; LAND_WORDS:lot 4; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"LndKviDKQK\", \"dockets\": 14, \"viewable\": 1, \"view_on_request\": [\"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"DEATH CERTIFICATE\", \"NOTICE OF CONFIDENTIAL INFORMATION\", \"NOTICE REGARDING ORIGINAL WILL\", \"PAID $235.00 ON RECEIPT 3255989, FULLY PAID\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\", \"FORMAL NOTICE\", \"CHECKLIST FOR DETERMINING HOMESTEAD STATUS\", \"PAID FUNERAL BILL\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "PARHAM, JULLIETTA (Petitioner); TRUIST BANK #8139, DCM SERVICES (Interested party)",
+  "property": "00 505 Lewis Street, Fruitland Park, FL 34731",
+  "phones": "352-394-2103; 352-394-2105",
+  "emails": "mbottex@bcnlawfirm.com",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "in this estate and their estimated values, together withthose assets claimed to be exempt: Assets Estimated Value Exempt Homestead Property located at $235,000.00 505 Lewis Street, Fruitland Park, FL 34731 Lot 4 in Pilgrim Terrace, a subdivision in the City ofFruitland Park, Florida, according to the plat thereof, recorded in Plat Book 22, page 52, Public Records ofLake County, Florida.",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "PARHAM, WILLIAM",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "09/23/1932"
+   },
+   {
+    "name": "PARHAM, JULLIETTA",
+    "role": "Petitioner",
+    "attorney": "BOTTEX, MICHELLE",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "TRUIST BANK #8139, DCM SERVICES",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

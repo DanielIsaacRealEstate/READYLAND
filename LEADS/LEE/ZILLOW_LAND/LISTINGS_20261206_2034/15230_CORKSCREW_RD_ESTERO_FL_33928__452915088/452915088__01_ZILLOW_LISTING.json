@@ -1,0 +1,105 @@
+{
+ "zpid": "452915088",
+ "palsId": "670004_226027510",
+ "id": "452915088",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/cffd01d14eb6e3c159df836697d885ee-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/15230-Corkscrew-Rd-Estero-FL-33928/452915088_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$12,000,000",
+ "unformattedPrice": 12000000,
+ "address": "15230 Corkscrew RD, ESTERO, FL 33928",
+ "addressStreet": "15230 Corkscrew RD",
+ "addressCity": "Estero",
+ "addressState": "FL",
+ "addressZipcode": "33928",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "11.41 acres",
+ "latLong": {
+  "latitude": 26.452274,
+  "longitude": -81.706245
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "131 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 452915088,
+   "streetAddress": "15230 Corkscrew RD",
+   "zipcode": "33928",
+   "city": "Estero",
+   "state": "FL",
+   "latitude": 26.452274,
+   "longitude": -81.706245,
+   "price": 12000000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 131,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 12000000.0,
+   "timeOnZillow": 11382042000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 11.41,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Platinum Real Estate",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "cffd01d14eb6e3c159df836697d885ee"
+   },
+   {
+    "photoKey": "db0b3dfa45b6dce8744cc198eb80cf94"
+   },
+   {
+    "photoKey": "0efcf4fee0f5b35e263b948144df7f29"
+   },
+   {
+    "photoKey": "18c117f5bf4cd87857ebf5b630f5d6e4"
+   },
+   {
+    "photoKey": "837f49be054e8b5fe0f7a9f3e124f51f"
+   },
+   {
+    "photoKey": "f8462ebf5904d78ebdd05a626a9256c1"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

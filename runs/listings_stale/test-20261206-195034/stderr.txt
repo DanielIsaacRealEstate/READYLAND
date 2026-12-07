@@ -1,0 +1,30 @@
+Traceback (most recent call last):
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 732, in _request_once
+    c.perform()
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\curl.py", line 505, in perform
+    self._check_error(ret, "perform")
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\curl.py", line 269, in _check_error
+    raise error
+curl_cffi.curl.CurlError: Failed to perform, curl: (28) Operation timed out after 600010 milliseconds with 15497647 out of 18416520 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Owner\Desktop\READYLAND\engines\listings_stale\engine.py", line 307, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\listings_stale\engine.py", line 191, in main
+    nal, nal_src = load_nal(s, county, cache, job.log)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\listings_stale\engine.py", line 91, in load_nal
+    r = s.get(urllib.parse.quote(DOR_FILE.format(y=y, n=hit[0]), safe=":/"), timeout=600)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 842, in get
+    return self.request(method="GET", url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 795, in request
+    return self._request_once(
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\site-packages\curl_cffi\requests\session.py", line 739, in _request_once
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.Timeout: Failed to perform, curl: (28) Operation timed out after 600010 milliseconds with 15497647 out of 18416520 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.

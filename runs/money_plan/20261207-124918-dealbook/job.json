@@ -1,0 +1,124 @@
+{
+ "job_id": "20261207-124918-dealbook",
+ "engine": "money_plan",
+ "mode": "dealbook",
+ "inputs": {
+  "lanes": [
+   "HEIR_VACANT",
+   "STALE_LISTING"
+  ],
+  "all_in_pct": 25,
+  "exit_pct": 65,
+  "min_retail": 100000
+ },
+ "name_variants": [],
+ "name_variants_struct": [],
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\money_plan\\20261207-124918-dealbook",
+ "run_label": "DEALBOOK_20261207_1249",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\MONEY_PLAN\\DEALBOOK_20261207_1249",
+ "master_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\MASTER_LEADS.xlsx",
+ "creds_name": null,
+ "profile_dir": null,
+ "proxy": null,
+ "show_browser": false,
+ "limit": 0,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "money_plan",
+  "name": "DEAL MONEY: price every candidate, fee per deal, cash plan to a target",
+  "module": "money_plan",
+  "county": "Lee",
+  "state": "FL",
+  "source": "MONEY_PLAN",
+  "portal": "",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": null,
+  "creds_fields": [],
+  "browser_profile": null,
+  "requires": [
+   "openpyxl"
+  ],
+  "modes": [
+   {
+    "id": "dealbook",
+    "label": "DEAL BOOK - every candidate priced, kill-switched and ranked, with who to call",
+    "inputs": [
+     {
+      "key": "lanes",
+      "label": "Lanes to include",
+      "type": "multi",
+      "choices": [
+       "HEIR_VACANT",
+       "STALE_LISTING"
+      ],
+      "default": [
+       "HEIR_VACANT",
+       "STALE_LISTING"
+      ]
+     },
+     {
+      "key": "all_in_pct",
+      "label": "All-in cap, % of retail (COUNCIL D5: 20-35 on heir files)",
+      "type": "int",
+      "default": 25,
+      "optional": true
+     },
+     {
+      "key": "exit_pct",
+      "label": "Expected exit, % of retail (builder / flipper pays)",
+      "type": "int",
+      "default": 85,
+      "optional": true
+     },
+     {
+      "key": "min_retail",
+      "label": "Skip anything below this retail value",
+      "type": "int",
+      "default": 100000,
+      "optional": true
+     }
+    ]
+   },
+   {
+    "id": "cashplan",
+    "label": "CASH PLAN - how many deals, in what order, to hit a target fee",
+    "inputs": [
+     {
+      "key": "target",
+      "label": "Total fee target ($)",
+      "type": "int",
+      "default": 200000,
+      "optional": true
+     },
+     {
+      "key": "split",
+      "label": "Split: 1 = 50/50 you and Stan, 2 = all to you",
+      "type": "int",
+      "default": 1,
+      "optional": true
+     },
+     {
+      "key": "weeks",
+      "label": "Weeks to plan",
+      "type": "int",
+      "default": 8,
+      "optional": true
+     },
+     {
+      "key": "calls_per_week",
+      "label": "Deep files worked per week (COUNCIL: 5)",
+      "type": "int",
+      "default": 5,
+      "optional": true
+     }
+    ]
+   }
+  ]
+ },
+ "created": "2026-12-07 12:49:18"
+}

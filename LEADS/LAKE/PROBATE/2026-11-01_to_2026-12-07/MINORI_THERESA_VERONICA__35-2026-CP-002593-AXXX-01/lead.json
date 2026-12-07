@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002593-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/09/2026",
+  "subject_name": "MINORI, THERESA VERONICA",
+  "date_of_death": "09/27/2026",
+  "petitioner_name": "MCNALLY, GINA MINORI",
+  "attorney": "",
+  "attorney_phone": "",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\MINORI_THERESA_VERONICA__35-2026-CP-002593-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN; NO_ATTORNEY_LISTED",
+  "extra": "{\"sid\": \"wQ4xYcZy7n\", \"dockets\": 3, \"viewable\": 1, \"view_on_request\": [\"PAID $345.00 ON RECEIPT 3254939, FULLY PAID\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "MCNALLY, GINA MINORI (Petitioner)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "MINORI, THERESA VERONICA",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "MCNALLY, GINA MINORI",
+    "role": "Petitioner",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

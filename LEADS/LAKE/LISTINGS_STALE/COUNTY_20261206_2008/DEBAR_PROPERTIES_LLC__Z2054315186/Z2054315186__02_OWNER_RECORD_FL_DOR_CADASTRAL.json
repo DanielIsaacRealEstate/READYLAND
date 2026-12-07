@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.807215,
+ "lon": -81.82813,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "28-19-25-0050-000-01200",
+  "OWN_NAME": "DEBAR PROPERTIES LLC",
+  "OWN_ADDR1": "2900 ORANGE AVE STE 155",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "APOPKA",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 32703,
+  "PHY_ADDR1": "SUNNYSIDE DR",
+  "PHY_ZIPCD": 34748,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 222405,
+  "JV": 84653,
+  "LND_VAL": 84653,
+  "DOR_UC": "000"
+ }
+}

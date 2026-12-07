@@ -1,0 +1,100 @@
+{
+ "zpid": "66150602",
+ "palsId": "128006_A12084645",
+ "id": "66150602",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/63f411206f886d98069fab9c5f72c029-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/2713-53rd-St-W-Lehigh-Acres-FL-33971/66150602_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$34,995",
+ "unformattedPrice": 34995,
+ "address": "2713 53rd St W, Lehigh Acres, FL 33971",
+ "addressStreet": "2713 53rd St W",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33971",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "10,890 acres",
+ "latLong": {
+  "latitude": 26.664057,
+  "longitude": -81.671684
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "90 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 66150602,
+   "streetAddress": "2713 53rd St W",
+   "zipcode": "33971",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "latitude": 26.664057,
+   "longitude": -81.671684,
+   "price": 34995.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 90,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 34995.0,
+   "timeOnZillow": 7797618000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 16150.0,
+   "lotAreaValue": 10890.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "D House Brokerage Inc",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "63f411206f886d98069fab9c5f72c029"
+   },
+   {
+    "photoKey": "a18e056ec0fb580c1e776009e88b62d4"
+   },
+   {
+    "photoKey": "b1892053ed5548d083a97e9072cdac56"
+   },
+   {
+    "photoKey": "66ea0705404769f38d1153a55f117f84"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

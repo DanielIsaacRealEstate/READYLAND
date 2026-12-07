@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,08462517000120130,CIRLU LLC,10/07/2026,162000,1,162000.0,2026000266453,01,33967,FORT MYERS,19785,0.4542,SAN CARLOS PARK NORTHWEST ADDITION BLK 12 PB 28 PG 13 LOT 13,"3377 HIBISCUS AVE, NAPLES, FL, 34104"

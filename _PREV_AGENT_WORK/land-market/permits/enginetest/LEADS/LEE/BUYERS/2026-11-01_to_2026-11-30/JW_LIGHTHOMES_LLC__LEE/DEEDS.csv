@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,154527L1050330120,JW LIGHTHOMES LLC,09/29/2026,6000,1,6000.0,2026000259651,01,33974,LEHIGH ACRES,12114,0.2781,LEHIGH ACRES UNIT 5 BLK 33 PB 18 PG 41 LOT 12,"18941 SE REACH ISLAND LN, JUPITER, FL, 33458"

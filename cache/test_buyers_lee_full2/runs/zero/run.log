@@ -1,0 +1,7 @@
+20:37:58 fetch layer: scrapling
+20:37:58 Lee: permits 1995-01-01..1995-01-07, deeds last 1 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:39:09   BLOCKED Lee County unincorporated (Accela LEECO): HTTP 429 from https://aca-prod.accela.com/LEECO/Cap/CapHome.aspx
+20:39:11   Cape Coral feed: 0 new SFR permits
+20:39:11 permits total 0
+20:39:14 deeds: 0 vacant-lot sales to entities since 2026-12-05
+20:39:14 Lee: 0 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full2\LEADS\LEE\BUYERS\zero\BUYERS_LEE.xlsx

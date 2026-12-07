@@ -1,0 +1,106 @@
+{
+ "zpid": "462963568",
+ "palsId": "670004_226022118",
+ "id": "462963568",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/1a183cc7c6c479e34e8a88548207e1c5-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Eisenhower-Blvd-Lehigh-Acres-FL-33974/462963568_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$2,892,000",
+ "unformattedPrice": 2892000,
+ "address": "Eisenhower Blvd, LEHIGH ACRES, FL 33974",
+ "addressStreet": "Eisenhower Blvd",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33974",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "14.46 acres",
+ "latLong": {},
+ "isZillowOwned": false,
+ "flexFieldText": "184 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 462963568,
+   "streetAddress": "Eisenhower Blvd",
+   "zipcode": "33974",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "price": 2892000.0,
+   "datePriceChanged": 1786604400000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 184,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 2892000.0,
+   "priceChange": -708000,
+   "timeOnZillow": 15905390000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 14.46,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "NRT Commercial LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "1a183cc7c6c479e34e8a88548207e1c5"
+   },
+   {
+    "photoKey": "a66d878006fe550865bbcdb7c4969e96"
+   },
+   {
+    "photoKey": "ea9473d62bee5f6828140149ba27823a"
+   },
+   {
+    "photoKey": "376b0b8b523eb1c91383c9f7d5b39513"
+   },
+   {
+    "photoKey": "52271cae571edac649e32fefb7ded3a6"
+   },
+   {
+    "photoKey": "165881db040dc5eb3e39e843120f7391"
+   },
+   {
+    "photoKey": "9d555fba2a853d4e7c7971bd724454ca"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

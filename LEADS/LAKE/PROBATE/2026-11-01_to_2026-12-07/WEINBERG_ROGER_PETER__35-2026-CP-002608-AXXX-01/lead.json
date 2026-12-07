@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002608-AXXX-01",
+  "record_type": "NOTICE OF TRUST",
+  "filed_date": "11/11/2026",
+  "subject_name": "WEINBERG, ROGER PETER",
+  "date_of_death": "10/01/2026",
+  "petitioner_name": "",
+  "attorney": "",
+  "attorney_phone": "",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\WEINBERG_ROGER_PETER__35-2026-CP-002608-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; NO_ATTORNEY_LISTED",
+  "extra": "{\"sid\": \"7dLNMuPA0Q\", \"dockets\": 3, \"viewable\": 1, \"view_on_request\": [\"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"PAID $41.00 ON RECEIPT 3254560, FULLY PAID\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "DEVITO, ELIZABETH A. (Trustee)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "DEVITO, ELIZABETH A.",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "KIRSTE, M. MEREDITH",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "WEINBERG, ROGER PETER",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

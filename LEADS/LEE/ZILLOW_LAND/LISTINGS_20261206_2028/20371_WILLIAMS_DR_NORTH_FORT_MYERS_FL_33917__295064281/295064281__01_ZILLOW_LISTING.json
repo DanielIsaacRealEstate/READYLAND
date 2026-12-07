@@ -1,0 +1,133 @@
+{
+ "zpid": "295064281",
+ "palsId": "32138004_225046672",
+ "id": "295064281",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/6340778efbea9d93227e58a0bba28aba-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/20371-Williams-Dr-North-Fort-Myers-FL-33917/295064281_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$2,400,000",
+ "unformattedPrice": 2400000,
+ "address": "20371 Williams Dr, North Fort Myers, FL 33917",
+ "addressStreet": "20371 Williams Dr",
+ "addressCity": "North Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33917",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "50 acres",
+ "latLong": {
+  "latitude": 26.76204,
+  "longitude": -81.82813
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Jacuzzi and swimming pool",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 295064281,
+   "streetAddress": "20371 Williams Dr",
+   "zipcode": "33917",
+   "city": "North Fort Myers",
+   "state": "FL",
+   "latitude": 26.76204,
+   "longitude": -81.82813,
+   "price": 2400000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 572,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 2400000.0,
+   "timeOnZillow": 49502903000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 981252.0,
+   "lotAreaValue": 50.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "RE/MAX River & Ranch",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "6340778efbea9d93227e58a0bba28aba"
+   },
+   {
+    "photoKey": "5803c7df8a8f3968441298f1acbc4d83"
+   },
+   {
+    "photoKey": "7f05b7507743a17198c74b0c0bcbf4c6"
+   },
+   {
+    "photoKey": "9767bdeabceee72a2f93483249ff3cf1"
+   },
+   {
+    "photoKey": "9b852ba7b3c0d95c3be14f59e20e2c79"
+   },
+   {
+    "photoKey": "09a2e3575076c0bbd7d412a5358a2fbe"
+   },
+   {
+    "photoKey": "b13f31eefad2394ac02bd4d01a8077bd"
+   },
+   {
+    "photoKey": "0b88a964418ebec644160cb934f2abf7"
+   },
+   {
+    "photoKey": "4c65672293f49277a82aa702f42e61f1"
+   },
+   {
+    "photoKey": "f1efe18182c122215655d6a01c3cf676"
+   },
+   {
+    "photoKey": "989f7c3340afd65d44bffbd12e390ded"
+   },
+   {
+    "photoKey": "652d67fcdcbc1bec06529d520d6b2c90"
+   },
+   {
+    "photoKey": "1d8ddd9d37043cbfa3716ea3f5efd9a5"
+   },
+   {
+    "photoKey": "0a085038ca7388ad103040f68f9fd180"
+   },
+   {
+    "photoKey": "a3bc7476c1e8a05adf9e567c36feba36"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

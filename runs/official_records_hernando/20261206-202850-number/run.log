@@ -1,0 +1,8 @@
+20:28:54 Hernando County official records (landmark) - mode: number
+20:29:18   network problem (Failed to perform, curl: (28) Failed to connect to or.hernandoclerk.co) - retry 1/4 in 3s
+20:29:43   network problem (Failed to perform, curl: (28) Failed to connect to or.hernandoclerk.co) - retry 2/4 in 6s
+20:30:10   network problem (Failed to perform, curl: (28) Failed to connect to or.hernandoclerk.co) - retry 3/4 in 9s
+20:30:41   network problem (Failed to perform, curl: (28) Failed to connect to or.hernandoclerk.co) - retry 4/4 in 23s
+20:31:04 STOPPED: the internet connection dropped
+20:31:04 NEXT STEP: Check the internet, then RESUME.
+20:31:04 (technical details saved to C:\Users\Owner\Desktop\READYLAND\runs\official_records_hernando\20261206-202850-number\crash.txt)

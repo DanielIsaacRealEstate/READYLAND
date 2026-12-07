@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002572-AXXX-01",
+  "record_type": "ANCILLARY PROCEEDING",
+  "filed_date": "11/06/2026",
+  "subject_name": "RALBAG, ANNY",
+  "date_of_death": "05/05/2026",
+  "petitioner_name": "KRONENGOLD, RIVKA",
+  "attorney": "WEISS, MEIR D",
+  "attorney_phone": "5617503850",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\RALBAG_ANNY__35-2026-CP-002572-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; REAL_PROPERTY; LAND_WORDS:acreage,acres",
+  "extra": "{\"sid\": \"X9PlXIKrBp\", \"dockets\": 22, \"viewable\": 1, \"view_on_request\": [\"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"PETITION TO WAIVE BOND OF PERSONAL REPRESENTATIVE\", \"WAIVER OF BOND\", \"WAIVER OF BOND\", \"WAIVER OF BOND\", \"WAIVER OF BOND\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"COPY OF EXEMPLIFIED COPY\", \"COPY OF EXEMPLIFIED COPY\", \"NOTICE OF CONFIDENTIAL INFORMATION\", \"DEATH CERTIFICATE\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\", \"PAID $400.00 ON RECEIPT 3253270, FULLY PAID\", \"COVER LETTER DATED\", \"DEATH CERTIFICATE\", \"CERTIFICATE\", \"EXEMPLIFIED COPY\", \"EXEMPLIFIED COPY\", \"NOTICE OF FILING -\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "KRONENGOLD, RIVKA (Petitioner)",
+  "property": "00 Island Lane, Montverde, FL 34756; 02-22-26-0002-000; 35-21-26-0001-000",
+  "phones": "5617503850",
+  "emails": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "subject to probate in the State of Florida are: NATURE OF ASSETS APPROXIMATE VALUE* Approximately 20 acres total, cons1stmg of 1.5 acres non- $ 75,833.00 agricultural acreage and 18.5 acres wetland located at County Road 455, Montverde, FL 34756 Parcel 02-22-26-0002-000- 01300. Approximately 366 acres, identified as wetland located at Kirk $ 16,470.00 Island Lane, Montverde, FL 34756 Parcel 35-21-26-0001-000- 00200. *The values listed are based on the Lake County Property Appraiser's records. Formal appraisals will be obtained, and the resulting values will be reflected on the Ancillary Inventory. 10. This estate will not be required to file a federal estate tax return. 11. Domiciliary or principal probate proceedings are known to be pending in another 2 3",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "RALBAG, ANNY",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "09/29/1922"
+   },
+   {
+    "name": "KRONENGOLD, RIVKA",
+    "role": "Petitioner",
+    "attorney": "WEISS, MEIR D",
+    "attorney_phone": "5617503850",
+    "dob": ""
+   },
+   {
+    "name": "WEISS, MEIR DAVID",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

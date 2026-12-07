@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,074423C2041890370,MOUNT OLYMPUS DEVELOPMENT LLC,10/30/2026,35000,1,35000.0,2026000286053,01,33993,CAPE CORAL,10629,0.244,CAPE CORAL UNIT 59 BLK 4189 PB 19 PG 150 LOTS 37 + 38,"813 ANGELO AVE, CORAL GABLES, FL, 33134"

@@ -1,0 +1,11 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "Lee county", "ts": "20:31:44"}
+{"t": "lead", "record_number": "103333102", "subject": "2600 Ida Ave N, Lehigh Acres, FL 33971", "docs": "0", "ts": "20:31:54"}
+{"t": "lead", "record_number": "103411080", "subject": "606 Cortez Ave, Lehigh Acres, FL 33972", "docs": "0", "ts": "20:31:56"}
+{"t": "lead", "record_number": "465172831", "subject": "116 NW 32nd Pl #116, Cape Coral, FL 33993", "docs": "0", "ts": "20:31:57"}
+{"t": "lead", "record_number": "103307461", "subject": "1015 Maddock St E, Lehigh Acres, FL 33974", "docs": "0", "ts": "20:31:58"}
+{"t": "lead", "record_number": "99337379", "subject": "726 Gaylord Ave S, Lehigh Acres, FL 33974", "docs": "0", "ts": "20:32:00"}
+{"t": "lead", "record_number": "465038106", "subject": "1048 Capetown Other City In The State, Lehigh Acres, FL 33974", "docs": "0", "ts": "20:32:02"}
+{"t": "lead", "record_number": "66150602", "subject": "2713 53rd St W, Lehigh Acres, FL 33971", "docs": "0", "ts": "20:32:03"}
+{"t": "lead", "record_number": "103362365", "subject": "1022 Santa Barbara Blvd N, Cape Coral, FL 33993", "docs": "0", "ts": "20:32:05"}
+{"t": "progress", "done": 1, "total": 1, "msg": "done", "ts": "20:32:05"}
+{"t": "done", "code": 0, "summary": "Lee: 14 listings, 8 motivated, 8 folders, 0 with agent phone", "ts": "20:32:05"}

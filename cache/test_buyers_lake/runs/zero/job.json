@@ -1,0 +1,103 @@
+{
+ "job_id": "zero",
+ "engine": "buyers_permits_lake",
+ "mode": "range",
+ "inputs": {
+  "date_from": "01/01/1995",
+  "date_to": "01/07/1995",
+  "deed_days": 1,
+  "details": false,
+  "sunbiz": false
+ },
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lake\\runs\\zero",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lake\\LEADS",
+ "run_label": "zero",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lake\\LEADS\\LAKE\\BUYERS\\zero",
+ "master_path": "",
+ "creds_name": null,
+ "proxy": null,
+ "show_browser": false,
+ "limit": 0,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "buyers_permits_lake",
+  "name": "Lake County - BUYERS: builders & lot buyers (permits + recent lot deeds)",
+  "module": "other",
+  "county": "Lake",
+  "state": "FL",
+  "source": "BUYERS",
+  "portal": "https://c.lakecountyfl.gov/offices/building_services/permit_activity_reports/ + FL DOR roll files",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": null,
+  "creds_fields": [],
+  "browser_profile": null,
+  "requires": [
+   "scrapling[fetchers]",
+   "curl_cffi",
+   "pandas",
+   "openpyxl",
+   "camoufox"
+  ],
+  "outputs": "LEADS\\LAKE\\BUYERS\\<RUN>\\BUYERS_LAKE.xlsx + one folder per buyer; LEADS\\BUYERS_MASTER.xlsx (buyers are NOT written to MASTER_LEADS)",
+  "modes": [
+   {
+    "id": "range",
+    "label": "New single-family permits (date range) + vacant-lot deeds to LLC/builders",
+    "inputs": [
+     {
+      "key": "date_from",
+      "label": "Permits applied FROM (mm/dd/yyyy, blank = 90 days ago)",
+      "type": "date",
+      "optional": true
+     },
+     {
+      "key": "date_to",
+      "label": "Permits applied TO (blank = today)",
+      "type": "date",
+      "optional": true
+     },
+     {
+      "key": "deed_days",
+      "label": "Vacant-lot deeds: last N days",
+      "type": "int",
+      "default": 90
+     },
+     {
+      "key": "sources",
+      "label": "Permit portals",
+      "type": "multi",
+      "choices": [
+       "Lake County unincorporated (Building Services permit reports)"
+      ],
+      "default": [
+       "Lake County unincorporated (Building Services permit reports)"
+      ]
+     },
+     {
+      "key": "details",
+      "label": "Open each permit for contractor/license/phone/email (slower)",
+      "type": "bool",
+      "default": true
+     },
+     {
+      "key": "sunbiz",
+      "label": "Look up Sunbiz principals for top buyers",
+      "type": "bool",
+      "default": true
+     },
+     {
+      "key": "top_buyers",
+      "label": "How many buyers get Sunbiz lookups",
+      "type": "int",
+      "default": 60
+     }
+    ]
+   }
+  ],
+  "fetch_layer": "Scrapling (rl_fetch.py; prefers core.fetch when present). Lake: StealthyFetcher solve_cloudflare. Browsers: 'scrapling install' once."
+ }
+}

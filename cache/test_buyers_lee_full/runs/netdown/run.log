@@ -1,0 +1,14 @@
+20:25:07 fetch layer: scrapling
+20:25:07 Lee: permits 2026-11-01..2026-11-03, deeds last 3 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:25:09   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 1/2
+20:25:15   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 2/2
+20:25:25    LEECO week 2026-11-01..2026-11-03 failed (Resume retries): Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 after 2032 ms: Could not connect to server. See https
+20:25:25   LEECO: 0 new SFR permits; details=off
+20:25:27   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 1/2
+20:25:33   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 2/2
+20:25:43   BLOCKED City of Cape Coral (EnerGov open-data feed): Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 after 2036 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+20:25:43 permits total 0
+20:25:45   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 1/2
+20:25:52   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 2/2
+20:26:02   GIS BLOCKED Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 after 2037 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+20:26:02 Lee: 0 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full\LEADS\LEE\BUYERS\netdown\BUYERS_LEE.xlsx

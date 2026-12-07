@@ -1,0 +1,3 @@
+time,record,stage,error
+2026-12-06T20:36:23,"Lee","tax roll","RuntimeError: no Lee tax roll file yet and the DOR portal could not be reached"
+2026-12-06T20:36:24,"Lake","tax roll","RuntimeError: no Lake tax roll file yet and the DOR portal could not be reached"

@@ -1,0 +1,97 @@
+{
+ "zpid": "103388139",
+ "palsId": "32138004_221076795",
+ "id": "103388139",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/ce326fb7055e610db543966c286bb7b3-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/801-Larch-Rd-Cape-Coral-FL-33993/103388139_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$5,750,000",
+ "unformattedPrice": 5750000,
+ "address": "801 Larch Rd, Cape Coral, FL 33993",
+ "addressStreet": "801 Larch Rd",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33993",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "10 acres",
+ "latLong": {
+  "latitude": 26.657291,
+  "longitude": -81.99115
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Central location",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103388139,
+   "streetAddress": "801 Larch Rd",
+   "zipcode": "33993",
+   "city": "Cape Coral",
+   "state": "FL",
+   "latitude": 26.657291,
+   "longitude": -81.99115,
+   "price": 5750000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 1082,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 5750000.0,
+   "timeOnZillow": 93565915000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 75256.0,
+   "lotAreaValue": 10.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Land Brokers Inc",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "ce326fb7055e610db543966c286bb7b3"
+   },
+   {
+    "photoKey": "817383113324657231847b45f160c65e"
+   },
+   {
+    "photoKey": "3fc5c7829efd58e77af4321d34c4c289"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

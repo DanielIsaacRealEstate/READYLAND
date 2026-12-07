@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002546-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/04/2026",
+  "subject_name": "STETSON, GEOFFRY",
+  "date_of_death": "",
+  "petitioner_name": "STETSON, BRIAN",
+  "attorney": "ROSENBERG, ANDREW G",
+  "attorney_phone": "9547557803",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\STETSON_GEOFFRY__35-2026-CP-002546-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"7dkzqtPlzJ\", \"dockets\": 12, \"viewable\": 2, \"view_on_request\": [\"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"PAID $345.00 ON RECEIPT 3251915, FULLY PAID\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\", \"STATEMENT OF CLAIM SENT\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "STETSON, BRIAN (Petitioner); HCA FLORIDA OCALA HOSPITAL (Interested party); UF HEALTH LEESBURG HOSPITAL (Interested party)",
+  "property": "",
+  "phones": "9547557803",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "STETSON, BRIAN",
+    "role": "Petitioner",
+    "attorney": "ROSENBERG, ANDREW G",
+    "attorney_phone": "9547557803",
+    "dob": ""
+   },
+   {
+    "name": "STETSON, GEOFFRY",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "HCA FLORIDA OCALA HOSPITAL",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "UF HEALTH LEESBURG HOSPITAL",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lake",
+  "state": "FL",
+  "source": "LISTINGS_STALE",
+  "record_number": "Z448995302",
+  "record_type": "Stale land listing",
+  "subject_name": "SUMMERALL AVE & SR 19 LOT 00000, Tavares, 32778",
+  "petitioner_name": "Daniel Tatro",
+  "petitioner_address": "GRIZZARD COMMERCIAL REALESTATE",
+  "attorney": "GRIZZARD COMMERCIAL REALESTATE",
+  "attorney_phone": "352-396-9136",
+  "property": "SUMMERALL AVE & SR 19 LOT 00000, Tavares, 32778",
+  "phones": "352-396-9136",
+  "emails": "",
+  "amount": "2400000",
+  "flags": "LAND; LISTED_1YR_PLUS; OWNER_NOT_MATCHED",
+  "status": "FOR_SALE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\LISTINGS_STALE\\COUNTY_20261206_2008\\SUMMERALL_AVE_SR_19_LOT_00000_TAVARES_32778__Z448995302",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/Summerall-Avenue-Sr-19-LOT-0-Tavares-FL-32778/448995302_zpid/",
+  "engine": "listings_stale",
+  "missing_docs": "",
+  "extra": "{\"days_on_market\": 1252, \"price_cuts\": 0, \"motivation_score\": 40.0, \"opening_offer_50pct\": 1200000, \"flood_zone\": \"X\", \"list_to_just_value\": \"\", \"owner_mailing\": \"\", \"acres\": 11.78}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

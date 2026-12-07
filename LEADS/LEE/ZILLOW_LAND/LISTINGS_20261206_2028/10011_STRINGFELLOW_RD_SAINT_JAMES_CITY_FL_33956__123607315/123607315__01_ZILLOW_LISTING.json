@@ -1,0 +1,139 @@
+{
+ "zpid": "123607315",
+ "palsId": "32138004_224098403",
+ "id": "123607315",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/06b9d646d13f96cad59720ffdf4427b3-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/10011-Stringfellow-Rd-Saint-James-City-FL-33956/123607315_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,000,000",
+ "unformattedPrice": 1000000,
+ "address": "10011 Stringfellow Rd, Saint James City, FL 33956",
+ "addressStreet": "10011 Stringfellow Rd",
+ "addressCity": "Saint James City",
+ "addressState": "FL",
+ "addressZipcode": "33956",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "38 acres",
+ "latLong": {
+  "latitude": 26.606407,
+  "longitude": -82.11637
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "719 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 123607315,
+   "streetAddress": "10011 Stringfellow Rd",
+   "zipcode": "33956",
+   "city": "Saint James City",
+   "state": "FL",
+   "latitude": 26.606407,
+   "longitude": -82.11637,
+   "price": 1000000.0,
+   "datePriceChanged": 1746169200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 719,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1000000.0,
+   "priceChange": -126650,
+   "timeOnZillow": 62130900000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 64631.0,
+   "lotAreaValue": 38.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Century 21 Sunbelt Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "06b9d646d13f96cad59720ffdf4427b3"
+   },
+   {
+    "photoKey": "1075b0d41f8f4cfe953a1bb475fbf8ff"
+   },
+   {
+    "photoKey": "e2d6e4c57e1291cca2be698708d8e011"
+   },
+   {
+    "photoKey": "efa332f4b8dba20d7c597a241ce0db9d"
+   },
+   {
+    "photoKey": "755d930ad62804f35996d1b6e38734ee"
+   },
+   {
+    "photoKey": "b4f594b70cb439658e60dee2d8350079"
+   },
+   {
+    "photoKey": "2cf4770a3d64501464b59d3d8ef46309"
+   },
+   {
+    "photoKey": "1f1a255ea1422f91af00f7b86654987d"
+   },
+   {
+    "photoKey": "e5c653ec26f078f2523b1a93f688bc16"
+   },
+   {
+    "photoKey": "7d07e7f35c7cf6d34f0a1739735e7c2f"
+   },
+   {
+    "photoKey": "e83e8f706300bbd8d169a5b0d4193af2"
+   },
+   {
+    "photoKey": "03fcb2d9366bf4220372387a161702cd"
+   },
+   {
+    "photoKey": "19775369c3df363f28e25f2f5f4105f7"
+   },
+   {
+    "photoKey": "21e4dfa869d5f3aa669b21b70f9a48bf"
+   },
+   {
+    "photoKey": "6ee236f1185789c1d0b922032d288a86"
+   },
+   {
+    "photoKey": "ac005a393cba11f6931265b314926f00"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

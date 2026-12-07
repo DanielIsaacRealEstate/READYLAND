@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002598-AXXX-01",
+  "record_type": "NOTICE OF TRUST",
+  "filed_date": "11/10/2026",
+  "subject_name": "GRACE, FRANK V",
+  "date_of_death": "09/05/2026",
+  "petitioner_name": "",
+  "attorney": "HUNT, ASHLEY, HUNT, ASHLEY",
+  "attorney_phone": "",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\GRACE_FRANK_V__35-2026-CP-002598-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"3wAeKu4Jjm\", \"dockets\": 10, \"viewable\": 3, \"view_on_request\": [\"COPY OF LAST WILL AND TESTAMENT\", \"CODICIL TO WILL\", \"PAID $41.00 ON RECEIPT 3254275, FULLY PAID\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"CODICIL TO WILL\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "MCCLOSKEY, MICHAEL (Trustee); LUKEMAN, CAROL L (Trustee)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "3"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "GRACE, FRANK V",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "08/22/1947"
+   },
+   {
+    "name": "MCCLOSKEY, MICHAEL",
+    "role": "Trustee",
+    "attorney": "HUNT, ASHLEY",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "LUKEMAN, CAROL L",
+    "role": "Trustee",
+    "attorney": "HUNT, ASHLEY",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,3 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "searching 11/22/2026..11/22/2026", "ts": "07:21:48"}
+{"t": "progress", "done": 0, "total": 0, "msg": "done", "ts": "07:21:49"}
+{"t": "done", "code": 0, "summary": "0 matching cases - nothing to pull (this is a real empty result, the search worked)", "ts": "07:21:49"}

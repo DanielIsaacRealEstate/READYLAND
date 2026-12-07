@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002613-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/12/2026",
+  "subject_name": "BAILEY, JAMES E.",
+  "date_of_death": "02/05/2025",
+  "petitioner_name": "BAILEY, AARON",
+  "attorney": "DOWNEY, BRIAN J",
+  "attorney_phone": "2604238871",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\BAILEY_JAMES_E__35-2026-CP-002613-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"7dLz0cPA3w\", \"dockets\": 8, \"viewable\": 2, \"view_on_request\": [\"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"CONSENT\", \"WAIVER OF SERVICE OF NOTICE OF ADMINISTRATION\", \"NOTICE OF CONFIDENTIAL INFORMATION\", \"PAID $400.00 ON RECEIPT 3255120, FULLY PAID\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "BAILEY, AARON (Petitioner)",
+  "property": "",
+  "phones": "2604238871",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "BAILEY, JAMES E.",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "07/15/1947"
+   },
+   {
+    "name": "DOWNEY, BRIAN J.",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "BAILEY, AARON",
+    "role": "Petitioner",
+    "attorney": "DOWNEY, BRIAN J",
+    "attorney_phone": "2604238871",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

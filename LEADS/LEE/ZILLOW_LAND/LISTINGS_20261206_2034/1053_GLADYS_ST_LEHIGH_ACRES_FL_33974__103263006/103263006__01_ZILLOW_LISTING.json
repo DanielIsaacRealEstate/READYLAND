@@ -1,0 +1,100 @@
+{
+ "zpid": "103263006",
+ "palsId": "32138004_2026021919",
+ "id": "103263006",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/c90154c3cbffe295cbffd3e1e0e9e091-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/1053-Gladys-St-Lehigh-Acres-FL-33974/103263006_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$660,000",
+ "unformattedPrice": 660000,
+ "address": "1053 Gladys St, Lehigh Acres, FL 33974",
+ "addressStreet": "1053 Gladys St",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33974",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "9.98 acres",
+ "latLong": {
+  "latitude": 26.555124,
+  "longitude": -81.58099
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "206 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103263006,
+   "streetAddress": "1053 Gladys St",
+   "zipcode": "33974",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "latitude": 26.555124,
+   "longitude": -81.58099,
+   "price": 660000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 206,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 660000.0,
+   "timeOnZillow": 17820469000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 122280.0,
+   "lotAreaValue": 9.981,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Land Brokers Inc",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "c90154c3cbffe295cbffd3e1e0e9e091"
+   },
+   {
+    "photoKey": "b2bd8034b25fa09085f8291bbdfe916b"
+   },
+   {
+    "photoKey": "dc22c8cd459db6d04d9bb74281993da5"
+   },
+   {
+    "photoKey": "f4337a31a73a6b8806812e238bf1fa9e"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

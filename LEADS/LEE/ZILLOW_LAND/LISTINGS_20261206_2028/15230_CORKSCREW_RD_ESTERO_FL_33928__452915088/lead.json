@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "452915088",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "15230 Corkscrew RD, ESTERO, FL 33928",
+  "petitioner_name": "",
+  "petitioner_address": "Platinum Real Estate",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "15230 Corkscrew RD, ESTERO, FL 33928 (11.41 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "12000000",
+  "flags": "STALE_131D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\15230_CORKSCREW_RD_ESTERO_FL_33928__452915088",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/15230-Corkscrew-Rd-Estero-FL-33928/452915088_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 11.41, \"days_on_market\": 131, \"opening_offer_50pct\": 6000000, \"mls_id\": null, \"motivation_score\": 4.4, \"zip\": \"33928\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

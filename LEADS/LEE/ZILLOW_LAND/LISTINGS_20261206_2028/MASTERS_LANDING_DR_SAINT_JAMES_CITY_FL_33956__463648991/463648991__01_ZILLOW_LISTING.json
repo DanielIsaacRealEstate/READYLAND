@@ -1,0 +1,105 @@
+{
+ "zpid": "463648991",
+ "palsId": "32138004_2026027336",
+ "id": "463648991",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/d09cef166527f709b2ee6aae8d94e4bd-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Masters-Landing-Dr-Saint-James-City-FL-33956/463648991_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$342,423",
+ "unformattedPrice": 342423,
+ "address": "Masters Landing Dr, Saint James City, FL 33956",
+ "addressStreet": "Masters Landing Dr",
+ "addressCity": "Saint James City",
+ "addressState": "FL",
+ "addressZipcode": "33956",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "10.42 acres",
+ "latLong": {
+  "latitude": 26.54333,
+  "longitude": -82.11696
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Near open water",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 463648991,
+   "streetAddress": "Masters Landing Dr",
+   "zipcode": "33956",
+   "city": "Saint James City",
+   "state": "FL",
+   "latitude": 26.54333,
+   "longitude": -82.11696,
+   "price": 342423.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 156,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 342423.0,
+   "timeOnZillow": 13493790000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 10.421,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Century 21 Sunbelt Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "d09cef166527f709b2ee6aae8d94e4bd"
+   },
+   {
+    "photoKey": "a1695366473152823d9dc8315edd2b53"
+   },
+   {
+    "photoKey": "dd81a2ef9ed2e33d036de7ce50c38d6d"
+   },
+   {
+    "photoKey": "59330d3bffb62e57bffc5bd67238eda0"
+   },
+   {
+    "photoKey": "88501e754501ea2d931232fe54ce3010"
+   },
+   {
+    "photoKey": "df9f91a479efef75622db7e9a4c55813"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

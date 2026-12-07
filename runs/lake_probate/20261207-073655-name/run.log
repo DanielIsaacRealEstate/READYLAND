@@ -1,0 +1,8 @@
+07:36:59 signed in
+07:37:00   variant 'last + first' exact: 0 row(s), 0 new
+07:37:01   variant 'last + first' starts with: 0 row(s), 0 new
+07:37:02   variant 'first-name wildcard' exact: 0 row(s), 0 new
+07:37:04   variant 'first-name wildcard' starts with: 0 row(s), 0 new
+07:37:05   variant 'swapped' exact: 2 row(s), 2 new
+07:37:05 1 case(s) to pull
+07:37:08 [1/1] 35-2026-CP-002765-AXXX-01 -> ROGELLS_JR_WALTER_F__35-2026-CP-002765-AXXX-01 (1 open doc(s), 8 need a records request)

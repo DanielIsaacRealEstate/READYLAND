@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,214527L2070330140,GREENBRIAR DEVELOPMENTS LLC,09/10/2026,19500,1,19500.0,2026000260206,01,33974,LEHIGH ACRES,10650,0.2445,LEHIGH ACRES UNIT 7 BLK 33 PB 18 PG 60 LOT 14,"730 PENNSYLVANIA AVE #304, MIAMI BEACH, FL, 33139"

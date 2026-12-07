@@ -1,0 +1,4 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "case number 35-2026-CP-002746-AXXX-01", "ts": "07:23:15"}
+{"t": "progress", "done": 0, "total": 1, "msg": "35-2026-CP-002746-AXXX-01 WILLIAMS, ANNA LOIS", "ts": "07:23:16"}
+{"t": "progress", "done": 1, "total": 1, "msg": "done", "ts": "07:23:16"}
+{"t": "done", "code": 0, "summary": "0 case(s) pulled now, 1 of 1 complete - but no documents were downloadable for these cases (1 were already pulled in an earlier run, so nothing was downloaded twice)", "ts": "07:23:16"}

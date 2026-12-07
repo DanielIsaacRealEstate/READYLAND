@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,334424C1012430230,MP LOT HOLDINGS LLC,09/10/2026,200000,1,200000.0,2026000243184,01,33904,CAPE CORAL,10001,0.2296,CAPE CORAL UNIT 19 BLK 1243 PB 13 PG 134 LOTS 23 + 24,"5451 HIGGINBOTHAM RD, FORT MYERS, FL, 33905"

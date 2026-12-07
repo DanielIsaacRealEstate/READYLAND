@@ -1,0 +1,141 @@
+{
+ "zpid": "2138803824",
+ "palsId": "32138004_223044337",
+ "id": "2138803824",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/c0053dee3888bc5d7da13fd319147c45-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/13100-Pinto-Ln-Fort-Myers-FL-33912/2138803824_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$2,850,000",
+ "unformattedPrice": 2850000,
+ "address": "13100 Pinto Ln, Fort Myers, FL 33912",
+ "addressStreet": "13100 Pinto Ln",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33912",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "10 acres",
+ "latLong": {
+  "latitude": 26.553469,
+  "longitude": -81.81366
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Two ponds",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2138803824,
+   "streetAddress": "13100 Pinto Ln",
+   "zipcode": "33912",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.553469,
+   "longitude": -81.81366,
+   "price": 2850000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 1082,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 2850000.0,
+   "timeOnZillow": 93566236000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 10.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Compass Florida, LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "c0053dee3888bc5d7da13fd319147c45"
+   },
+   {
+    "photoKey": "0c4357ee8db45d88942d8bba5544ff6d"
+   },
+   {
+    "photoKey": "e81c63fd3d8ebc396c2480ac76ced7f6"
+   },
+   {
+    "photoKey": "a76d1301687f70b0f0f1e94d3a80cc6b"
+   },
+   {
+    "photoKey": "3f085ee9c523dedbf455f0a3e9b9c4ca"
+   },
+   {
+    "photoKey": "23dc3efef190f0b8d2d9456d268e60a9"
+   },
+   {
+    "photoKey": "5e10cbfa1130850bddf26981124e5b29"
+   },
+   {
+    "photoKey": "f4e3b471b68097334d27bfae96e4ff1f"
+   },
+   {
+    "photoKey": "8b473e34bc7c72e938f7c09c15bc22d2"
+   },
+   {
+    "photoKey": "9bccd9a8f7b53ebd4c593abbcda4d118"
+   },
+   {
+    "photoKey": "d11c97d3996bf6b43a2aaceb48601834"
+   },
+   {
+    "photoKey": "224df45dcf3a2d3c480928844f30d4cb"
+   },
+   {
+    "photoKey": "ff08b21c71bd7c818b841ad55b4a0790"
+   },
+   {
+    "photoKey": "7e9112b23d41d580c6f373d869a38fc0"
+   },
+   {
+    "photoKey": "ea1b3bf16eed6fca2a79040ea83049f2"
+   },
+   {
+    "photoKey": "b37b2d0016c5baf4b6eb94f2304ce4e5"
+   },
+   {
+    "photoKey": "13bf7f120ab333dad19b86605a277525"
+   },
+   {
+    "photoKey": "9784b1f477ca9df2328b5f513db331f2"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

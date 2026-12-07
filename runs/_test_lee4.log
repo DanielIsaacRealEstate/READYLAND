@@ -1,0 +1,50 @@
+[90m  run folder: C:\Users\Owner\Desktop\READYLAND\runs\lee_probate\20261206-201139-range[0m
+[90m  leads go to: C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-12-01_to_2026-12-02[0m
+
+  [2026-12-06 20:11:53] INFO: Fetched (200) <GET https://matrix.leeclerk.org/> (referer: https://www.google.com/)
+  20:11:53 portal reachable (scrapling-http, HTTP 200)
+  [92m[..................................][0m [90m00:11[0m [96mstarting Chrome (private profile)[0m
+  [91m20:12:30 login FAILED (https://matrix.leeclerk.org/Account/Login)[0m
+  20:12:30   site says: the site answered with a bot-check page (Akamai) instead of signing in
+  20:12:30   finish the sign-in in the window - waiting up to 10 minutes
+  [91m20:22:38 sign-in refused right now - cooling down and retrying with a fresh browser[0m
+  [91m20:22:38   session cut (sign-in refused at start) - recycling the session #1[0m
+  20:22:43     browser closed, 6 Akamai cookie(s) cleared from the profile
+  20:22:43     cooling 300s, then attempt 1 to get back in
+  20:27:53     signed out - signing in again
+  [91m20:32:42 login FAILED (https://matrix.leeclerk.org/Account/Login)[0m
+  20:32:42   site says: Log in Form
+  20:32:42   finish the sign-in in the window - waiting up to 10 minutes
+  20:42:52     cooling 600s, then attempt 2 to get back in
+  20:53:01     signed out - signing in again
+  20:55:08 login ok (https://matrix.leeclerk.org/)
+  20:55:12     back in - carrying on where it stopped
+  20:55:12 signed in
+  [92m[..................................][0m [90m43:30[0m [96msearching probate filed 12/01/2026..12/02/2026[0m
+  20:55:34   submit by click: clicked
+  20:56:00   window 12/01/2026..12/02/2026: 30 rows
+  20:56:00 kept status FILED: 19 of 30
+  20:56:00 2 case(s) to pull
+  [92m[----------------------------------] 0/2[0m [90m44:18[0m [96m26-CP-003527 Peter Jon Secure[0m
+  20:56:01   case page 200 len=55396 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+  [93m20:56:01 [1/2] 26-CP-003527 -> PETER_JON_SECURE__26-CP-003527 (4 docs)[0m
+  [92m[----------------------------------] 0/2[0m [90m44:21[0m [96m26-CP-003527: doc 1/4[0m
+  [92m[----------------------------------] 0/2[0m [90m44:23[0m [96m26-CP-003527: doc 2/4[0m
+  [92m[----------------------------------] 0/2[0m [90m44:28[0m [96m26-CP-003527: doc 3/4[0m
+  [92m[----------------------------------] 0/2[0m [90m44:33[0m [96m26-CP-003527: doc 4/4[0m
+  [92m[#################-----------------] 1/2[0m [90m44:43[0m [96m26-CP-003528 Paulette C Weathers[0m
+  20:56:26   case page 200 len=100215 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+  [93m20:56:26 [2/2] 26-CP-003528 -> PAULETTE_C_WEATHERS__26-CP-003528 (10 docs)[0m
+  [92m[#################-----------------] 1/2[0m [90m44:51[0m [96m26-CP-003528: doc 1/10[0m
+  [92m[#################-----------------] 1/2[0m [90m44:53[0m [96m26-CP-003528: doc 2/10[0m
+  [92m[#################-----------------] 1/2[0m [90m44:55[0m [96m26-CP-003528: doc 3/10[0m
+  [92m[#################-----------------] 1/2[0m [90m44:57[0m [96m26-CP-003528: doc 4/10[0m
+  [92m[#################-----------------] 1/2[0m [90m44:58[0m [96m26-CP-003528: doc 5/10[0m
+  [92m[#################-----------------] 1/2[0m [90m45:01[0m [96m26-CP-003528: doc 6/10[0m
+  [92m[#################-----------------] 1/2[0m [90m45:03[0m [96m26-CP-003528: doc 7/10[0m
+  [92m[#################-----------------] 1/2[0m [90m45:06[0m [96m26-CP-003528: doc 8/10[0m
+  [92m[#################-----------------] 1/2[0m [90m45:08[0m [96m26-CP-003528: doc 9/10[0m
+  [92m[#################-----------------] 1/2[0m [90m45:10[0m [96m26-CP-003528: doc 10/10[0m
+  [92m[##################################] 2/2[0m [90m45:14[0m [96mdone[0m
+
+  [1m2 case(s) pulled with all documents[0m

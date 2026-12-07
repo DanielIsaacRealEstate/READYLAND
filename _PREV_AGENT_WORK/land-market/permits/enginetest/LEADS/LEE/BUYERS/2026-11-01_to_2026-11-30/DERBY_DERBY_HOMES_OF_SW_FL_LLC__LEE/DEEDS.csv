@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,114527L1030100020,PICO INVEST LLC,10/05/2026,12000,1,12000.0,2026000264118,01,33974,LEHIGH ACRES,10001,0.2296,LEHIGH ACRES UNIT 3 BLK 10 PB 15 PG 151 LOT 2,"411 LEE BLVD #2, LEHIGH ACRES, FL, 33936"

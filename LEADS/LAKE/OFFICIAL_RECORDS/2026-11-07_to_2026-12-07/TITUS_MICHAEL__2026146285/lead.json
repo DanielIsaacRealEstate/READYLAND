@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026146285",
+  "record_type": "TAX DEED",
+  "filed_date": "12/02/2026",
+  "subject_name": "TITUS MICHAEL",
+  "petitioner_name": "LAKE COUNTY CLERK OF THE COURT",
+  "property": "PT TR 50 LK HIGHLANDS",
+  "amount": "35100.0",
+  "flags": "TAX_DEED; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\OFFICIAL_RECORDS\\2026-11-07_to_2026-12-07\\TITUS_MICHAEL__2026146285",
+  "docs": "1",
+  "url": "https://officialrecords.lakecountyclerk.org/Details/Index/9414150",
+  "extra": "{\"book\": \"6855\", \"page\": \"1740\", \"book_type\": \"O\", \"case_number\": \"\", \"doc_id\": \"9414150\", \"grantors\": [\"LAKE COUNTY CLERK OF THE COURT\"], \"grantees\": [\"TITUS MICHAEL\"], \"group\": \"Tax deeds\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_lake",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,401 @@
+[
+ {
+  "engine": "money_plan",
+  "mode": "dealbook",
+  "inputs": {
+   "lanes": [
+    "HEIR_VACANT",
+    "STALE_LISTING"
+   ],
+   "all_in_pct": 25,
+   "exit_pct": 65,
+   "min_retail": 100000
+  },
+  "label": "DEALBOOK_20261207_1254",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\money_plan\\20261207-125411-dealbook",
+  "when": "2026-12-07 12:54:11",
+  "engine_name": "DEAL MONEY: price every candidate, fee per deal, cash plan to a target"
+ },
+ {
+  "engine": "buyers_permits_lee",
+  "mode": "range",
+  "inputs": {
+   "date_from": "09/01/2026",
+   "date_to": "12/07/2026",
+   "deed_days": 90,
+   "sources": [
+    "Lee County unincorporated (Accela LEECO)",
+    "City of Cape Coral (EnerGov open-data feed)"
+   ],
+   "details": true,
+   "sunbiz": true,
+   "top_buyers": 60
+  },
+  "label": "2026-09-01_to_2026-12-07",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\buyers_permits_lee\\20261207-124055-range",
+  "when": "2026-12-07 12:40:55",
+  "engine_name": "Lee County - BUYERS: builders & lot buyers (permits + recent lot deeds)"
+ },
+ {
+  "engine": "official_records_lake",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Tax deeds"
+   ],
+   "date_from": "11/07/2026",
+   "date_to": "12/07/2026"
+  },
+  "label": "2026-11-07_to_2026-12-07",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\official_records_lake\\20261207-115250-range",
+  "when": "2026-12-07 11:52:50",
+  "engine_name": "Lake County FL - Official Records (liens, LP, deeds, judgments, Medicaid...)"
+ },
+ {
+  "engine": "tax_delinquent_lake",
+  "mode": "list",
+  "inputs": {
+   "parcel_ids": [
+    "09-18-29-0003-000-03600"
+   ]
+  },
+  "label": "LIST_20261207_1021",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\tax_delinquent_lake\\20261207-102159-list",
+  "when": "2026-12-07 10:21:59",
+  "engine_name": "Lake County - Tax delinquent real estate (county-taxes.net)"
+ },
+ {
+  "engine": "tax_delinquent_lake",
+  "mode": "list",
+  "inputs": {
+   "parcel_ids": [
+    "17-20-24-0003-000-01700",
+    "01-24-26-0003-000-00600"
+   ]
+  },
+  "label": "LIST_20261207_0956",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\tax_delinquent_lake\\20261207-095648-list",
+  "when": "2026-12-07 09:56:48",
+  "engine_name": "Lake County - Tax delinquent real estate (county-taxes.net)"
+ },
+ {
+  "engine": "official_records_lake",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Liens (all kinds)",
+    "Judgments",
+    "Medicaid / AHCA estate liens",
+    "Probate (orders, letters, wills, summary admin)"
+   ],
+   "date_from": "11/15/2026",
+   "date_to": "12/07/2026"
+  },
+  "label": "2026-11-15_to_2026-12-07",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\official_records_lake\\20261207-082215-range",
+  "when": "2026-12-07 08:22:15",
+  "engine_name": "Lake County FL - Official Records (liens, LP, deeds, judgments, Medicaid...)"
+ },
+ {
+  "engine": "official_records_lake",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Lis Pendens (pre-foreclosure)"
+   ],
+   "date_from": "11/28/2026",
+   "date_to": "12/07/2026"
+  },
+  "label": "2026-11-28_to_2026-12-07",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\official_records_lake\\20261207-075419-range",
+  "when": "2026-12-07 07:54:19",
+  "engine_name": "Lake County FL - Official Records (liens, LP, deeds, judgments, Medicaid...)"
+ },
+ {
+  "engine": "official_records_lake",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Deeds (warranty, quitclaim, PR, etc.)"
+   ],
+   "date_from": "11/28/2026",
+   "date_to": "12/07/2026"
+  },
+  "label": "2026-11-28_to_2026-12-07",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\official_records_lake\\20261207-075221-range",
+  "when": "2026-12-07 07:52:21",
+  "engine_name": "Lake County FL - Official Records (liens, LP, deeds, judgments, Medicaid...)"
+ },
+ {
+  "engine": "official_records_lake",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Lis Pendens (pre-foreclosure)",
+    "Deeds (warranty, quitclaim, PR, etc.)"
+   ],
+   "date_from": "11/28/2026",
+   "date_to": "12/07/2026"
+  },
+  "label": "2026-11-28_to_2026-12-07",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\official_records_lake\\20261207-075123-range",
+  "when": "2026-12-07 07:51:23",
+  "engine_name": "Lake County FL - Official Records (liens, LP, deeds, judgments, Medicaid...)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate/Guardianship"
+   ],
+   "date_from": "11/01/2026",
+   "date_to": "12/07/2026",
+   "status": "All statuses",
+   "wod": "Skip them (no estate - not a lead)"
+  },
+  "label": "2026-11-01_to_2026-12-07",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-074810-range",
+  "when": "2026-12-07 07:48:10",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate/Guardianship"
+   ],
+   "date_from": "12/01/2026",
+   "date_to": "12/02/2026",
+   "status": "All statuses",
+   "wod": "Skip them (no estate - not a lead)"
+  },
+  "label": "2026-12-01_to_2026-12-02",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-074748-range",
+  "when": "2026-12-07 07:47:48",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate/Guardianship"
+   ],
+   "date_from": "11/01/2026",
+   "date_to": "11/05/2026",
+   "status": "Open only",
+   "wod": "Include them"
+  },
+  "label": "2026-11-01_to_2026-11-05",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-074452-range",
+  "when": "2026-12-07 07:44:52",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate/Guardianship",
+    "Guardianship"
+   ],
+   "date_from": "11/01/2026",
+   "date_to": "11/05/2026",
+   "status": "All statuses",
+   "wod": "Include them"
+  },
+  "label": "2026-11-01_to_2026-11-05",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-074350-range",
+  "when": "2026-12-07 07:43:50",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "number",
+  "inputs": {
+   "numbers": [
+    "35-2026-CP-002746-AXXX-01"
+   ]
+  },
+  "label": "NUMBER_35-2026-CP-002746-AXXX-01",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-073947-number",
+  "when": "2026-12-07 07:39:47",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "name",
+  "inputs": {
+   "name": "WALTER ROGELLS JR",
+   "types": [
+    "Probate/Guardianship"
+   ],
+   "date_from": "",
+   "date_to": ""
+  },
+  "label": "NAME_WALTER_ROGELLS_JR",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-073655-name",
+  "when": "2026-12-07 07:36:55",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate/Guardianship"
+   ],
+   "date_from": "12/01/2026",
+   "date_to": "12/02/2026",
+   "status": "All statuses"
+  },
+  "label": "2026-12-01_to_2026-12-02",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-073219-range",
+  "when": "2026-12-07 07:32:19",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate/Guardianship"
+   ],
+   "date_from": "01/01/2026",
+   "date_to": "02/28/2026",
+   "status": "All statuses"
+  },
+  "label": "2026-01-01_to_2026-02-28",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-072157-range",
+  "when": "2026-12-07 07:21:57",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lake_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate/Guardianship"
+   ],
+   "date_from": "11/22/2026",
+   "date_to": "11/22/2026",
+   "status": "All statuses"
+  },
+  "label": "2026-11-22_to_2026-11-22",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-072144-range",
+  "when": "2026-12-07 07:21:44",
+  "engine_name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)"
+ },
+ {
+  "engine": "lee_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate (all kinds)"
+   ],
+   "date_from": "10/01/2026",
+   "date_to": "10/31/2026",
+   "status": "FILED only"
+  },
+  "label": "2026-10-01_to_2026-10-31",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lee_probate\\20261206-222744-range",
+  "when": "2026-12-06 22:27:44",
+  "engine_name": "Lee County Clerk - Probate / Court cases (Matrix)"
+ },
+ {
+  "engine": "lee_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate (all kinds)"
+   ],
+   "date_from": "12/01/2026",
+   "date_to": "12/02/2026",
+   "status": "FILED only"
+  },
+  "label": "2026-12-01_to_2026-12-02",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lee_probate\\20261206-222317-range",
+  "when": "2026-12-06 22:23:17",
+  "engine_name": "Lee County Clerk - Probate / Court cases (Matrix)"
+ },
+ {
+  "engine": "lee_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate (all kinds)"
+   ],
+   "date_from": "11/22/2026",
+   "date_to": "11/22/2026",
+   "status": "FILED only"
+  },
+  "label": "2026-11-22_to_2026-11-22",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lee_probate\\20261206-221859-range",
+  "when": "2026-12-06 22:18:59",
+  "engine_name": "Lee County Clerk - Probate / Court cases (Matrix)"
+ },
+ {
+  "engine": "lee_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate (all kinds)"
+   ],
+   "date_from": "10/01/2026",
+   "date_to": "11/30/2026",
+   "status": "FILED only"
+  },
+  "label": "2026-10-01_to_2026-11-30",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lee_probate\\20261206-221437-range",
+  "when": "2026-12-06 22:14:37",
+  "engine_name": "Lee County Clerk - Probate / Court cases (Matrix)"
+ },
+ {
+  "engine": "lee_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate (all kinds)"
+   ],
+   "date_from": "11/01/2026",
+   "date_to": "11/30/2026",
+   "status": "FILED only"
+  },
+  "label": "2026-11-01_to_2026-11-30",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lee_probate\\20261206-221031-range",
+  "when": "2026-12-06 22:10:31",
+  "engine_name": "Lee County Clerk - Probate / Court cases (Matrix)"
+ },
+ {
+  "engine": "lee_probate",
+  "mode": "number",
+  "inputs": {
+   "numbers": [
+    "26-CP-003532",
+    "26CP3529"
+   ]
+  },
+  "label": "NUMBER_26-CP-003532_26CP3529",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lee_probate\\20261206-215139-number",
+  "when": "2026-12-06 21:51:39",
+  "engine_name": "Lee County Clerk - Probate / Court cases (Matrix)"
+ },
+ {
+  "engine": "lee_probate",
+  "mode": "range",
+  "inputs": {
+   "types": [
+    "Probate (all kinds)"
+   ],
+   "date_from": "12/01/2026",
+   "date_to": "12/05/2026",
+   "status": "FILED only"
+  },
+  "label": "2026-12-01_to_2026-12-05",
+  "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lee_probate\\20261206-214455-range",
+  "when": "2026-12-06 21:44:55",
+  "engine_name": "Lee County Clerk - Probate / Court cases (Matrix)"
+ }
+]

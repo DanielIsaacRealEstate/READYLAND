@@ -1,0 +1,124 @@
+{
+ "zpid": "295065100",
+ "palsId": "32138004_225061259",
+ "id": "295065100",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/b5b13070f229a619a05d26e3982ffc62-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/5300-Game-Bird-Ln-Bokeelia-FL-33922/295065100_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$333,000",
+ "unformattedPrice": 333000,
+ "address": "5300 Game Bird Ln, Bokeelia, FL 33922",
+ "addressStreet": "5300 Game Bird Ln",
+ "addressCity": "Bokeelia",
+ "addressState": "FL",
+ "addressZipcode": "33922",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "6.68 acres",
+ "latLong": {
+  "latitude": 26.652208,
+  "longitude": -82.11154
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "515 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 295065100,
+   "streetAddress": "5300 Game Bird Ln",
+   "zipcode": "33922",
+   "city": "Bokeelia",
+   "state": "FL",
+   "latitude": 26.652208,
+   "longitude": -82.11154,
+   "price": 333000.0,
+   "datePriceChanged": 1779865200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 515,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 333000.0,
+   "priceChange": -22000,
+   "timeOnZillow": 44513075000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 52921.0,
+   "lotAreaValue": 6.68,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Realmark Realty Group II LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "b5b13070f229a619a05d26e3982ffc62"
+   },
+   {
+    "photoKey": "d927566a6601ad8304bb1df934aa8e3d"
+   },
+   {
+    "photoKey": "04f221eeeaa15cd8839106f8f114d51d"
+   },
+   {
+    "photoKey": "871f25e587f2a90916b8087c01f9da2d"
+   },
+   {
+    "photoKey": "e82b4a60aa6d9810ebf0a15e1dee072e"
+   },
+   {
+    "photoKey": "f7b912dfa905bbdc314ecc65a6876be5"
+   },
+   {
+    "photoKey": "460d95745b38c7a584ecc6c59ae4987b"
+   },
+   {
+    "photoKey": "57411e17940dda0119683ae2fc8c2e4e"
+   },
+   {
+    "photoKey": "e6ca81b6efef3e0edd8f20e60852e96b"
+   },
+   {
+    "photoKey": "5b0f87fe0ea3a2e83730fd88a870a862"
+   },
+   {
+    "photoKey": "1bec1f904c3b55570ee094bad889c78f"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

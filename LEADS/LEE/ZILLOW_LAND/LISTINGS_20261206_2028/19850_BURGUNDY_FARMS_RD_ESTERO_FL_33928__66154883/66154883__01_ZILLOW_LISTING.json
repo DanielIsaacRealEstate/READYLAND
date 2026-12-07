@@ -1,0 +1,121 @@
+{
+ "zpid": "66154883",
+ "palsId": "670004_226012722",
+ "id": "66154883",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/155e09060e3abb955684a9005dd648c7-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/19850-Burgundy-Farms-Rd-Estero-FL-33928/66154883_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$299,000",
+ "unformattedPrice": 299000,
+ "address": "19850 Burgundy Farms RD, ESTERO, FL 33928",
+ "addressStreet": "19850 Burgundy Farms RD",
+ "addressCity": "Estero",
+ "addressState": "FL",
+ "addressZipcode": "33928",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5 acres",
+ "latLong": {
+  "latitude": 26.452435,
+  "longitude": -81.683044
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "West-facing exposure",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 66154883,
+   "streetAddress": "19850 Burgundy Farms RD",
+   "zipcode": "33928",
+   "city": "Estero",
+   "state": "FL",
+   "latitude": 26.452435,
+   "longitude": -81.683044,
+   "price": 299000.0,
+   "datePriceChanged": 1776841200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 255,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 299000.0,
+   "priceChange": -16000,
+   "timeOnZillow": 22115178000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 233171.0,
+   "lotAreaValue": 5.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Equity Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "155e09060e3abb955684a9005dd648c7"
+   },
+   {
+    "photoKey": "db8fa1b77c1b764995b398931179eff2"
+   },
+   {
+    "photoKey": "bec6c84132a9e860e297ecc27726263d"
+   },
+   {
+    "photoKey": "2ca71fdfa6bd9b43c0a6b8d1c96f1b57"
+   },
+   {
+    "photoKey": "a0a3aa3100bb95de5eb82a7e060c5ea2"
+   },
+   {
+    "photoKey": "f95704ad740fcd64c02b74f3d9a50ad7"
+   },
+   {
+    "photoKey": "2a78148544b39057a5d1f538324faf97"
+   },
+   {
+    "photoKey": "a65bbdbe91e1c91f88f88f38e652cfc3"
+   },
+   {
+    "photoKey": "c8a0e7aa6660bba5154d67f665cc745b"
+   },
+   {
+    "photoKey": "611f3e05c36c3def0c40149fd839f158"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

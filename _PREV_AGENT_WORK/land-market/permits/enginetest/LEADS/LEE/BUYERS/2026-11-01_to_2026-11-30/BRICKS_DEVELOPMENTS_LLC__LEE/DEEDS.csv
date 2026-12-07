@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,274527L1010020240,BRICKS DEVELOPMENTS LLC,09/14/2026,124000,1,124000.0,2026000247054,98,33974,LEHIGH ACRES,12367,0.2839,LEHIGH ACRES UNIT 1 BLK 2 PB 18 PG 124 LOT 24,"19790 W DIXIE HWY #309, MIAMI, FL, 33180"

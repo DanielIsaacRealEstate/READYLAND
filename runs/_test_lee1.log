@@ -1,0 +1,9 @@
+[90m  run folder: C:\Users\Owner\Desktop\READYLAND\runs\lee_probate\20261206-193916-range[0m
+[90m  leads go to: C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-12-01_to_2026-12-02[0m
+
+  [92m[..................................][0m [90m00:07[0m [96mstarting Chrome (private profile)[0m
+  [91m19:40:05 login FAILED (https://matrix.leeclerk.org/Account/Login)[0m
+  [91m19:40:05 sign-in refused right now - cooling down and retrying with a fresh browser[0m
+  [91m19:40:05   session cut (sign-in refused at start) - recycling the session #1[0m
+  19:40:13     browser closed, 0 Akamai cookie(s) cleared from the profile
+  19:40:13     cooling 300s, then attempt 1 to get back in

@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,024523C4017500010,WMG ACQUISITIONS LLC,10/09/2026,545000,1,545000.0,2026000268488,01,33914,CAPE CORAL,43512,0.9989,CAPE CORAL UNIT 45 BLK 1750 PB 21 PG 123 LOTS 1 THRU 4 + 69 THRU 72,"270 W PLANT ST #210, WINTER GARDEN, FL, 34787"

@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "103411080",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "606 Cortez Ave, Lehigh Acres, FL 33972",
+  "petitioner_name": "",
+  "petitioner_address": "Real Time Finders, LLC",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "606 Cortez Ave, Lehigh Acres, FL 33972 (21780.0 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "45000",
+  "flags": "STALE_209D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2031\\606_CORTEZ_AVE_LEHIGH_ACRES_FL_33972__103411080",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/606-Cortez-Ave-Lehigh-Acres-FL-33972/103411080_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 21780.0, \"days_on_market\": 209, \"opening_offer_50pct\": 22500, \"mls_id\": null, \"motivation_score\": 7.0, \"zip\": \"33972\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

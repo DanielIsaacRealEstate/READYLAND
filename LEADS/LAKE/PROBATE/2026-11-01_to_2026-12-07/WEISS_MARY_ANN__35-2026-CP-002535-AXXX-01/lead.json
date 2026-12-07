@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002535-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/03/2026",
+  "subject_name": "WEISS, MARY ANN",
+  "date_of_death": "09/22/2026",
+  "petitioner_name": "WEISS, RUDOLF J",
+  "attorney": "WILLIAMS IV, REUBEN S",
+  "attorney_phone": "3526299747",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\WEISS_MARY_ANN__35-2026-CP-002535-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"vvb0wc4pXd\", \"dockets\": 21, \"viewable\": 3, \"view_on_request\": [\"AFFIDAVIT OF SURVIVING HEIRS\", \"CONSENT\", \"NOTICE REGARDING ORIGINAL WILL\", \"COPY OF LAST WILL AND TESTAMENT\", \"PAID $345.00 ON RECEIPT 3251463, FULLY PAID\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED BOOK 6851 PAGE 1546-1553\", \"DEATH CERTIFICATE\", \"ORDER ADMITTING WILL TO PROBATE BOOK 6851 PAGE 1534-1534\", \"ORDER OF SUMMARY ADMINISTRATION BOOK 6851 PAGE 1538-1539\", \"COVER LETTER DATED\", \"PETITIONER: WEISS, RUDOLF J\", \"REPRESENTATIVE ATTORNEY: WILLIAMS IV, REUBEN S\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"ERECORDED DOCUMENT - ORDER ADMITTING WILL TO PROBATE BOOK 6851 PAGE 1534-1534\", \"ERECORDED DOCUMENT - ORDER OF SUMMARY ADMINISTRATION BOOK 6851 PAGE 1538-1539\", \"ERECORDED DOCUMENT - ORIGINAL LAST WILL AND TESTAMENT DEPOSITED BOOK 6851 PAGE 1546-1553\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "WEISS, RUDOLF J (Petitioner)",
+  "property": "",
+  "phones": "3526299747",
+  "emails": "",
+  "docs": "3"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "WEISS, MARY ANN",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "05/08/1938"
+   },
+   {
+    "name": "WEISS, RUDOLF J",
+    "role": "Petitioner",
+    "attorney": "WILLIAMS IV, REUBEN S",
+    "attorney_phone": "3526299747",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

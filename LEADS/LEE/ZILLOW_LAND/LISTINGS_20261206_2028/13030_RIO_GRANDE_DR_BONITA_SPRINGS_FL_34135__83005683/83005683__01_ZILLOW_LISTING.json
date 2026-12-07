@@ -1,0 +1,91 @@
+{
+ "zpid": "83005683",
+ "palsId": "670004_225065359",
+ "id": "83005683",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/d2330eeedb83da7ca1dac2808c49d07d-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/13030-Rio-Grande-Dr-Bonita-Springs-FL-34135/83005683_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,450,000",
+ "unformattedPrice": 1450000,
+ "address": "13030 Rio Grande DR, BONITA SPRINGS, FL 34135",
+ "addressStreet": "13030 Rio Grande DR",
+ "addressCity": "Bonita Springs",
+ "addressState": "FL",
+ "addressZipcode": "34135",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "7.08 acres",
+ "latLong": {
+  "latitude": 26.354336,
+  "longitude": -81.737076
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Two wells",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 83005683,
+   "streetAddress": "13030 Rio Grande DR",
+   "zipcode": "34135",
+   "city": "Bonita Springs",
+   "state": "FL",
+   "latitude": 26.354336,
+   "longitude": -81.737076,
+   "price": 1450000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 492,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1450000.0,
+   "timeOnZillow": 42585130000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 490214.0,
+   "lotAreaValue": 7.08,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "DomainRealty.com LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "d2330eeedb83da7ca1dac2808c49d07d"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

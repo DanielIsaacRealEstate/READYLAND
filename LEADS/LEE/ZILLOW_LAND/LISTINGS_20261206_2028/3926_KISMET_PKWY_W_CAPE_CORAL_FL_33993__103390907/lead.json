@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "103390907",
+  "record_type": "Land listing",
+  "filed_date": "01/01/2026",
+  "subject_name": "3926 Kismet Pkwy W, Cape Coral, FL 33993",
+  "petitioner_name": "Annette Barbaccia",
+  "petitioner_address": "The Keyes Company",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "3926 Kismet Pkwy W, Cape Coral, FL 33993 (17.0 ac)",
+  "phones": "239-850-8301; 239-323-2883",
+  "emails": "",
+  "amount": "6650000",
+  "flags": "STALE_339D; PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\3926_KISMET_PKWY_W_CAPE_CORAL_FL_33993__103390907",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/3926-Kismet-Pkwy-W-Cape-Coral-FL-33993/103390907_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 17.0, \"days_on_market\": 339, \"opening_offer_50pct\": 3325000, \"mls_id\": \"2025025133\", \"motivation_score\": 13.0, \"zip\": \"33993\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

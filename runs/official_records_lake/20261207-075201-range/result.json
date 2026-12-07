@@ -1,0 +1,8 @@
+{
+ "code": 4,
+ "leads": 1,
+ "summary": "2 documents, 1 PDFs saved, 1 could not be fetched - RESUME retries them",
+ "errors": 1,
+ "finished": "2026-12-07 07:52:17",
+ "pdfs": 1
+}

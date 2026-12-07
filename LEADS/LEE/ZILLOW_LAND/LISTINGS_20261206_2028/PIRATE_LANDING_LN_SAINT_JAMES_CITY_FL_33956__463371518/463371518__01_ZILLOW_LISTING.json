@@ -1,0 +1,123 @@
+{
+ "zpid": "463371518",
+ "palsId": "32138004_2026025968",
+ "id": "463371518",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/ca717e82670defc11d59661e0372d5d5-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Pirate-Landing-Ln-Saint-James-City-FL-33956/463371518_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$501,790",
+ "unformattedPrice": 501790,
+ "address": "Pirate Landing Ln, Saint James City, FL 33956",
+ "addressStreet": "Pirate Landing Ln",
+ "addressCity": "Saint James City",
+ "addressState": "FL",
+ "addressZipcode": "33956",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "17.9 acres",
+ "latLong": {
+  "latitude": 26.54333,
+  "longitude": -82.11696
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Near open water",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 463371518,
+   "streetAddress": "Pirate Landing Ln",
+   "zipcode": "33956",
+   "city": "Saint James City",
+   "state": "FL",
+   "latitude": 26.54333,
+   "longitude": -82.11696,
+   "price": 501790.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 169,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 501790.0,
+   "timeOnZillow": 14610007000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 17.899,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Century 21 Sunbelt Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "ca717e82670defc11d59661e0372d5d5"
+   },
+   {
+    "photoKey": "ce258a37cef10e4e23ee09d4008fc265"
+   },
+   {
+    "photoKey": "5d81e96712bbe474d093dd3af8dea0d3"
+   },
+   {
+    "photoKey": "557683238d0c34062d6d3349307ad364"
+   },
+   {
+    "photoKey": "b979412f22b2f2b85a7afec08773ea17"
+   },
+   {
+    "photoKey": "59330d3bffb62e57bffc5bd67238eda0"
+   },
+   {
+    "photoKey": "38630f196b34f0fa0b5007c974659681"
+   },
+   {
+    "photoKey": "d09cef166527f709b2ee6aae8d94e4bd"
+   },
+   {
+    "photoKey": "dd81a2ef9ed2e33d036de7ce50c38d6d"
+   },
+   {
+    "photoKey": "da053975e3a40d407558312f05658295"
+   },
+   {
+    "photoKey": "d7b70f1d3cc92d54c5f596e1c1fcbcc4"
+   },
+   {
+    "photoKey": "c7d11781cda59a608f068af0d4314c62"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

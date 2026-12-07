@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026075093",
+  "record_type": "LIS PENDENS",
+  "filed_date": "11/02/2026",
+  "subject_name": "SKINNER FRANK JOHN",
+  "petitioner_name": "FREEDOM MORTGAGE CORPORATION; SKINNER FRANK; SKINNER JENNIFER J; SKINNER JENNIFER",
+  "property": "R1122318154200000960; L96 Blk Un SubOAKWOOD ACRES S T R",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\HERNANDO\\OFFICIAL_RECORDS\\2026-11-02_to_2026-11-03\\SKINNER_FRANK_JOHN__2026075093",
+  "docs": "1",
+  "url": "https://or.hernandoclerk.com/LandmarkWeb/",
+  "extra": "{\"book\": \"4781\", \"page\": \"0681\", \"book_type\": \"OR\", \"case_number\": \"\", \"doc_id\": \"3536265\", \"grantors\": [\"FREEDOM MORTGAGE CORPORATION\"], \"grantees\": [\"SKINNER FRANK JOHN\", \"SKINNER FRANK\", \"SKINNER JENNIFER J\", \"SKINNER JENNIFER\", \"ENFIN CORP\", \"OAKWOOD ACRES PROPERTY OWNERS ASSOCIATION INC\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": 1, \"comments\": \"\"}",
+  "county": "Hernando",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_hernando",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

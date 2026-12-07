@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026075089",
+  "record_type": "LIS PENDENS",
+  "filed_date": "11/02/2026",
+  "subject_name": "DAVIS DARTHANIAL L",
+  "petitioner_name": "LAKEVIEW LOAN SERVICING LLC; UNKNOWN TENANT 1; SECRETARY OF HOUSING AND URBAN DEVELOPMENT; DAVIS TRACY MARIE",
+  "property": "L11 Blk1486 Un22 SubSPRING HILL S T R",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\HERNANDO\\OFFICIAL_RECORDS\\2026-11-02_to_2026-11-03\\DAVIS_DARTHANIAL_L__2026075089",
+  "docs": "1",
+  "url": "https://or.hernandoclerk.com/LandmarkWeb/",
+  "extra": "{\"book\": \"4781\", \"page\": \"0675\", \"book_type\": \"OR\", \"case_number\": \"\", \"doc_id\": \"3536261\", \"grantors\": [\"LAKEVIEW LOAN SERVICING LLC\"], \"grantees\": [\"DAVIS DARTHANIAL L\", \"UNKNOWN TENANT 1\", \"SECRETARY OF HOUSING AND URBAN DEVELOPMENT\", \"DAVIS TRACY MARIE\", \"UNKNOWN PARTIES ET AL\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": 2, \"comments\": \"\"}",
+  "county": "Hernando",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_hernando",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

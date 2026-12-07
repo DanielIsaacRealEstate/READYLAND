@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,014423C3024290490,LCID CONSTRUCTION CORP,09/17/2026,60000,1,60000.0,2026000248034,01,33909,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 34 BLK 2429 PB 16 PG 80 LOTS 49 + 50,"1415 NW 10TH PL, CAPE CORAL, FL, 33993"

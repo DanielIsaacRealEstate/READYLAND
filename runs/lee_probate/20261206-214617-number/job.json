@@ -1,0 +1,146 @@
+{
+ "job_id": "20261206-214617-number",
+ "engine": "lee_probate",
+ "mode": "number",
+ "inputs": {
+  "numbers": [
+   "26-CP-003532",
+   "26CP3529"
+  ]
+ },
+ "name_variants": [],
+ "name_variants_struct": [],
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lee_probate\\20261206-214617-number",
+ "run_label": "NUMBER_26-CP-003532_26CP3529",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\NUMBER_26-CP-003532_26CP3529",
+ "master_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\MASTER_LEADS.xlsx",
+ "creds_name": "lee_matrix",
+ "profile_dir": "C:\\Users\\Owner\\AppData\\Local\\LEE_PROBATE\\_profile",
+ "proxy": null,
+ "show_browser": true,
+ "limit": 0,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "lee_probate",
+  "name": "Lee County Clerk - Probate / Court cases (Matrix)",
+  "module": "probate",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "portal": "https://matrix.leeclerk.org",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": "lee_matrix",
+  "creds_fields": [
+   "email",
+   "password"
+  ],
+  "browser_profile": "LEE_PROBATE\\_profile",
+  "requires": [
+   "zendriver",
+   "pdfplumber",
+   "openpyxl",
+   "rapidocr_onnxruntime"
+  ],
+  "modes": [
+   {
+    "id": "range",
+    "label": "Case type + date filed range",
+    "inputs": [
+     {
+      "key": "types",
+      "label": "Case types",
+      "type": "multi",
+      "choices": [
+       "Probate (all kinds)",
+       "Summary Administration",
+       "Formal Administration",
+       "Guardianship",
+       "Circuit Civil",
+       "County Civil"
+      ],
+      "default": [
+       "Probate (all kinds)"
+      ]
+     },
+     {
+      "key": "date_from",
+      "label": "Filed FROM (mm/dd/yyyy)",
+      "type": "date"
+     },
+     {
+      "key": "date_to",
+      "label": "Filed TO (mm/dd/yyyy)",
+      "type": "date"
+     },
+     {
+      "key": "status",
+      "label": "Status filter",
+      "type": "choice",
+      "choices": [
+       "FILED only",
+       "All statuses"
+      ],
+      "default": "FILED only"
+     }
+    ]
+   },
+   {
+    "id": "name",
+    "label": "Party name (+ automatic variations)",
+    "inputs": [
+     {
+      "key": "name",
+      "label": "Name (LAST, FIRST MIDDLE  or  First Middle Last)",
+      "type": "name"
+     },
+     {
+      "key": "types",
+      "label": "Case types",
+      "type": "multi",
+      "choices": [
+       "Probate (all kinds)",
+       "Guardianship",
+       "Circuit Civil",
+       "County Civil",
+       "ALL case types"
+      ],
+      "default": [
+       "Probate (all kinds)"
+      ]
+     },
+     {
+      "key": "date_from",
+      "label": "Filed FROM (blank = any)",
+      "type": "date",
+      "optional": true
+     },
+     {
+      "key": "date_to",
+      "label": "Filed TO (blank = any)",
+      "type": "date",
+      "optional": true
+     }
+    ]
+   },
+   {
+    "id": "number",
+    "label": "Case number(s)",
+    "inputs": [
+     {
+      "key": "numbers",
+      "label": "Case numbers, comma separated (26-CP-000647, 26CP647)",
+      "type": "list"
+     }
+    ]
+   }
+  ],
+  "show_browser_default": true,
+  "notes": "Akamai lets a visible Chrome window through; headless gets refused. The window opens on its own private profile - leave it alone."
+ },
+ "created": "2026-12-06 21:46:17"
+}

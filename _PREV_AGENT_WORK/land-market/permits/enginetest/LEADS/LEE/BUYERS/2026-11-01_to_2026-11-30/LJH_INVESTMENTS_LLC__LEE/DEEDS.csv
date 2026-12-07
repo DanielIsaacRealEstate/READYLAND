@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,354423C1019040070,LJH INVESTMENTS L L C,09/10/2026,120000,1,120000.0,2026000245302,16,33914,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 45 PART 1 BLK 1904 PB 21 PG 142 LOTS 7 + 8,"2524 LAUREL GLEN DR, LAKELAND, FL, 33803"

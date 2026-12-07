@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,024524P3002000050,BOSPHORUS AUTOMOTIVE LLC,09/23/2026,550000,1,550000.0,2026000260307,01,33907,FORT MYERS,37374,0.858,DELLEE PARK PB 33 PG 78 LOT 5 LESS OR 2263 PG 4083,"20202 AINSLEY ST, ESTERO, FL, 33928"

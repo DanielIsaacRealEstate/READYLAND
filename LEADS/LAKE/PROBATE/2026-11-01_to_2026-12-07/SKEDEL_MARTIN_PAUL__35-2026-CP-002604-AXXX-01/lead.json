@@ -1,0 +1,76 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002604-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/11/2026",
+  "subject_name": "SKEDEL, MARTIN PAUL",
+  "date_of_death": "07/18/2026",
+  "petitioner_name": "RODRIGUEZ, TIFFANY",
+  "attorney": "HERNANDEZ, MELISSA M",
+  "attorney_phone": "4075004444",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\SKEDEL_MARTIN_PAUL__35-2026-CP-002604-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"5deKptp2bD\", \"dockets\": 11, \"viewable\": 1, \"view_on_request\": [\"DEATH CERTIFICATE\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"NOTICE OF TRUST FILED\", \"PAID $400.00 ON RECEIPT 3254539, FULLY PAID\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"ACCEPTANCE OF TRUST\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"NOTICE REGARDING ORIGINAL WILL\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "RODRIGUEZ, TIFFANY (Petitioner); SKEDEL, CHERYL CRUMBLEY (Interested party); FLETCHER, COURTNEY (Interested party); RODRIGUEZ, TIFFANY (Trustee)",
+  "property": "",
+  "phones": "4075004444",
+  "emails": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "SKEDEL, MARTIN PAUL",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "08/22/1949"
+   },
+   {
+    "name": "RODRIGUEZ, TIFFANY",
+    "role": "Petitioner",
+    "attorney": "HERNANDEZ, MELISSA M",
+    "attorney_phone": "4075004444",
+    "dob": ""
+   },
+   {
+    "name": "SANCHEZ, DESIREE",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "SKEDEL, CHERYL CRUMBLEY",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "FLETCHER, COURTNEY",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "RODRIGUEZ, TIFFANY",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

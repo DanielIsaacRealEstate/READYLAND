@@ -1,0 +1,101 @@
+{
+ "zpid": "2070511837",
+ "palsId": "24001_TB8428483",
+ "id": "2070511837",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/c59db00aa1e0d8adfc311e9c62e4a854-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/22750-Palm-Beach-Blvd-Alva-FL-33920/2070511837_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$7,738,500",
+ "unformattedPrice": 7738500,
+ "address": "22750 PALM BEACH BOULEVARD, ALVA, FL 33920",
+ "addressStreet": "22750 PALM BEACH BOULEVARD",
+ "addressCity": "Alva",
+ "addressState": "FL",
+ "addressZipcode": "33920",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "baths": 0.0,
+ "lotAreaString": "154.77 acres",
+ "latLong": {
+  "latitude": 26.705332,
+  "longitude": -81.58677
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "444 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2070511837,
+   "streetAddress": "22750 PALM BEACH BOULEVARD",
+   "zipcode": "33920",
+   "city": "Alva",
+   "state": "FL",
+   "latitude": 26.705332,
+   "longitude": -81.58677,
+   "price": 7738500.0,
+   "bathrooms": 0.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 444,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 7738500.0,
+   "timeOnZillow": 38437910000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 154.767,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/e39375731b4bce0deb161dcc85f92017-zillow_web_48_23.jpg",
+ "brokerName": "REAGAN REALTY LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "c59db00aa1e0d8adfc311e9c62e4a854"
+   },
+   {
+    "photoKey": "d750c33265163ada73f9b82340042f74"
+   },
+   {
+    "photoKey": "876864360dbe0356eb80a279c71348a1"
+   },
+   {
+    "photoKey": "16f4707cb7c5ab5aed149c431e7709c8"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,054423C3040570050,PROCTORR INVESTMENTS LLC,10/13/2026,15000,1,15000.0,2026000270416,01,33993,CAPE CORAL,10629,0.244,CAPE CORAL UNIT 56 BLK 4057 PB 19 PG 112 LOTS 5 + 6,"258043 166TH AVE W, FOOTHILLS COUNTY, AB, T0L 1W2"

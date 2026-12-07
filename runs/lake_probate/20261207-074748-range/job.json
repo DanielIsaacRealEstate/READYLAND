@@ -1,0 +1,155 @@
+{
+ "job_id": "20261207-074748-range",
+ "engine": "lake_probate",
+ "mode": "range",
+ "inputs": {
+  "types": [
+   "Probate/Guardianship"
+  ],
+  "date_from": "12/01/2026",
+  "date_to": "12/02/2026",
+  "status": "All statuses",
+  "wod": "Skip them (no estate - not a lead)"
+ },
+ "name_variants": [],
+ "name_variants_struct": [],
+ "run_dir": "C:\\Users\\Owner\\Desktop\\READYLAND\\runs\\lake_probate\\20261207-074748-range",
+ "run_label": "2026-12-01_to_2026-12-02",
+ "leads_root": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS",
+ "lead_base": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-12-01_to_2026-12-02",
+ "master_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\MASTER_LEADS.xlsx",
+ "creds_name": "lake_court",
+ "profile_dir": null,
+ "proxy": null,
+ "show_browser": false,
+ "limit": 1,
+ "resume": true,
+ "readyland_root": "C:\\Users\\Owner\\Desktop\\READYLAND",
+ "manifest": {
+  "id": "lake_probate",
+  "name": "Lake County Clerk - Probate / Guardianship (ShowCaseWeb)",
+  "module": "probate",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "portal": "https://courtrecords.lakecountyclerk.org/showcaseweb/",
+  "entry": [
+   "python",
+   "engine.py"
+  ],
+  "creds": "lake_court",
+  "creds_fields": [
+   "username",
+   "password"
+  ],
+  "browser_profile": null,
+  "requires": [
+   "scrapling",
+   "pdfplumber",
+   "openpyxl"
+  ],
+  "modes": [
+   {
+    "id": "range",
+    "label": "Case type + date filed range",
+    "inputs": [
+     {
+      "key": "types",
+      "label": "Court types",
+      "type": "multi",
+      "choices": [
+       "Probate/Guardianship",
+       "Guardianship",
+       "Circuit Civil",
+       "County Civil"
+      ],
+      "default": [
+       "Probate/Guardianship"
+      ]
+     },
+     {
+      "key": "date_from",
+      "label": "Filed FROM (mm/dd/yyyy)",
+      "type": "date"
+     },
+     {
+      "key": "date_to",
+      "label": "Filed TO (mm/dd/yyyy)",
+      "type": "date"
+     },
+     {
+      "key": "status",
+      "label": "Status filter",
+      "type": "choice",
+      "choices": [
+       "All statuses",
+       "Open only"
+      ],
+      "default": "All statuses"
+     },
+     {
+      "key": "wod",
+      "label": "Will-on-deposit cases",
+      "type": "choice",
+      "choices": [
+       "Skip them (no estate - not a lead)",
+       "Include them"
+      ],
+      "default": "Skip them (no estate - not a lead)"
+     }
+    ]
+   },
+   {
+    "id": "name",
+    "label": "Party name (+ automatic variations)",
+    "inputs": [
+     {
+      "key": "name",
+      "label": "Name (LAST, FIRST MIDDLE  or  First Middle Last)",
+      "type": "name"
+     },
+     {
+      "key": "types",
+      "label": "Court types",
+      "type": "multi",
+      "choices": [
+       "Probate/Guardianship",
+       "Guardianship",
+       "Circuit Civil",
+       "County Civil"
+      ],
+      "default": [
+       "Probate/Guardianship"
+      ]
+     },
+     {
+      "key": "date_from",
+      "label": "Filed FROM (blank = any)",
+      "type": "date",
+      "optional": true
+     },
+     {
+      "key": "date_to",
+      "label": "Filed TO (blank = any)",
+      "type": "date",
+      "optional": true
+     }
+    ]
+   },
+   {
+    "id": "number",
+    "label": "Case number(s)",
+    "inputs": [
+     {
+      "key": "numbers",
+      "label": "Case numbers, comma separated (35-2026-CP-002746-AXXX-01)",
+      "type": "list"
+     }
+    ]
+   }
+  ],
+  "show_browser_default": false,
+  "notes": "Needs a US internet route (Daniel's VPN). If the portal will not answer, the engine exits 4 with 'Lake unreachable - turn on your US VPN.' No browser needed: it uses the portal's own JSON API."
+ },
+ "created": "2026-12-07 07:47:48"
+}

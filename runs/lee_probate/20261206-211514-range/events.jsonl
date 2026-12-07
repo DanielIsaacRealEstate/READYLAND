@@ -1,0 +1,30 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "21:15:21"}
+{"t": "progress", "done": 0, "total": 0, "msg": "searching probate filed 12/01/2026..12/02/2026", "ts": "21:15:28"}
+{"t": "progress", "done": 0, "total": 6, "msg": "26-CP-003527 Peter Jon Secure", "ts": "21:20:33"}
+{"t": "progress", "done": 1, "total": 6, "msg": "26-CP-003528 Paulette C Weathers", "ts": "21:20:33"}
+{"t": "progress", "done": 2, "total": 6, "msg": "26-CP-003529 Manuel R Roman", "ts": "21:20:33"}
+{"t": "progress", "done": 2, "total": 6, "msg": "26-CP-003529: doc 1/1", "ts": "21:20:36"}
+{"t": "lead", "record_number": "26-CP-003529", "subject": "Manuel R Roman", "docs": "1", "ts": "21:20:38"}
+{"t": "progress", "done": 3, "total": 6, "msg": "26-CP-003531 John Edward Mayr", "ts": "21:20:39"}
+{"t": "progress", "done": 3, "total": 6, "msg": "26-CP-003531: doc 1/3", "ts": "21:20:42"}
+{"t": "progress", "done": 3, "total": 6, "msg": "26-CP-003531: doc 2/3", "ts": "21:20:43"}
+{"t": "progress", "done": 3, "total": 6, "msg": "26-CP-003531: doc 3/3", "ts": "21:20:45"}
+{"t": "lead", "record_number": "26-CP-003531", "subject": "John Edward Mayr", "docs": "3", "ts": "21:20:46"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532 Linda E. Halliburton", "ts": "21:20:47"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 1/10", "ts": "21:20:49"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 2/10", "ts": "21:20:53"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 3/10", "ts": "21:20:54"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 4/10", "ts": "21:20:55"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 5/10", "ts": "21:20:56"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 6/10", "ts": "21:20:57"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 7/10", "ts": "21:20:58"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 8/10", "ts": "21:21:00"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 9/10", "ts": "21:21:01"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532: doc 10/10", "ts": "21:21:03"}
+{"t": "lead", "record_number": "26-CP-003532", "subject": "Linda E. Halliburton", "docs": "10", "ts": "21:21:04"}
+{"t": "progress", "done": 5, "total": 6, "msg": "26-CP-003533 MARY NAN ELLIS", "ts": "21:21:05"}
+{"t": "progress", "done": 5, "total": 6, "msg": "26-CP-003533: doc 1/2", "ts": "21:21:07"}
+{"t": "progress", "done": 5, "total": 6, "msg": "26-CP-003533: doc 2/2", "ts": "21:21:10"}
+{"t": "lead", "record_number": "26-CP-003533", "subject": "MARY NAN ELLIS", "docs": "2", "ts": "21:21:12"}
+{"t": "progress", "done": 6, "total": 6, "msg": "done", "ts": "21:21:13"}
+{"t": "done", "code": 0, "summary": "6 case(s) pulled with all documents", "ts": "21:21:13"}

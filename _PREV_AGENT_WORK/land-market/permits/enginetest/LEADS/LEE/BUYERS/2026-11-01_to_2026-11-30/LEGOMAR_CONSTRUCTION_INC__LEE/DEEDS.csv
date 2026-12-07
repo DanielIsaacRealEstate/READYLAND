@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,324423C2059800290,LEGOMAR CONSTRUCTION INC,10/20/2026,405000,1,405000.0,2026000274710,01,33914,CAPE CORAL,15638,0.359,CAPE CORAL UNIT 93 BLK 5980 PB 25 PG 21 LOTS 29 THRU 31,"2221 SW 21ST ST, CAPE CORAL, FL, 33991"

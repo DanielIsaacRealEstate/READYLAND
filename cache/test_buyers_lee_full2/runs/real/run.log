@@ -1,0 +1,58 @@
+20:40:14 fetch layer: scrapling
+20:40:14 Lee: permits 2026-11-16..2026-11-30, deeds last 30 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:40:46   LEECO: 153 new SFR permits; details=off
+20:40:48   Cape Coral feed: 52 new SFR permits
+20:40:48 permits total 205
+20:40:52 deeds: 1 vacant-lot sales to entities since 2026-11-06
+20:40:56 Lee: 205 SFR permits, 1 lot deeds to entities, 27 buyers (22 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full2\LEADS\LEE\BUYERS\2026-11-16_to_2026-11-30\BUYERS_LEE.xlsx
+20:40:59 fetch layer: scrapling
+20:40:59 Lee: permits 2026-11-16..2026-11-30, deeds last 30 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:40:59   LEECO: 153 new SFR permits; details=off
+20:41:01   Cape Coral feed: 52 new SFR permits
+20:41:01 permits total 205
+20:41:03 deeds: 1 vacant-lot sales to entities since 2026-11-06
+20:41:08 Lee: 205 SFR permits, 1 lot deeds to entities, 27 buyers (22 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full2\LEADS\LEE\BUYERS\2026-11-16_to_2026-11-30\BUYERS_LEE.xlsx
+20:41:14 fetch layer: scrapling
+20:41:14 Lee: permits 2026-11-16..2026-11-30, deeds last 30 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:41:14   LEECO: 153 new SFR permits; details=off
+20:41:16   Cape Coral feed: 52 new SFR permits
+20:41:16 permits total 205
+20:41:19 deeds: 1 vacant-lot sales to entities since 2026-11-06
+20:41:23 Lee: 205 SFR permits, 1 lot deeds to entities, 27 buyers (22 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full2\LEADS\LEE\BUYERS\2026-11-16_to_2026-11-30\BUYERS_LEE.xlsx
+20:41:26 fetch layer: scrapling
+20:41:26 Lee: permits 2026-11-16..2026-11-30, deeds last 30 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:41:29   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 1/2
+20:41:35   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 2/2
+20:41:45    LEECO week 2026-11-16..2026-11-22 failed (Resume retries): Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 after 2045 ms: Could not connect to server. See https
+20:41:45   LEECO: 57 new SFR permits; details=off
+20:41:47   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 1/2
+20:41:53   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 2/2
+20:42:03   BLOCKED City of Cape Coral (EnerGov open-data feed): Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 after 2036 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+20:42:03 permits total 57
+20:42:05   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 1/2
+20:42:11   network problem (Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 aft) - retry 2/2
+20:42:21   GIS BLOCKED Failed to perform, curl: (7) Failed to connect to 127.0.0.1 port 9 after 2040 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+20:42:22 Lee: 57 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full2\LEADS\LEE\BUYERS\2026-11-16_to_2026-11-30\BUYERS_LEE.xlsx
+20:42:28 fetch layer: scrapling
+20:42:28 Lee: permits 2026-11-16..2026-11-30, deeds last 30 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:42:42   LEECO: 153 new SFR permits; details=off
+20:42:43   Cape Coral feed: 52 new SFR permits
+20:42:43 permits total 205
+20:42:46 deeds: 1 vacant-lot sales to entities since 2026-11-06
+20:42:53 Lee: 205 SFR permits, 1 lot deeds to entities, 27 buyers (22 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full2\LEADS\LEE\BUYERS\2026-11-16_to_2026-11-30\BUYERS_LEE.xlsx
+20:43:02 fetch layer: scrapling
+20:43:02 Lee: permits 2026-11-16..2026-11-30, deeds last 30 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:43:03   LEECO: 153 new SFR permits; details=off
+20:43:05   Cape Coral feed: 52 new SFR permits
+20:43:05 permits total 205
+20:43:06 deeds: 1 vacant-lot sales to entities since 2026-11-06
+20:43:10 BUYERS_LEE.xlsx is open in Excel - saved this run as BUYERS_LEE_NEW_204310.xlsx instead
+20:43:11 Lee: 205 SFR permits, 1 lot deeds to entities, 27 buyers (22 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full2\LEADS\LEE\BUYERS\2026-11-16_to_2026-11-30\BUYERS_LEE_NEW_204310.xlsx
+20:43:23 fetch layer: scrapling
+20:43:23 Lee: permits 2026-11-16..2026-11-30, deeds last 30 days, sources=['Lee County unincorporated (Accela LEECO)', 'City of Cape Coral (EnerGov open-data feed)']
+20:43:23   LEECO: 153 new SFR permits; details=off
+20:43:25   Cape Coral feed: 52 new SFR permits
+20:43:25 permits total 205
+20:43:27 deeds: 1 vacant-lot sales to entities since 2026-11-06
+20:43:32 BUYERS_MASTER.xlsx is open in Excel - close it and Resume to update the master
+20:43:32 Lee: 205 SFR permits, 1 lot deeds to entities, 27 buyers (22 small/mid). Workbook: C:\Users\Owner\Desktop\READYLAND\cache\test_buyers_lee_full2\LEADS\LEE\BUYERS\2026-11-16_to_2026-11-30\BUYERS_LEE.xlsx

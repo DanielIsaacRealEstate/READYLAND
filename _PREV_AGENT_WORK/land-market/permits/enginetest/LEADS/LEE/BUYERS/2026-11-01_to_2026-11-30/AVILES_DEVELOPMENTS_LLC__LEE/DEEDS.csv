@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,084424C3015091020,AVILES DEVELOPMENTS LLC,09/17/2026,72000,1,72000.0,2026000245728,01,33909,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 17 BLK.1509 PB 14 PG 27 LOTS 102 + 103,"920 SE 22ND TER, CAPE CORAL, FL, 33990"

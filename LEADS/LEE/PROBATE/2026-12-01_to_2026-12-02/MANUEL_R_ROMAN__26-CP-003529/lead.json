@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "26-CP-003529",
+  "record_type": "Formal Administration",
+  "filed_date": "12/02/2026",
+  "subject_name": "Manuel R Roman",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-12-01_to_2026-12-02\\MANUEL_R_ROMAN__26-CP-003529",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254227947\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "Michael Roman",
+  "petitioner_address": "",
+  "attorney": "Jennifer Neilson",
+  "attorney_phone": "239-443-3866",
+  "date_of_death": "",
+  "heirs": "Michael Roman (Personal Representative & Beneficiary)",
+  "property": "",
+  "phones": "239-443-3866",
+  "emails": "",
+  "flags": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "Manuel Roman",
+    "role": "Decedent",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "Michael Roman",
+    "role": "Personal Representative & Beneficiary",
+    "attorney": "Jennifer Neilson",
+    "attorney_phone": "239-443-3866",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

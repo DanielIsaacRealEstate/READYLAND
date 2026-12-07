@@ -1,0 +1,26 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "opening the county site", "ts": "20:17:33"}
+{"t": "progress", "done": 0, "total": 8, "msg": "LIS PENDENS1 2026075042", "ts": "20:17:44"}
+{"t": "lead", "record_number": "2026075042", "subject": "A&W ANNUALS NORTH INC AANONSEN ERIC", "docs": "1", "ts": "20:18:05"}
+{"t": "progress", "done": 1, "total": 8, "msg": "", "ts": "20:18:05"}
+{"t": "progress", "done": 1, "total": 8, "msg": "LIS PENDENS 2026075089", "ts": "20:18:05"}
+{"t": "lead", "record_number": "2026075089", "subject": "DAVIS DARTHANIAL L UNKNOWN TENANT 1 SECRETARY OF HOUSING AND URBAN DEVELOPMENT DAVIS TRACY MARIE UNKNOWN PARTIES ET AL", "docs": "1", "ts": "20:18:11"}
+{"t": "progress", "done": 2, "total": 8, "msg": "", "ts": "20:18:11"}
+{"t": "progress", "done": 2, "total": 8, "msg": "LIS PENDENS 2026075090", "ts": "20:18:11"}
+{"t": "lead", "record_number": "2026075090", "subject": "UNKNOWN HEIRS ET AL OBRIEN DONNA L SHEPHERD LESLIE FLORIDA HOUSING FINANCE CORPORATION", "docs": "1", "ts": "20:18:19"}
+{"t": "progress", "done": 3, "total": 8, "msg": "", "ts": "20:18:19"}
+{"t": "progress", "done": 3, "total": 8, "msg": "LIS PENDENS 2026075091", "ts": "20:18:19"}
+{"t": "lead", "record_number": "2026075091", "subject": "ROWE STEPHEN A ROWE MICHELLE A HOMEOWNERS ASSOCIATION OF WOODLAND WATERS INC UNKNOWN TENANT 1 UNKNOWN TENANT 2", "docs": "1", "ts": "20:18:27"}
+{"t": "progress", "done": 4, "total": 8, "msg": "", "ts": "20:18:28"}
+{"t": "progress", "done": 4, "total": 8, "msg": "LIS PENDENS 2026075092", "ts": "20:18:28"}
+{"t": "lead", "record_number": "2026075092", "subject": "VAZQUEZ ANGEL LUIS RIVERA MORENO MAYEDDIE FERNANDEZ FLORIDA HOUSING FINANCE CORPORATION UNKNOWN TENANT 1 UNKNOWN TENANT 2", "docs": "1", "ts": "20:18:35"}
+{"t": "progress", "done": 5, "total": 8, "msg": "", "ts": "20:18:35"}
+{"t": "progress", "done": 5, "total": 8, "msg": "LIS PENDENS 2026075093", "ts": "20:18:35"}
+{"t": "lead", "record_number": "2026075093", "subject": "SKINNER FRANK JOHN SKINNER FRANK SKINNER JENNIFER J SKINNER JENNIFER ENFIN CORP OAKWOOD ACRES PROPERTY OWNERS ASSOCIATION INC", "docs": "1", "ts": "20:18:41"}
+{"t": "progress", "done": 6, "total": 8, "msg": "", "ts": "20:18:41"}
+{"t": "progress", "done": 6, "total": 8, "msg": "LIS PENDENS 2026075094", "ts": "20:18:41"}
+{"t": "lead", "record_number": "2026075094", "subject": "RIVERA REIDY NOGUEIRA REIDY RIVERA CARRASCO NANCY MAYELIN MALAGON MALAGON JEAN CARLOS CONCHADO UNKNOWN TENANT 1 UNKNOWN TENANT 2 UNKNOWN SPOUSE", "docs": "1", "ts": "20:18:47"}
+{"t": "progress", "done": 7, "total": 8, "msg": "", "ts": "20:18:47"}
+{"t": "progress", "done": 7, "total": 8, "msg": "LIS PENDENS1 2026075597", "ts": "20:18:47"}
+{"t": "lead", "record_number": "2026075597", "subject": "GIL HENRY FABIAN JIMENEZ BOTERO YOLANDA MARIA YEPES UNKNOWN SPOUSE HOMEOWNERS ASSOCIATION OF AVALON VILLAGE INC UNITED STATES OF AMERICA UNKNOWN TENANT", "docs": "1", "ts": "20:18:55"}
+{"t": "progress", "done": 8, "total": 8, "msg": "", "ts": "20:18:55"}
+{"t": "done", "code": 0, "summary": "8 documents, 8 PDFs saved", "ts": "20:18:55"}

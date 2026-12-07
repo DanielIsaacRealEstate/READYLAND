@@ -1,0 +1,12 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "Lee county", "ts": "20:33:40"}
+{"t": "progress", "done": 1, "total": 2, "msg": "Lee listing pages", "ts": "20:33:42"}
+{"t": "progress", "done": 2, "total": 2, "msg": "Lee listing pages", "ts": "20:33:44"}
+{"t": "lead", "record_number": "2070511837", "subject": "22750 PALM BEACH BOULEVARD, ALVA, FL 33920", "docs": "0", "ts": "20:33:49"}
+{"t": "lead", "record_number": "295064281", "subject": "20371 Williams Dr, North Fort Myers, FL 33917", "docs": "0", "ts": "20:33:50"}
+{"t": "lead", "record_number": "2082813936", "subject": "Buckingham Rd, Fort Myers, FL 33905", "docs": "0", "ts": "20:33:50"}
+{"t": "lead", "record_number": "2058270755", "subject": "13350 Stringfellow Rd, Bokeelia, FL 33922", "docs": "0", "ts": "20:33:52"}
+{"t": "lead", "record_number": "464624466", "subject": " INDIAN FIELD KEY + ISLAND 1, BOKEELIA, FL 33922", "docs": "0", "ts": "20:33:52"}
+{"t": "lead", "record_number": "464845829", "subject": "Wakefield Ln, Alva, FL 33920", "docs": "0", "ts": "20:33:53"}
+{"t": "lead", "record_number": "461569607", "subject": "N RIVER RD LOT 57, ALVA, FL 33920", "docs": "0", "ts": "20:33:54"}
+{"t": "progress", "done": 1, "total": 1, "msg": "done", "ts": "20:33:54"}
+{"t": "done", "code": 0, "summary": "Lee: 7 listings, 7 motivated, 7 folders, 2 with agent phone", "ts": "20:33:54"}

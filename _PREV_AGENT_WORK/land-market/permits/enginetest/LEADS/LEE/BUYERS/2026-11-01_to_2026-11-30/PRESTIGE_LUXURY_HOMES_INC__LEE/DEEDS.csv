@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,314324C4021440010,PRESTIGE LUXURY HOMES INC,09/24/2026,125000,1,125000.0,2026000249335,01,33909,CAPE CORAL,12763,0.293,CAPE CORAL UNIT 32 BLK.2144 PB 16 PG 5 LOTS 1 + 2,"115 KISMET PKWY E, CAPE CORAL, FL, 33909"

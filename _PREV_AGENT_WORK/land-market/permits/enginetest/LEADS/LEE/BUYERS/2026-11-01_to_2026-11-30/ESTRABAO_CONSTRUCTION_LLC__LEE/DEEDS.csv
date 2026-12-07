@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,134423C2011340090,RGL PROPERTIES LLC,10/02/2026,80000,1,80000.0,2026000270597,01,33990,CAPE CORAL,10000,0.22958,CAPE CORAL UNIT 23 BLK 1134 PB 14 PG 48 LOTS 9 + 10,"624 NE 2ND AVE, CAPE CORAL, FL, 33909"

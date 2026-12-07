@@ -1,0 +1,23 @@
+{
+  "id": "skiptrace_courtdocs",
+  "name": "Skip trace - phones, emails & heirs from court filings (+ FL voter file)",
+  "module": "skip_trace",
+  "county": "", "state": "FL",
+  "source": "PROBATE",
+  "portal": "",
+  "entry": ["python", "engine.py"],
+  "creds": null,
+  "creds_fields": [],
+  "browser_profile": null,
+  "requires": ["pymupdf", "openpyxl", "winocr", "rapidocr-onnxruntime", "scrapling", "curl_cffi"],
+  "modes": [
+    {"id": "folder", "label": "Scan lead folders (court PDFs -> phones / emails / heirs)",
+     "inputs": [{"key": "folder", "label": "Folder to scan (blank = all lead folders)", "type": "text", "optional": true},
+                {"key": "county", "label": "County (for new rows)", "type": "text", "optional": true, "default": "Lee"},
+                {"key": "force", "label": "Re-scan everything (ignore saved results)", "type": "bool", "optional": true}]},
+    {"id": "online", "label": "Scan + online lookups (obituary, Sunbiz, people-search via Scrapling)",
+     "inputs": [{"key": "folder", "label": "Folder to scan (blank = all lead folders)", "type": "text", "optional": true}]},
+    {"id": "load_voters", "label": "Load Florida voter file (zip / folder / slim .tsv.gz)",
+     "inputs": [{"key": "path", "label": "Path to the voter file", "type": "text"}]}
+  ]
+}

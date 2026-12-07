@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "122586926",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "13451 Bird Rd, Fort Myers, FL 33905",
+  "petitioner_name": "",
+  "petitioner_address": "KW Florida Living",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "13451 Bird Rd, Fort Myers, FL 33905 (6.091 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "699900",
+  "flags": "STALE_141D; PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2034\\13451_BIRD_RD_FORT_MYERS_FL_33905__122586926",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/13451-Bird-Rd-Fort-Myers-FL-33905/122586926_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 6.091, \"days_on_market\": 141, \"opening_offer_50pct\": 349950, \"mls_id\": null, \"motivation_score\": 7.7, \"zip\": \"33905\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

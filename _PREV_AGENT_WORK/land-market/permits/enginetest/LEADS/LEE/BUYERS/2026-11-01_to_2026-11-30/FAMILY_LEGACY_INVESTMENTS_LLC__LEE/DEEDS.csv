@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,20452749001750020,FAMILY LEGACY INVESTMENTS LLC,09/17/2026,25500,1,25500.0,2026000247296,01,33974,LEHIGH ACRES,11874,0.2726,MIRROR LAKES UNIT 49 BLK 175 PB 27 PG 136 LOT 2,"2405 ATLANTIC CIR, LEHIGH ACRES, FL, 33936"

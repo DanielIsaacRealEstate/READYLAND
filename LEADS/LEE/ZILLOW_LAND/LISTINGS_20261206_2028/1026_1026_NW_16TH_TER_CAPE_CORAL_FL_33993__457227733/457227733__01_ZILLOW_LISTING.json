@@ -1,0 +1,93 @@
+{
+ "zpid": "457227733",
+ "palsId": "128006_A11891263",
+ "id": "457227733",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/9ca4148d9f4902d32dc479531ac6ba35-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/1026-1026-NW-16th-Ter-Cape-Coral-FL-33993/457227733_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$80,000",
+ "unformattedPrice": 80000,
+ "address": "1026-1026 NW 16th Ter, Cape Coral, FL 33993",
+ "addressStreet": "1026-1026 NW 16th Ter",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33993",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "2,296 acres",
+ "latLong": {
+  "latitude": 26.68292,
+  "longitude": -81.996315
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "425 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 457227733,
+   "streetAddress": "1026-1026 NW 16th Ter",
+   "zipcode": "33993",
+   "city": "Cape Coral",
+   "state": "FL",
+   "latitude": 26.68292,
+   "longitude": -81.996315,
+   "price": 80000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 425,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 80000.0,
+   "timeOnZillow": 36805195000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 2296.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "Garza International Realty, Inc",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "9ca4148d9f4902d32dc479531ac6ba35"
+   },
+   {
+    "photoKey": "f5720a57f34718a8a2ea3d2d02a8fdee"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

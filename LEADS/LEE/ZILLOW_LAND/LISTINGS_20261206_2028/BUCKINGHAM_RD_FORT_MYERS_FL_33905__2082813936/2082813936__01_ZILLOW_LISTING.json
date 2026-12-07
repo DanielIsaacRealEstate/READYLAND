@@ -1,0 +1,116 @@
+{
+ "zpid": "2082813936",
+ "palsId": "32138004_222052528",
+ "id": "2082813936",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/72746080e1fd1fee484995dba5a72e97-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Buckingham-Rd-Fort-Myers-FL-33905/2082813936_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$3,000,000",
+ "unformattedPrice": 3000000,
+ "address": "Buckingham Rd, Fort Myers, FL 33905",
+ "addressStreet": "Buckingham Rd",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33905",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "47.79 acres",
+ "latLong": {
+  "latitude": 26.629412,
+  "longitude": -81.754684
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Great location",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2082813936,
+   "streetAddress": "Buckingham Rd",
+   "zipcode": "33905",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.629412,
+   "longitude": -81.754684,
+   "price": 3000000.0,
+   "datePriceChanged": 1723446000000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 1082,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 3000000.0,
+   "priceChange": 135000,
+   "timeOnZillow": 93565910000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 47.79,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "ERA Lahaina Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "72746080e1fd1fee484995dba5a72e97"
+   },
+   {
+    "photoKey": "9ba1573c5e4cbc80c2b859efcb082b9b"
+   },
+   {
+    "photoKey": "f63fff67ffe812941f14591aa4a0ad0c"
+   },
+   {
+    "photoKey": "88c72322d772dec5a457ed70c89c4eb2"
+   },
+   {
+    "photoKey": "b59b81d28e701f2487e48d6d79041955"
+   },
+   {
+    "photoKey": "42cd38bb344fbd18595355692eae356b"
+   },
+   {
+    "photoKey": "911b6ddd7c9616d2d0a2b0c09455134f"
+   },
+   {
+    "photoKey": "3dde7b01cc37ffeec962d3147d27d9f2"
+   },
+   {
+    "photoKey": "a97d13cb8e0aef5e4ce60ac6e84db891"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

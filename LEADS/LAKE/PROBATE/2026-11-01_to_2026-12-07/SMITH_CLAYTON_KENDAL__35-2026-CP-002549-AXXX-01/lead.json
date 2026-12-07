@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002549-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/04/2026",
+  "subject_name": "SMITH, CLAYTON KENDAL",
+  "date_of_death": "09/11/2026",
+  "petitioner_name": "SMITH, CHRISTOPHER KENDAL",
+  "attorney": "BOGLE, SEAN F",
+  "attorney_phone": "",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\SMITH_CLAYTON_KENDAL__35-2026-CP-002549-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"KdyAvCWoqy\", \"dockets\": 10, \"viewable\": 1, \"view_on_request\": [\"DESIGNATION OF ELECTRONIC MAIL ADDRESS\", \"NOTICE OF CONFIDENTIAL INFORMATION\", \"DEATH CERTIFICATE\", \"PETITION TO WAIVE BOND OF PERSONAL REPRESENTATIVE\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"PAID $400.00 ON RECEIPT 3251925, FULLY PAID\", \"FORMAL NOTICE\", \"PROOF OF SERVICE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "SMITH, CHRISTOPHER KENDAL (Petitioner)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "1"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "SMITH, CLAYTON KENDAL",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "07/29/2008"
+   },
+   {
+    "name": "SMITH, CHRISTOPHER KENDAL",
+    "role": "Petitioner",
+    "attorney": "BOGLE, SEAN F",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

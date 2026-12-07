@@ -1,0 +1,100 @@
+{
+ "zpid": "97857582",
+ "palsId": "32138004_2026004573",
+ "id": "97857582",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/e7eb8e9d1f68bf13940401b4889b9d67-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/3220-Andalusia-Blvd-Cape-Coral-FL-33909/97857582_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,175,000",
+ "unformattedPrice": 1175000,
+ "address": "3220 Andalusia Blvd, Cape Coral, FL 33909",
+ "addressStreet": "3220 Andalusia Blvd",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33909",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "8.64 acres",
+ "latLong": {
+  "latitude": 26.713425,
+  "longitude": -81.9583
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Cleared and fenced",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 97857582,
+   "streetAddress": "3220 Andalusia Blvd",
+   "zipcode": "33909",
+   "city": "Cape Coral",
+   "state": "FL",
+   "latitude": 26.713425,
+   "longitude": -81.9583,
+   "price": 1175000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 308,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1175000.0,
+   "timeOnZillow": 26621607000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 183350.0,
+   "lotAreaValue": 8.64,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "EXP Realty LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "e7eb8e9d1f68bf13940401b4889b9d67"
+   },
+   {
+    "photoKey": "ae151fd40e1388c1a9b8ab557fbdbbb0"
+   },
+   {
+    "photoKey": "439c17622b25dfcdcff6eeb63bdcf510"
+   },
+   {
+    "photoKey": "85bc27d3a23c97af6c82eceba95a8250"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

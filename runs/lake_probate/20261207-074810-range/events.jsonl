@@ -1,0 +1,330 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "searching 11/01/2026..12/07/2026", "ts": "07:48:16"}
+{"t": "progress", "done": 0, "total": 129, "msg": "35-2026-CP-002650-AXXX-01 WRIGHT, RALPH GEORGE", "ts": "07:48:28"}
+{"t": "progress", "done": 0, "total": 129, "msg": "35-2026-CP-002650-AXXX-01: doc 1/2", "ts": "07:48:58"}
+{"t": "progress", "done": 0, "total": 129, "msg": "35-2026-CP-002650-AXXX-01: doc 2/2", "ts": "07:49:15"}
+{"t": "lead", "record_number": "35-2026-CP-002650-AXXX-01", "subject": "WRIGHT, RALPH GEORGE", "docs": "2", "ts": "07:49:19"}
+{"t": "progress", "done": 1, "total": 129, "msg": "35-2026-CP-002649-AXXX-01 VANNESS, RUSSELL M", "ts": "07:49:19"}
+{"t": "progress", "done": 1, "total": 129, "msg": "35-2026-CP-002649-AXXX-01: doc 1/2", "ts": "07:49:35"}
+{"t": "progress", "done": 1, "total": 129, "msg": "35-2026-CP-002649-AXXX-01: doc 2/2", "ts": "07:49:41"}
+{"t": "lead", "record_number": "35-2026-CP-002649-AXXX-01", "subject": "VANNESS, RUSSELL M", "docs": "2", "ts": "07:49:42"}
+{"t": "progress", "done": 2, "total": 129, "msg": "35-2026-CP-002648-AXXX-01 HAMMOND, MARGARET L", "ts": "07:49:42"}
+{"t": "progress", "done": 2, "total": 129, "msg": "35-2026-CP-002648-AXXX-01: doc 1/2", "ts": "07:50:04"}
+{"t": "progress", "done": 2, "total": 129, "msg": "35-2026-CP-002648-AXXX-01: doc 2/2", "ts": "07:51:12"}
+{"t": "lead", "record_number": "35-2026-CP-002648-AXXX-01", "subject": "HAMMOND, MARGARET L", "docs": "2", "ts": "07:51:14"}
+{"t": "progress", "done": 3, "total": 129, "msg": "35-2026-CP-002647-AXXX-01 WIDICAN, WILLIAM M.", "ts": "07:51:14"}
+{"t": "progress", "done": 3, "total": 129, "msg": "35-2026-CP-002647-AXXX-01: doc 1/2", "ts": "07:51:29"}
+{"t": "progress", "done": 3, "total": 129, "msg": "35-2026-CP-002647-AXXX-01: doc 2/2", "ts": "07:51:41"}
+{"t": "lead", "record_number": "35-2026-CP-002647-AXXX-01", "subject": "WIDICAN, WILLIAM M.", "docs": "2", "ts": "07:51:42"}
+{"t": "progress", "done": 4, "total": 129, "msg": "35-2026-CP-002646-AXXX-01 BLOODSWORTH, HUNTER JOSEPH", "ts": "07:51:42"}
+{"t": "progress", "done": 4, "total": 129, "msg": "35-2026-CP-002646-AXXX-01: doc 1/3", "ts": "07:52:10"}
+{"t": "progress", "done": 4, "total": 129, "msg": "35-2026-CP-002646-AXXX-01: doc 2/3", "ts": "07:52:29"}
+{"t": "progress", "done": 4, "total": 129, "msg": "35-2026-CP-002646-AXXX-01: doc 3/3", "ts": "07:52:37"}
+{"t": "lead", "record_number": "35-2026-CP-002646-AXXX-01", "subject": "BLOODSWORTH, HUNTER JOSEPH", "docs": "3", "ts": "07:52:38"}
+{"t": "progress", "done": 5, "total": 129, "msg": "35-2026-CP-002643-AXXX-01 GROSS, SHEILA DEANE", "ts": "07:52:38"}
+{"t": "progress", "done": 5, "total": 129, "msg": "35-2026-CP-002643-AXXX-01: doc 1/2", "ts": "07:52:48"}
+{"t": "progress", "done": 5, "total": 129, "msg": "35-2026-CP-002643-AXXX-01: doc 2/2", "ts": "07:53:01"}
+{"t": "lead", "record_number": "35-2026-CP-002643-AXXX-01", "subject": "GROSS, SHEILA DEANE", "docs": "2", "ts": "07:53:02"}
+{"t": "progress", "done": 6, "total": 129, "msg": "35-2026-CP-002642-AXXX-01 RAHM, WILLIAM OSWALD", "ts": "07:53:02"}
+{"t": "progress", "done": 6, "total": 129, "msg": "35-2026-CP-002642-AXXX-01: doc 1/2", "ts": "07:53:24"}
+{"t": "progress", "done": 6, "total": 129, "msg": "35-2026-CP-002642-AXXX-01: doc 2/2", "ts": "07:54:19"}
+{"t": "lead", "record_number": "35-2026-CP-002642-AXXX-01", "subject": "RAHM, WILLIAM OSWALD", "docs": "2", "ts": "07:54:20"}
+{"t": "progress", "done": 7, "total": 129, "msg": "35-2026-CP-002641-AXXX-01 ROUGHGARDEN, STEPHEN ADAM", "ts": "07:54:20"}
+{"t": "progress", "done": 7, "total": 129, "msg": "35-2026-CP-002641-AXXX-01: doc 1/1", "ts": "07:54:39"}
+{"t": "lead", "record_number": "35-2026-CP-002641-AXXX-01", "subject": "ROUGHGARDEN, STEPHEN ADAM", "docs": "1", "ts": "07:54:40"}
+{"t": "progress", "done": 8, "total": 129, "msg": "35-2026-CP-002640-AXXX-01 LOWERY, MARY", "ts": "07:54:40"}
+{"t": "progress", "done": 8, "total": 129, "msg": "35-2026-CP-002640-AXXX-01: doc 1/2", "ts": "07:55:40"}
+{"t": "progress", "done": 8, "total": 129, "msg": "35-2026-CP-002640-AXXX-01: doc 2/2", "ts": "07:55:56"}
+{"t": "lead", "record_number": "35-2026-CP-002640-AXXX-01", "subject": "LOWERY, MARY", "docs": "2", "ts": "07:55:58"}
+{"t": "progress", "done": 9, "total": 129, "msg": "35-2026-CP-002639-AXXX-01 TOUCHTON, UNA B", "ts": "07:55:58"}
+{"t": "progress", "done": 9, "total": 129, "msg": "35-2026-CP-002639-AXXX-01: doc 1/1", "ts": "07:56:02"}
+{"t": "lead", "record_number": "35-2026-CP-002639-AXXX-01", "subject": "TOUCHTON, UNA B", "docs": "1", "ts": "07:56:04"}
+{"t": "progress", "done": 10, "total": 129, "msg": "35-2026-CP-002638-AXXX-01 PIETRI, RONALD", "ts": "07:56:04"}
+{"t": "lead", "record_number": "35-2026-CP-002638-AXXX-01", "subject": "PIETRI, RONALD", "docs": "0", "ts": "07:56:08"}
+{"t": "progress", "done": 11, "total": 129, "msg": "35-2026-CP-002637-AXXX-01 WHITE, RANDI M", "ts": "07:56:08"}
+{"t": "progress", "done": 11, "total": 129, "msg": "35-2026-CP-002637-AXXX-01: doc 1/1", "ts": "07:56:15"}
+{"t": "lead", "record_number": "35-2026-CP-002637-AXXX-01", "subject": "WHITE, RANDI M", "docs": "1", "ts": "07:56:16"}
+{"t": "progress", "done": 12, "total": 129, "msg": "35-2026-CP-002634-AXXX-01 QUIRK, GRACE L", "ts": "07:56:16"}
+{"t": "progress", "done": 12, "total": 129, "msg": "35-2026-CP-002634-AXXX-01: doc 1/6", "ts": "07:56:27"}
+{"t": "progress", "done": 12, "total": 129, "msg": "35-2026-CP-002634-AXXX-01: doc 2/6", "ts": "07:56:31"}
+{"t": "progress", "done": 12, "total": 129, "msg": "35-2026-CP-002634-AXXX-01: doc 3/6", "ts": "07:56:34"}
+{"t": "progress", "done": 12, "total": 129, "msg": "35-2026-CP-002634-AXXX-01: doc 4/6", "ts": "07:56:37"}
+{"t": "progress", "done": 12, "total": 129, "msg": "35-2026-CP-002634-AXXX-01: doc 5/6", "ts": "07:56:41"}
+{"t": "progress", "done": 12, "total": 129, "msg": "35-2026-CP-002634-AXXX-01: doc 6/6", "ts": "07:56:48"}
+{"t": "lead", "record_number": "35-2026-CP-002634-AXXX-01", "subject": "QUIRK, GRACE L", "docs": "6", "ts": "07:56:50"}
+{"t": "progress", "done": 13, "total": 129, "msg": "35-2026-CP-002633-AXXX-01 CREMEANS, GARY LEE", "ts": "07:56:50"}
+{"t": "progress", "done": 13, "total": 129, "msg": "35-2026-CP-002633-AXXX-01: doc 1/2", "ts": "07:57:00"}
+{"t": "progress", "done": 13, "total": 129, "msg": "35-2026-CP-002633-AXXX-01: doc 2/2", "ts": "07:57:05"}
+{"t": "lead", "record_number": "35-2026-CP-002633-AXXX-01", "subject": "CREMEANS, GARY LEE", "docs": "2", "ts": "07:57:06"}
+{"t": "progress", "done": 14, "total": 129, "msg": "35-2026-CP-002631-AXXX-01 ENGLEHART, MICHAEL R", "ts": "07:57:06"}
+{"t": "progress", "done": 14, "total": 129, "msg": "35-2026-CP-002631-AXXX-01: doc 1/2", "ts": "07:57:32"}
+{"t": "progress", "done": 14, "total": 129, "msg": "35-2026-CP-002631-AXXX-01: doc 2/2", "ts": "07:57:43"}
+{"t": "lead", "record_number": "35-2026-CP-002631-AXXX-01", "subject": "ENGLEHART, MICHAEL R", "docs": "2", "ts": "07:57:44"}
+{"t": "progress", "done": 15, "total": 129, "msg": "35-2026-CP-002630-AXXX-01 PARHAM, WILLIAM", "ts": "07:57:44"}
+{"t": "progress", "done": 15, "total": 129, "msg": "35-2026-CP-002630-AXXX-01: doc 1/1", "ts": "07:57:53"}
+{"t": "lead", "record_number": "35-2026-CP-002630-AXXX-01", "subject": "PARHAM, WILLIAM", "docs": "1", "ts": "07:57:55"}
+{"t": "progress", "done": 16, "total": 129, "msg": "35-2026-CP-002629-AXXX-01 SCOTT, GARY A", "ts": "07:57:55"}
+{"t": "progress", "done": 16, "total": 129, "msg": "35-2026-CP-002629-AXXX-01: doc 1/3", "ts": "07:58:06"}
+{"t": "progress", "done": 16, "total": 129, "msg": "35-2026-CP-002629-AXXX-01: doc 2/3", "ts": "07:58:31"}
+{"t": "progress", "done": 16, "total": 129, "msg": "35-2026-CP-002629-AXXX-01: doc 3/3", "ts": "08:01:18"}
+{"t": "lead", "record_number": "35-2026-CP-002629-AXXX-01", "subject": "SCOTT, GARY A", "docs": "3", "ts": "08:01:21"}
+{"t": "progress", "done": 17, "total": 129, "msg": "35-2026-CP-002628-AXXX-01 RODRIGUEZ, RAUL F", "ts": "08:01:21"}
+{"t": "progress", "done": 17, "total": 129, "msg": "35-2026-CP-002628-AXXX-01: doc 1/2", "ts": "08:01:34"}
+{"t": "progress", "done": 17, "total": 129, "msg": "35-2026-CP-002628-AXXX-01: doc 2/2", "ts": "08:02:27"}
+{"t": "lead", "record_number": "35-2026-CP-002628-AXXX-01", "subject": "RODRIGUEZ, RAUL F", "docs": "2", "ts": "08:02:28"}
+{"t": "progress", "done": 18, "total": 129, "msg": "35-2026-CP-002627-AXXX-01 GEORGE, JOYCE ANN", "ts": "08:02:28"}
+{"t": "progress", "done": 18, "total": 129, "msg": "35-2026-CP-002627-AXXX-01: doc 1/2", "ts": "08:02:50"}
+{"t": "progress", "done": 18, "total": 129, "msg": "35-2026-CP-002627-AXXX-01: doc 2/2", "ts": "08:04:26"}
+{"t": "lead", "record_number": "35-2026-CP-002627-AXXX-01", "subject": "GEORGE, JOYCE ANN", "docs": "2", "ts": "08:04:43"}
+{"t": "progress", "done": 19, "total": 129, "msg": "35-2026-CP-002626-AXXX-01 ROSADO, RANDALL", "ts": "08:04:43"}
+{"t": "progress", "done": 19, "total": 129, "msg": "35-2026-CP-002626-AXXX-01: doc 1/2", "ts": "08:04:56"}
+{"t": "progress", "done": 19, "total": 129, "msg": "35-2026-CP-002626-AXXX-01: doc 2/2", "ts": "08:05:03"}
+{"t": "lead", "record_number": "35-2026-CP-002626-AXXX-01", "subject": "ROSADO, RANDALL", "docs": "2", "ts": "08:05:04"}
+{"t": "progress", "done": 20, "total": 129, "msg": "35-2026-CP-002622-AXXX-01 WIMMER, MARGARET", "ts": "08:05:04"}
+{"t": "progress", "done": 20, "total": 129, "msg": "35-2026-CP-002622-AXXX-01: doc 1/2", "ts": "08:05:27"}
+{"t": "progress", "done": 20, "total": 129, "msg": "35-2026-CP-002622-AXXX-01: doc 2/2", "ts": "08:05:40"}
+{"t": "lead", "record_number": "35-2026-CP-002622-AXXX-01", "subject": "WIMMER, MARGARET", "docs": "2", "ts": "08:05:42"}
+{"t": "progress", "done": 21, "total": 129, "msg": "35-2026-CP-002619-AXXX-01 GIANGROSSI, JEAN DELORES", "ts": "08:05:42"}
+{"t": "progress", "done": 21, "total": 129, "msg": "35-2026-CP-002619-AXXX-01: doc 1/1", "ts": "08:06:01"}
+{"t": "lead", "record_number": "35-2026-CP-002619-AXXX-01", "subject": "GIANGROSSI, JEAN DELORES", "docs": "1", "ts": "08:06:02"}
+{"t": "progress", "done": 22, "total": 129, "msg": "35-2026-CP-002617-AXXX-01 GARCIA, LUZ MARIA", "ts": "08:06:02"}
+{"t": "progress", "done": 22, "total": 129, "msg": "35-2026-CP-002617-AXXX-01: doc 1/1", "ts": "08:06:50"}
+{"t": "lead", "record_number": "35-2026-CP-002617-AXXX-01", "subject": "GARCIA, LUZ MARIA", "docs": "1", "ts": "08:06:51"}
+{"t": "progress", "done": 23, "total": 129, "msg": "35-2026-CP-002616-AXXX-01 DAVIS, MATTHEW AUTHOR", "ts": "08:06:51"}
+{"t": "progress", "done": 23, "total": 129, "msg": "35-2026-CP-002616-AXXX-01: doc 1/2", "ts": "08:07:01"}
+{"t": "progress", "done": 23, "total": 129, "msg": "35-2026-CP-002616-AXXX-01: doc 2/2", "ts": "08:07:08"}
+{"t": "lead", "record_number": "35-2026-CP-002616-AXXX-01", "subject": "DAVIS, MATTHEW AUTHOR", "docs": "2", "ts": "08:07:09"}
+{"t": "progress", "done": 24, "total": 129, "msg": "35-2026-CP-002615-AXXX-01 BELLETTI, GEORGE WILLIAM", "ts": "08:07:09"}
+{"t": "progress", "done": 24, "total": 129, "msg": "35-2026-CP-002615-AXXX-01: doc 1/2", "ts": "08:07:20"}
+{"t": "progress", "done": 24, "total": 129, "msg": "35-2026-CP-002615-AXXX-01: doc 2/2", "ts": "08:07:22"}
+{"t": "lead", "record_number": "35-2026-CP-002615-AXXX-01", "subject": "BELLETTI, GEORGE WILLIAM", "docs": "2", "ts": "08:07:24"}
+{"t": "progress", "done": 25, "total": 129, "msg": "35-2026-CP-002614-AXXX-01 SCOTT, DAVID MACK", "ts": "08:07:24"}
+{"t": "progress", "done": 25, "total": 129, "msg": "35-2026-CP-002614-AXXX-01: doc 1/2", "ts": "08:07:54"}
+{"t": "progress", "done": 25, "total": 129, "msg": "35-2026-CP-002614-AXXX-01: doc 2/2", "ts": "08:08:21"}
+{"t": "lead", "record_number": "35-2026-CP-002614-AXXX-01", "subject": "SCOTT SR, DAVID MACK", "docs": "2", "ts": "08:08:22"}
+{"t": "progress", "done": 26, "total": 129, "msg": "35-2026-CP-002613-AXXX-01 BAILEY, JAMES E.", "ts": "08:08:22"}
+{"t": "progress", "done": 26, "total": 129, "msg": "35-2026-CP-002613-AXXX-01: doc 1/2", "ts": "08:08:33"}
+{"t": "progress", "done": 26, "total": 129, "msg": "35-2026-CP-002613-AXXX-01: doc 2/2", "ts": "08:08:36"}
+{"t": "lead", "record_number": "35-2026-CP-002613-AXXX-01", "subject": "BAILEY, JAMES E.", "docs": "2", "ts": "08:08:37"}
+{"t": "progress", "done": 27, "total": 129, "msg": "35-2026-CP-002612-AXXX-01 SHIGLEY, RUTH M", "ts": "08:08:37"}
+{"t": "progress", "done": 27, "total": 129, "msg": "35-2026-CP-002612-AXXX-01: doc 1/1", "ts": "08:08:45"}
+{"t": "lead", "record_number": "35-2026-CP-002612-AXXX-01", "subject": "SHIGLEY, RUTH M", "docs": "1", "ts": "08:08:47"}
+{"t": "progress", "done": 28, "total": 129, "msg": "35-2026-CP-002610-AXXX-01 EHSTER, JANET Y", "ts": "08:08:47"}
+{"t": "progress", "done": 28, "total": 129, "msg": "35-2026-CP-002610-AXXX-01: doc 1/1", "ts": "08:08:52"}
+{"t": "lead", "record_number": "35-2026-CP-002610-AXXX-01", "subject": "EHSTER, JANET Y", "docs": "1", "ts": "08:08:54"}
+{"t": "progress", "done": 29, "total": 129, "msg": "35-2026-CP-002609-AXXX-01 FOX, BARI W", "ts": "08:08:54"}
+{"t": "progress", "done": 29, "total": 129, "msg": "35-2026-CP-002609-AXXX-01: doc 1/2", "ts": "08:09:03"}
+{"t": "progress", "done": 29, "total": 129, "msg": "35-2026-CP-002609-AXXX-01: doc 2/2", "ts": "08:10:17"}
+{"t": "lead", "record_number": "35-2026-CP-002609-AXXX-01", "subject": "FOX, BARI W", "docs": "2", "ts": "08:10:19"}
+{"t": "progress", "done": 30, "total": 129, "msg": "35-2026-CP-002608-AXXX-01 WEINBERG, ROGER PETER", "ts": "08:10:19"}
+{"t": "progress", "done": 30, "total": 129, "msg": "35-2026-CP-002608-AXXX-01: doc 1/1", "ts": "08:10:25"}
+{"t": "lead", "record_number": "35-2026-CP-002608-AXXX-01", "subject": "WEINBERG, ROGER PETER", "docs": "1", "ts": "08:10:26"}
+{"t": "progress", "done": 31, "total": 129, "msg": "35-2026-CP-002604-AXXX-01 SKEDEL, MARTIN PAUL", "ts": "08:10:26"}
+{"t": "progress", "done": 31, "total": 129, "msg": "35-2026-CP-002604-AXXX-01: doc 1/1", "ts": "08:10:45"}
+{"t": "lead", "record_number": "35-2026-CP-002604-AXXX-01", "subject": "SKEDEL, MARTIN PAUL", "docs": "1", "ts": "08:10:46"}
+{"t": "progress", "done": 32, "total": 129, "msg": "35-2026-CP-002603-AXXX-01 RAST, JAMES DAVID", "ts": "08:10:46"}
+{"t": "progress", "done": 32, "total": 129, "msg": "35-2026-CP-002603-AXXX-01: doc 1/2", "ts": "08:10:57"}
+{"t": "progress", "done": 32, "total": 129, "msg": "35-2026-CP-002603-AXXX-01: doc 2/2", "ts": "08:11:04"}
+{"t": "lead", "record_number": "35-2026-CP-002603-AXXX-01", "subject": "RAST, JAMES DAVID", "docs": "2", "ts": "08:11:06"}
+{"t": "progress", "done": 33, "total": 129, "msg": "35-2026-CP-002602-AXXX-01 HILL, PHYLLIS E", "ts": "08:11:06"}
+{"t": "lead", "record_number": "35-2026-CP-002602-AXXX-01", "subject": "HILL, PHYLLIS E", "docs": "0", "ts": "08:11:09"}
+{"t": "progress", "done": 34, "total": 129, "msg": "35-2026-CP-002601-AXXX-01 FIGUEROA-MARQUEZ, JOSEPHINE", "ts": "08:11:09"}
+{"t": "progress", "done": 34, "total": 129, "msg": "35-2026-CP-002601-AXXX-01: doc 1/2", "ts": "08:11:16"}
+{"t": "progress", "done": 34, "total": 129, "msg": "35-2026-CP-002601-AXXX-01: doc 2/2", "ts": "08:12:14"}
+{"t": "lead", "record_number": "35-2026-CP-002601-AXXX-01", "subject": "FIGUEROA-MARQUEZ, JOSEPHINE", "docs": "2", "ts": "08:12:16"}
+{"t": "progress", "done": 35, "total": 129, "msg": "35-2026-CP-002600-AXXX-01 CASH, ROBERT W.", "ts": "08:12:16"}
+{"t": "progress", "done": 35, "total": 129, "msg": "35-2026-CP-002600-AXXX-01: doc 1/1", "ts": "08:12:22"}
+{"t": "lead", "record_number": "35-2026-CP-002600-AXXX-01", "subject": "CASH, ROBERT W.", "docs": "1", "ts": "08:12:23"}
+{"t": "progress", "done": 36, "total": 129, "msg": "35-2026-CP-002598-AXXX-01 GRACE, FRANK V", "ts": "08:12:23"}
+{"t": "progress", "done": 36, "total": 129, "msg": "35-2026-CP-002598-AXXX-01: doc 1/3", "ts": "08:13:52"}
+{"t": "progress", "done": 36, "total": 129, "msg": "35-2026-CP-002598-AXXX-01: doc 2/3", "ts": "08:13:56"}
+{"t": "progress", "done": 36, "total": 129, "msg": "35-2026-CP-002598-AXXX-01: doc 3/3", "ts": "08:14:08"}
+{"t": "lead", "record_number": "35-2026-CP-002598-AXXX-01", "subject": "GRACE, FRANK V", "docs": "3", "ts": "08:14:09"}
+{"t": "progress", "done": 37, "total": 129, "msg": "35-2026-CP-002597-AXXX-01 SHARPE, RUSSELL EDWARD", "ts": "08:14:09"}
+{"t": "progress", "done": 37, "total": 129, "msg": "35-2026-CP-002597-AXXX-01: doc 1/3", "ts": "08:14:20"}
+{"t": "progress", "done": 37, "total": 129, "msg": "35-2026-CP-002597-AXXX-01: doc 2/3", "ts": "08:14:35"}
+{"t": "progress", "done": 37, "total": 129, "msg": "35-2026-CP-002597-AXXX-01: doc 3/3", "ts": "08:15:29"}
+{"t": "lead", "record_number": "35-2026-CP-002597-AXXX-01", "subject": "SHARPE, RUSSELL EDWARD", "docs": "3", "ts": "08:15:30"}
+{"t": "progress", "done": 38, "total": 129, "msg": "35-2026-CP-002593-AXXX-01 MINORI, THERESA VERONICA", "ts": "08:15:30"}
+{"t": "progress", "done": 38, "total": 129, "msg": "35-2026-CP-002593-AXXX-01: doc 1/1", "ts": "08:15:58"}
+{"t": "lead", "record_number": "35-2026-CP-002593-AXXX-01", "subject": "MINORI, THERESA VERONICA", "docs": "1", "ts": "08:15:59"}
+{"t": "progress", "done": 39, "total": 129, "msg": "35-2026-CP-002589-AXXX-01 KUTZLI, MARILYN CLAY", "ts": "08:15:59"}
+{"t": "progress", "done": 39, "total": 129, "msg": "35-2026-CP-002589-AXXX-01: doc 1/2", "ts": "08:16:49"}
+{"t": "progress", "done": 39, "total": 129, "msg": "35-2026-CP-002589-AXXX-01: doc 2/2", "ts": "08:17:10"}
+{"t": "lead", "record_number": "35-2026-CP-002589-AXXX-01", "subject": "KUTZLI, MARILYN CLAY", "docs": "2", "ts": "08:17:12"}
+{"t": "progress", "done": 40, "total": 129, "msg": "35-2026-CP-002588-AXXX-01 HUMPHREY, LINDA MARCIA", "ts": "08:17:12"}
+{"t": "progress", "done": 40, "total": 129, "msg": "35-2026-CP-002588-AXXX-01: doc 1/3", "ts": "08:17:23"}
+{"t": "progress", "done": 40, "total": 129, "msg": "35-2026-CP-002588-AXXX-01: doc 2/3", "ts": "08:17:27"}
+{"t": "progress", "done": 40, "total": 129, "msg": "35-2026-CP-002588-AXXX-01: doc 3/3", "ts": "08:17:29"}
+{"t": "lead", "record_number": "35-2026-CP-002588-AXXX-01", "subject": "HUMPHREY, LINDA MARCIA", "docs": "3", "ts": "08:17:30"}
+{"t": "progress", "done": 41, "total": 129, "msg": "35-2026-CP-002587-AXXX-01 DENSLOW, LINDA W", "ts": "08:17:30"}
+{"t": "progress", "done": 41, "total": 129, "msg": "35-2026-CP-002587-AXXX-01: doc 1/2", "ts": "08:17:35"}
+{"t": "progress", "done": 41, "total": 129, "msg": "35-2026-CP-002587-AXXX-01: doc 2/2", "ts": "08:17:41"}
+{"t": "lead", "record_number": "35-2026-CP-002587-AXXX-01", "subject": "DENSLOW, LINDA W", "docs": "2", "ts": "08:17:42"}
+{"t": "progress", "done": 42, "total": 129, "msg": "35-2026-CP-002584-AXXX-01 HUMPHREY, THOMAS RAY", "ts": "08:17:42"}
+{"t": "progress", "done": 42, "total": 129, "msg": "35-2026-CP-002584-AXXX-01: doc 1/2", "ts": "08:17:59"}
+{"t": "progress", "done": 42, "total": 129, "msg": "35-2026-CP-002584-AXXX-01: doc 2/2", "ts": "08:18:10"}
+{"t": "lead", "record_number": "35-2026-CP-002584-AXXX-01", "subject": "HUMPHREY, THOMAS RAY", "docs": "2", "ts": "08:18:11"}
+{"t": "progress", "done": 43, "total": 129, "msg": "35-2026-CP-002581-AXXX-01 RADFORD, RONNIE LEE", "ts": "08:18:11"}
+{"t": "progress", "done": 43, "total": 129, "msg": "35-2026-CP-002581-AXXX-01: doc 1/2", "ts": "08:18:44"}
+{"t": "progress", "done": 43, "total": 129, "msg": "35-2026-CP-002581-AXXX-01: doc 2/2", "ts": "08:19:14"}
+{"t": "lead", "record_number": "35-2026-CP-002581-AXXX-01", "subject": "RADFORD, RONNIE LEE", "docs": "2", "ts": "08:19:16"}
+{"t": "progress", "done": 44, "total": 129, "msg": "35-2026-CP-002580-AXXX-01 BISHOP, JOHN W", "ts": "08:19:16"}
+{"t": "progress", "done": 44, "total": 129, "msg": "35-2026-CP-002580-AXXX-01: doc 1/2", "ts": "08:19:24"}
+{"t": "progress", "done": 44, "total": 129, "msg": "35-2026-CP-002580-AXXX-01: doc 2/2", "ts": "08:19:55"}
+{"t": "lead", "record_number": "35-2026-CP-002580-AXXX-01", "subject": "BISHOP, JOHN W", "docs": "2", "ts": "08:19:56"}
+{"t": "progress", "done": 45, "total": 129, "msg": "35-2026-CP-002579-AXXX-01 WILSON, ANNETTE ALICE", "ts": "08:19:56"}
+{"t": "progress", "done": 45, "total": 129, "msg": "35-2026-CP-002579-AXXX-01: doc 1/3", "ts": "08:20:07"}
+{"t": "progress", "done": 45, "total": 129, "msg": "35-2026-CP-002579-AXXX-01: doc 2/3", "ts": "08:20:44"}
+{"t": "progress", "done": 45, "total": 129, "msg": "35-2026-CP-002579-AXXX-01: doc 3/3", "ts": "08:20:49"}
+{"t": "lead", "record_number": "35-2026-CP-002579-AXXX-01", "subject": "WILSON, ANNETTE ALICE", "docs": "3", "ts": "08:20:51"}
+{"t": "progress", "done": 46, "total": 129, "msg": "35-2026-CP-002576-AXXX-01 GAY, JEANNINE H", "ts": "08:20:51"}
+{"t": "progress", "done": 46, "total": 129, "msg": "35-2026-CP-002576-AXXX-01: doc 1/2", "ts": "08:21:43"}
+{"t": "progress", "done": 46, "total": 129, "msg": "35-2026-CP-002576-AXXX-01: doc 2/2", "ts": "08:21:50"}
+{"t": "lead", "record_number": "35-2026-CP-002576-AXXX-01", "subject": "GAY, JEANNINE H", "docs": "2", "ts": "08:21:51"}
+{"t": "progress", "done": 47, "total": 129, "msg": "35-2026-CP-002572-AXXX-01 RALBAG, ANNY", "ts": "08:21:51"}
+{"t": "progress", "done": 47, "total": 129, "msg": "35-2026-CP-002572-AXXX-01: doc 1/1", "ts": "08:22:00"}
+{"t": "lead", "record_number": "35-2026-CP-002572-AXXX-01", "subject": "RALBAG, ANNY", "docs": "1", "ts": "08:22:01"}
+{"t": "progress", "done": 48, "total": 129, "msg": "35-2026-CP-002571-AXXX-01 SHIRANI, HEDAYAT", "ts": "08:22:01"}
+{"t": "progress", "done": 48, "total": 129, "msg": "35-2026-CP-002571-AXXX-01: doc 1/2", "ts": "08:22:09"}
+{"t": "progress", "done": 48, "total": 129, "msg": "35-2026-CP-002571-AXXX-01: doc 2/2", "ts": "08:24:01"}
+{"t": "lead", "record_number": "35-2026-CP-002571-AXXX-01", "subject": "SHIRANI, HEDAYAT", "docs": "2", "ts": "08:24:02"}
+{"t": "progress", "done": 49, "total": 129, "msg": "35-2026-CP-002566-AXXX-01 STROKUS, MATTHEW GENE", "ts": "08:24:02"}
+{"t": "progress", "done": 49, "total": 129, "msg": "35-2026-CP-002566-AXXX-01: doc 1/2", "ts": "08:24:11"}
+{"t": "progress", "done": 49, "total": 129, "msg": "35-2026-CP-002566-AXXX-01: doc 2/2", "ts": "08:24:21"}
+{"t": "lead", "record_number": "35-2026-CP-002566-AXXX-01", "subject": "STROKUS, MATTHEW GENE", "docs": "2", "ts": "08:24:22"}
+{"t": "progress", "done": 50, "total": 129, "msg": "35-2026-CP-002565-AXXX-01 TUCKER, GEORGE V", "ts": "08:24:22"}
+{"t": "progress", "done": 50, "total": 129, "msg": "35-2026-CP-002565-AXXX-01: doc 1/2", "ts": "08:24:30"}
+{"t": "progress", "done": 50, "total": 129, "msg": "35-2026-CP-002565-AXXX-01: doc 2/2", "ts": "08:24:36"}
+{"t": "lead", "record_number": "35-2026-CP-002565-AXXX-01", "subject": "TUCKER JR, GEORGE V", "docs": "2", "ts": "08:24:38"}
+{"t": "progress", "done": 51, "total": 129, "msg": "35-2026-CP-002562-AXXX-01 JUSZKIEWICZ, ELIZABETH RAE", "ts": "08:24:38"}
+{"t": "lead", "record_number": "35-2026-CP-002562-AXXX-01", "subject": "JUSZKIEWICZ, ELIZABETH RAE", "docs": "0", "ts": "08:24:41"}
+{"t": "progress", "done": 52, "total": 129, "msg": "35-2026-CP-002559-AXXX-01 JONES, PEARLIE M", "ts": "08:24:41"}
+{"t": "progress", "done": 52, "total": 129, "msg": "35-2026-CP-002559-AXXX-01: doc 1/2", "ts": "08:24:51"}
+{"t": "progress", "done": 52, "total": 129, "msg": "35-2026-CP-002559-AXXX-01: doc 2/2", "ts": "08:26:07"}
+{"t": "lead", "record_number": "35-2026-CP-002559-AXXX-01", "subject": "JONES, PEARLIE M", "docs": "2", "ts": "08:26:09"}
+{"t": "progress", "done": 53, "total": 129, "msg": "35-2026-CP-002558-AXXX-01 BRIGGS, KENNETH CLARK", "ts": "08:26:09"}
+{"t": "progress", "done": 53, "total": 129, "msg": "35-2026-CP-002558-AXXX-01: doc 1/4", "ts": "08:26:14"}
+{"t": "progress", "done": 53, "total": 129, "msg": "35-2026-CP-002558-AXXX-01: doc 2/4", "ts": "08:26:17"}
+{"t": "progress", "done": 53, "total": 129, "msg": "35-2026-CP-002558-AXXX-01: doc 3/4", "ts": "08:26:28"}
+{"t": "progress", "done": 53, "total": 129, "msg": "35-2026-CP-002558-AXXX-01: doc 4/4", "ts": "08:27:25"}
+{"t": "lead", "record_number": "35-2026-CP-002558-AXXX-01", "subject": "BRIGGS JR, KENNETH CLARK", "docs": "4", "ts": "08:27:28"}
+{"t": "progress", "done": 54, "total": 129, "msg": "35-2026-CP-002555-AXXX-01 BAXTER, CHARLES MULLANE", "ts": "08:27:28"}
+{"t": "progress", "done": 55, "total": 129, "msg": "35-2026-CP-002554-AXXX-01 TUCKER, KATHRYN MARGARET", "ts": "08:27:28"}
+{"t": "progress", "done": 55, "total": 129, "msg": "35-2026-CP-002554-AXXX-01: doc 1/2", "ts": "08:27:35"}
+{"t": "progress", "done": 55, "total": 129, "msg": "35-2026-CP-002554-AXXX-01: doc 2/2", "ts": "08:27:49"}
+{"t": "lead", "record_number": "35-2026-CP-002554-AXXX-01", "subject": "TUCKER, KATHRYN MARGARET", "docs": "2", "ts": "08:27:51"}
+{"t": "progress", "done": 56, "total": 129, "msg": "35-2026-CP-002549-AXXX-01 SMITH, CLAYTON KENDAL", "ts": "08:27:51"}
+{"t": "progress", "done": 56, "total": 129, "msg": "35-2026-CP-002549-AXXX-01: doc 1/1", "ts": "08:28:15"}
+{"t": "lead", "record_number": "35-2026-CP-002549-AXXX-01", "subject": "SMITH, CLAYTON KENDAL", "docs": "1", "ts": "08:28:18"}
+{"t": "progress", "done": 57, "total": 129, "msg": "35-2026-CP-002548-AXXX-01 SMITH, GWENDOLYN P.", "ts": "08:28:18"}
+{"t": "progress", "done": 57, "total": 129, "msg": "35-2026-CP-002548-AXXX-01: doc 1/2", "ts": "08:28:22"}
+{"t": "progress", "done": 57, "total": 129, "msg": "35-2026-CP-002548-AXXX-01: doc 2/2", "ts": "08:28:25"}
+{"t": "lead", "record_number": "35-2026-CP-002548-AXXX-01", "subject": "SMITH, GWENDOLYN P.", "docs": "2", "ts": "08:28:26"}
+{"t": "progress", "done": 58, "total": 129, "msg": "35-2026-CP-002547-AXXX-01 MCMURTREY, BETTY J", "ts": "08:28:26"}
+{"t": "progress", "done": 58, "total": 129, "msg": "35-2026-CP-002547-AXXX-01: doc 1/2", "ts": "08:28:36"}
+{"t": "progress", "done": 58, "total": 129, "msg": "35-2026-CP-002547-AXXX-01: doc 2/2", "ts": "08:28:41"}
+{"t": "lead", "record_number": "35-2026-CP-002547-AXXX-01", "subject": "MCMURTREY, BETTY J", "docs": "2", "ts": "08:28:43"}
+{"t": "progress", "done": 59, "total": 129, "msg": "35-2026-CP-002546-AXXX-01 STETSON, GEOFFRY", "ts": "08:28:43"}
+{"t": "progress", "done": 59, "total": 129, "msg": "35-2026-CP-002546-AXXX-01: doc 1/2", "ts": "08:29:04"}
+{"t": "progress", "done": 59, "total": 129, "msg": "35-2026-CP-002546-AXXX-01: doc 2/2", "ts": "08:29:20"}
+{"t": "lead", "record_number": "35-2026-CP-002546-AXXX-01", "subject": "STETSON, GEOFFRY", "docs": "2", "ts": "08:29:21"}
+{"t": "progress", "done": 60, "total": 129, "msg": "35-2026-CP-002545-AXXX-01 RICHARDS, KEITH", "ts": "08:29:21"}
+{"t": "progress", "done": 60, "total": 129, "msg": "35-2026-CP-002545-AXXX-01: doc 1/1", "ts": "08:29:26"}
+{"t": "lead", "record_number": "35-2026-CP-002545-AXXX-01", "subject": "RICHARDS, KEITH", "docs": "1", "ts": "08:29:27"}
+{"t": "progress", "done": 61, "total": 129, "msg": "35-2026-CP-002543-AXXX-01 HERRMAN, BLANCA ROSA", "ts": "08:29:27"}
+{"t": "progress", "done": 61, "total": 129, "msg": "35-2026-CP-002543-AXXX-01: doc 1/2", "ts": "08:30:25"}
+{"t": "progress", "done": 61, "total": 129, "msg": "35-2026-CP-002543-AXXX-01: doc 2/2", "ts": "08:30:41"}
+{"t": "lead", "record_number": "35-2026-CP-002543-AXXX-01", "subject": "HERRMAN, BLANCA ROSA", "docs": "2", "ts": "08:30:42"}
+{"t": "progress", "done": 62, "total": 129, "msg": "35-2026-CP-002541-AXXX-01 GREGORY, TERESA ANN", "ts": "08:30:42"}
+{"t": "progress", "done": 62, "total": 129, "msg": "35-2026-CP-002541-AXXX-01: doc 1/2", "ts": "08:31:06"}
+{"t": "progress", "done": 62, "total": 129, "msg": "35-2026-CP-002541-AXXX-01: doc 2/2", "ts": "08:32:10"}
+{"t": "lead", "record_number": "35-2026-CP-002541-AXXX-01", "subject": "GREGORY, TERESA ANN", "docs": "2", "ts": "08:32:11"}
+{"t": "progress", "done": 63, "total": 129, "msg": "35-2026-CP-002538-AXXX-01 CASE, CORA JEAN", "ts": "08:32:11"}
+{"t": "progress", "done": 63, "total": 129, "msg": "35-2026-CP-002538-AXXX-01: doc 1/2", "ts": "08:32:17"}
+{"t": "progress", "done": 63, "total": 129, "msg": "35-2026-CP-002538-AXXX-01: doc 2/2", "ts": "08:33:23"}
+{"t": "lead", "record_number": "35-2026-CP-002538-AXXX-01", "subject": "CASE, CORA JEAN", "docs": "2", "ts": "08:33:25"}
+{"t": "progress", "done": 64, "total": 129, "msg": "35-2026-CP-002537-AXXX-01 KAGALIS, EDITH", "ts": "08:33:25"}
+{"t": "progress", "done": 64, "total": 129, "msg": "35-2026-CP-002537-AXXX-01: doc 1/2", "ts": "08:33:40"}
+{"t": "progress", "done": 64, "total": 129, "msg": "35-2026-CP-002537-AXXX-01: doc 2/2", "ts": "08:34:00"}
+{"t": "lead", "record_number": "35-2026-CP-002537-AXXX-01", "subject": "KAGALIS, EDITH", "docs": "2", "ts": "08:34:01"}
+{"t": "progress", "done": 65, "total": 129, "msg": "35-2026-CP-002536-AXXX-01 COFFEY, MARY LOUISE WILLIAMS", "ts": "08:34:01"}
+{"t": "progress", "done": 65, "total": 129, "msg": "35-2026-CP-002536-AXXX-01: doc 1/2", "ts": "08:35:51"}
+{"t": "progress", "done": 65, "total": 129, "msg": "35-2026-CP-002536-AXXX-01: doc 2/2", "ts": "08:35:56"}
+{"t": "lead", "record_number": "35-2026-CP-002536-AXXX-01", "subject": "COFFEY, MARY LOUISE WILLIAMS", "docs": "2", "ts": "08:35:57"}
+{"t": "progress", "done": 66, "total": 129, "msg": "35-2026-CP-002535-AXXX-01 WEISS, MARY ANN", "ts": "08:35:57"}
+{"t": "progress", "done": 66, "total": 129, "msg": "35-2026-CP-002535-AXXX-01: doc 1/3", "ts": "08:36:04"}
+{"t": "progress", "done": 66, "total": 129, "msg": "35-2026-CP-002535-AXXX-01: doc 2/3", "ts": "08:36:09"}
+{"t": "progress", "done": 66, "total": 129, "msg": "35-2026-CP-002535-AXXX-01: doc 3/3", "ts": "08:36:14"}
+{"t": "lead", "record_number": "35-2026-CP-002535-AXXX-01", "subject": "WEISS, MARY ANN", "docs": "3", "ts": "08:36:15"}
+{"t": "progress", "done": 67, "total": 129, "msg": "35-2026-CP-002533-AXXX-01 FOLSOM, JOHN B", "ts": "08:36:15"}
+{"t": "progress", "done": 67, "total": 129, "msg": "35-2026-CP-002533-AXXX-01: doc 1/4", "ts": "08:36:23"}
+{"t": "progress", "done": 67, "total": 129, "msg": "35-2026-CP-002533-AXXX-01: doc 2/4", "ts": "08:36:29"}
+{"t": "progress", "done": 67, "total": 129, "msg": "35-2026-CP-002533-AXXX-01: doc 3/4", "ts": "08:36:48"}
+{"t": "progress", "done": 67, "total": 129, "msg": "35-2026-CP-002533-AXXX-01: doc 4/4", "ts": "08:36:52"}
+{"t": "lead", "record_number": "35-2026-CP-002533-AXXX-01", "subject": "FOLSOM, JOHN B", "docs": "4", "ts": "08:36:55"}
+{"t": "progress", "done": 68, "total": 129, "msg": "35-2026-CP-002529-AXXX-01 HALL, MARK STEVEN", "ts": "08:36:55"}
+{"t": "progress", "done": 68, "total": 129, "msg": "35-2026-CP-002529-AXXX-01: doc 1/2", "ts": "08:37:31"}
+{"t": "progress", "done": 68, "total": 129, "msg": "35-2026-CP-002529-AXXX-01: doc 2/2", "ts": "08:38:51"}
+{"t": "lead", "record_number": "35-2026-CP-002529-AXXX-01", "subject": "HALL, MARK STEVEN", "docs": "2", "ts": "08:38:52"}
+{"t": "progress", "done": 69, "total": 129, "msg": "35-2026-CP-002525-AXXX-01 BLOCK, LAWRENCE ALLEN", "ts": "08:38:52"}
+{"t": "progress", "done": 70, "total": 129, "msg": "35-2026-CP-002524-AXXX-01 BOVEE, WILLIAM HOWARD", "ts": "09:00:41"}
+{"t": "progress", "done": 71, "total": 129, "msg": "35-2026-CP-002523-AXXX-01 MILLER, TRACY JEAN", "ts": "09:03:46"}
+{"t": "progress", "done": 72, "total": 129, "msg": "35-2026-CP-002514-AXXX-01 DUNN, ROBERT CRAIG", "ts": "09:06:51"}
+{"t": "progress", "done": 73, "total": 129, "msg": "35-2026-CP-002765-AXXX-01 ROGELLS, WALTER F", "ts": "09:09:57"}
+{"t": "progress", "done": 74, "total": 129, "msg": "35-2026-CP-002764-AXXX-01 DIAO, SEKOU", "ts": "09:09:57"}
+{"t": "progress", "done": 75, "total": 129, "msg": "35-2026-CP-002763-AXXX-01 OYLER, MARILYN", "ts": "09:13:15"}
+{"t": "progress", "done": 76, "total": 129, "msg": "35-2026-CP-002762-AXXX-01 PERRY, LOUISE", "ts": "09:16:14"}
+{"t": "progress", "done": 77, "total": 129, "msg": "35-2026-CP-002761-AXXX-01 MARTIN, DORIS JEAN", "ts": "09:19:15"}
+{"t": "progress", "done": 78, "total": 129, "msg": "35-2026-CP-002758-AXXX-01 JOHNSON, JEANNETTE", "ts": "09:22:25"}
+{"t": "progress", "done": 79, "total": 129, "msg": "35-2026-CP-002757-AXXX-01 LINDSOE, ARLYCE", "ts": "09:25:43"}
+{"t": "progress", "done": 80, "total": 129, "msg": "35-2026-CP-002756-AXXX-01 MARTIN, LORAINE ROBERTA", "ts": "09:28:29"}
+{"t": "progress", "done": 81, "total": 129, "msg": "35-2026-CP-002755-AXXX-01 MANNEY, THOMAS GEORGE", "ts": "09:31:48"}
+{"t": "progress", "done": 82, "total": 129, "msg": "35-2026-CP-002754-AXXX-01 HAZELTON, SUZANNE WESSEL", "ts": "09:34:45"}
+{"t": "progress", "done": 83, "total": 129, "msg": "35-2026-CP-002753-AXXX-01 MILLER, CHARLES M", "ts": "09:37:50"}
+{"t": "progress", "done": 84, "total": 129, "msg": "35-2026-CP-002752-AXXX-01 WATKINS, YEUELL GLENN", "ts": "09:41:04"}
+{"t": "progress", "done": 85, "total": 129, "msg": "35-2026-CP-002751-AXXX-01 SIXTA, MYRTHA SOLARES", "ts": "09:44:11"}
+{"t": "progress", "done": 86, "total": 129, "msg": "35-2026-CP-002746-AXXX-01 WILLIAMS, ANNA LOIS", "ts": "09:47:23"}
+{"t": "progress", "done": 87, "total": 129, "msg": "35-2026-CP-002745-AXXX-01 AJRAM, ALLEA OMAR", "ts": "09:47:23"}
+{"t": "progress", "done": 88, "total": 129, "msg": "35-2026-CP-002744-AXXX-01 VARHOL, LINDA BETH", "ts": "09:47:23"}
+{"t": "progress", "done": 89, "total": 129, "msg": "35-2026-CP-002743-AXXX-01 SCHAKE, STEPHEN ROGER", "ts": "09:50:37"}
+{"t": "progress", "done": 90, "total": 129, "msg": "35-2026-CP-002742-AXXX-01 SMOTHERS, DARRYL B", "ts": "09:53:45"}
+{"t": "progress", "done": 91, "total": 129, "msg": "35-2026-CP-002740-AXXX-01 KLEDZIK, BONNIE BROWN", "ts": "09:56:59"}
+{"t": "progress", "done": 92, "total": 129, "msg": "35-2026-CP-002739-AXXX-01 DEARBORN, JERE L", "ts": "10:00:01"}
+{"t": "progress", "done": 93, "total": 129, "msg": "35-2026-CP-002732-AXXX-01 GOTTFRIED, HARVEY R", "ts": "10:03:17"}
+{"t": "progress", "done": 94, "total": 129, "msg": "35-2026-CP-002730-AXXX-01 CLINE, GARNET HELENA", "ts": "10:06:25"}
+{"t": "progress", "done": 95, "total": 129, "msg": "35-2026-CP-002729-AXXX-01 TRUDELL, PATRICK R", "ts": "10:09:33"}
+{"t": "progress", "done": 96, "total": 129, "msg": "35-2026-CP-002728-AXXX-01 HARKNESS SCHROEDER, GAIL A", "ts": "10:12:40"}
+{"t": "progress", "done": 97, "total": 129, "msg": "35-2026-CP-002727-AXXX-01 KORCHUNOFF, KIM PETER", "ts": "10:15:58"}
+{"t": "progress", "done": 98, "total": 129, "msg": "35-2026-CP-002725-AXXX-01 TOTH, WILMA JEAN", "ts": "10:19:07"}
+{"t": "progress", "done": 99, "total": 129, "msg": "35-2026-CP-002724-AXXX-01 BRYSON, DENVER A", "ts": "10:22:25"}
+{"t": "progress", "done": 100, "total": 129, "msg": "35-2026-CP-002723-AXXX-01 KOSS, LAURA A", "ts": "10:25:40"}
+{"t": "progress", "done": 101, "total": 129, "msg": "35-2026-CP-002722-AXXX-01 DALY, ANASTASIA", "ts": "10:28:43"}
+{"t": "progress", "done": 102, "total": 129, "msg": "35-2026-CP-002721-AXXX-01 DUNCKEL, VERNON LOWELL", "ts": "10:31:58"}
+{"t": "progress", "done": 103, "total": 129, "msg": "35-2026-CP-002719-AXXX-01 ROTT, WILLIAM RAY", "ts": "10:35:12"}
+{"t": "progress", "done": 104, "total": 129, "msg": "35-2026-CP-002718-AXXX-01 JENSEN, ROSEMARY M", "ts": "10:38:14"}
+{"t": "progress", "done": 105, "total": 129, "msg": "35-2026-CP-002717-AXXX-01 CALLEN, DE MARIS AL VERNA", "ts": "10:41:29"}
+{"t": "progress", "done": 106, "total": 129, "msg": "35-2026-CP-002716-AXXX-01 JOHNSON, ALFRED WALTER", "ts": "10:44:39"}
+{"t": "progress", "done": 107, "total": 129, "msg": "35-2026-CP-002714-AXXX-01 PARISSI, PATRICIA A", "ts": "10:47:44"}
+{"t": "progress", "done": 108, "total": 129, "msg": "35-2026-CP-002713-AXXX-01 GUZMAN, EUGENIA", "ts": "10:51:02"}
+{"t": "progress", "done": 109, "total": 129, "msg": "35-2026-CP-002712-AXXX-01 FARRELL, MARY HELEN", "ts": "10:54:13"}
+{"t": "progress", "done": 110, "total": 129, "msg": "35-2026-CP-002709-AXXX-01 TENCH, WILLIAM NEWTON", "ts": "10:57:26"}
+{"t": "progress", "done": 111, "total": 129, "msg": "35-2026-CP-002707-AXXX-01 HUTWELKER, WALTER W.", "ts": "11:00:15"}
+{"t": "progress", "done": 112, "total": 129, "msg": "35-2026-CP-002706-AXXX-01 ABLY, KAREN ELAINE", "ts": "11:03:32"}
+{"t": "progress", "done": 113, "total": 129, "msg": "35-2026-CP-002705-AXXX-01 HERRERA, STACY ANN", "ts": "11:06:42"}
+{"t": "progress", "done": 114, "total": 129, "msg": "35-2026-CP-002704-AXXX-01 BELL, BELINDA SHERIDAN", "ts": "11:09:49"}
+{"t": "progress", "done": 115, "total": 129, "msg": "35-2026-CP-002700-AXXX-01 HALL, MILTON LEROY", "ts": "11:12:55"}
+{"t": "progress", "done": 116, "total": 129, "msg": "35-2026-CP-002699-AXXX-01 HERRING, ROSEMARY", "ts": "11:15:50"}
+{"t": "progress", "done": 117, "total": 129, "msg": "35-2026-CP-002698-AXXX-01 BAKER, RONALD E", "ts": "11:19:08"}
+{"t": "progress", "done": 118, "total": 129, "msg": "35-2026-CP-002695-AXXX-01 WOODRUFF, JOHN HOUSTON", "ts": "11:22:06"}
+{"t": "progress", "done": 119, "total": 129, "msg": "35-2026-CP-002689-AXXX-01 GREGG-STRIMENOS, GAIL E", "ts": "11:25:19"}
+{"t": "progress", "done": 120, "total": 129, "msg": "35-2026-CP-002688-AXXX-01 ECKMAN, WALTER WILLIAM", "ts": "11:28:51"}
+{"t": "progress", "done": 121, "total": 129, "msg": "35-2026-CP-002686-AXXX-01 HENDERSON, THOMAS BURRELL", "ts": "11:31:54"}
+{"t": "progress", "done": 122, "total": 129, "msg": "35-2026-CP-002684-AXXX-01 BRACCO, PHILIP R", "ts": "11:35:16"}
+{"t": "progress", "done": 123, "total": 129, "msg": "35-2026-CP-002675-AXXX-01 JUSZKIEWICZ, ELIZABETH RAE", "ts": "11:38:35"}
+{"t": "progress", "done": 124, "total": 129, "msg": "35-2026-CP-002674-AXXX-01 DYKES, GENTRY DON", "ts": "11:41:40"}
+{"t": "progress", "done": 125, "total": 129, "msg": "35-2026-CP-002673-AXXX-01 LOVE, BILLY RAY", "ts": "11:44:57"}
+{"t": "progress", "done": 126, "total": 129, "msg": "35-2026-CP-002670-AXXX-01 FARLEY, WILLIAM N.", "ts": "11:48:05"}
+{"t": "progress", "done": 127, "total": 129, "msg": "35-2026-CP-002669-AXXX-01 MOCNY, SHIRLEY", "ts": "11:51:26"}
+{"t": "progress", "done": 128, "total": 129, "msg": "35-2026-CP-002668-AXXX-01 JOHNSON, PATRICIA C", "ts": "11:54:53"}
+{"t": "progress", "done": 129, "total": 129, "msg": "done", "ts": "11:58:09"}
+{"t": "done", "code": 4, "summary": "68 pulled this run; 72 of 129 case(s) complete; 0 document(s) and 57 case(s) still missing - pick RESUME to finish (see errors.csv)", "ts": "11:58:09"}

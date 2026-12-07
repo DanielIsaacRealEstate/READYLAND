@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002584-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION < $1000",
+  "filed_date": "11/09/2026",
+  "subject_name": "HUMPHREY, THOMAS RAY",
+  "date_of_death": "02/10/2026",
+  "petitioner_name": "MONSEGLIO, HEATHER LAVELLE",
+  "attorney": "SWIGERT, BRETT L.",
+  "attorney_phone": "3523570770",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\HUMPHREY_THOMAS_RAY__35-2026-CP-002584-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"oyMboim3j5\", \"dockets\": 23, \"viewable\": 2, \"view_on_request\": [\"AFFIDAVIT OF SURVIVING HEIRS\", \"NOTICE REGARDING ORIGINAL WILL\", \"FORMAL NOTICE\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"CHECKLIST FOR DETERMINING HOMESTEAD STATUS\", \"PETITION FOR SUMMARY ADMINISTRATION\", \"PAID $235.00 ON RECEIPT 3253917, FULLY PAID\", \"ORDER DETERMINING HOMESTEAD - REAL PROPERTY BOOK 6851 PAGE 1642-1642\", \"ORDER OF SUMMARY ADMINISTRATION BOOK 6851 PAGE 1643-1643\", \"COVER LETTER DATED\", \"PETITIONER: MONSEGLIO, HEATHER LAVELLE\", \"REPRESENTATIVE ATTORNEY: SWIGERT, BRETT L.\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"ERECORDED DOCUMENT - ORDER DETERMINING HOMESTEAD - REAL PROPERTY BOOK 6851 PAGE 1642-1642\", \"ERECORDED DOCUMENT - ORDER OF SUMMARY ADMINISTRATION BOOK 6851 PAGE 1643-1643\", \"STATEMENT OF CLAIM SENT\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\", \"PROOF OF SERVICE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "MONSEGLIO, HEATHER LAVELLE (Petitioner); AVANTE AT LEESBURG, INC., MARCUS BOWENS (Interested party); FL AHCA (Interested party)",
+  "property": "",
+  "phones": "3523570770",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "HUMPHREY, THOMAS RAY",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "10/28/1948"
+   },
+   {
+    "name": "MONSEGLIO, HEATHER LAVELLE",
+    "role": "Petitioner",
+    "attorney": "SWIGERT, BRETT L.",
+    "attorney_phone": "3523570770",
+    "dob": ""
+   },
+   {
+    "name": "AVANTE AT LEESBURG, INC., MARCUS BOWENS",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "FL AHCA",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

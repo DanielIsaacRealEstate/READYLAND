@@ -1,0 +1,109 @@
+{
+ "zpid": "99337379",
+ "palsId": "128006_A12053532",
+ "id": "99337379",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/5379f825488b725f72a356d163ecdf2a-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/726-Gaylord-Ave-S-Lehigh-Acres-FL-33974/99337379_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$42,000",
+ "unformattedPrice": 42000,
+ "address": "726 Gaylord Ave S, Lehigh Acres, FL 33974",
+ "addressStreet": "726 Gaylord Ave S",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33974",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "10,713 acres",
+ "latLong": {
+  "latitude": 26.552336,
+  "longitude": -81.61817
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Desirable corner",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 99337379,
+   "streetAddress": "726 Gaylord Ave S",
+   "zipcode": "33974",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "latitude": 26.552336,
+   "longitude": -81.61817,
+   "price": 42000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 144,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 42000.0,
+   "timeOnZillow": 12514797000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 15343.0,
+   "lotAreaValue": 10713.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "La Belle Mar Corp",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "5379f825488b725f72a356d163ecdf2a"
+   },
+   {
+    "photoKey": "b34682192f2d40035658c0b11892eca3"
+   },
+   {
+    "photoKey": "70054c4fb463fd7647ce802f32ebd1a0"
+   },
+   {
+    "photoKey": "e6451bdbbcda00771d11a0f64d74c11e"
+   },
+   {
+    "photoKey": "d61ef5c092021a295862bbd044c2cc1e"
+   },
+   {
+    "photoKey": "7863e347b4cfd147c4036ddc675010b6"
+   },
+   {
+    "photoKey": "db7a20d119456cf0a2abe9b98dc6dead"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

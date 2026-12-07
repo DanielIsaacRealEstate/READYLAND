@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "465172831",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "116 NW 32nd Pl #116, Cape Coral, FL 33993",
+  "petitioner_name": "",
+  "petitioner_address": "Luxe Properties",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "116 NW 32nd Pl #116, Cape Coral, FL 33993 (20000.0 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "180000",
+  "flags": "PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2031\\116_NW_32ND_PL_116_CAPE_CORAL_FL_33993__465172831",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/116-NW-32nd-Pl-116-Cape-Coral-FL-33993/465172831_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 20000.0, \"days_on_market\": 87, \"opening_offer_50pct\": 90000, \"mls_id\": null, \"motivation_score\": 5.9, \"zip\": \"33993\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

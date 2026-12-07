@@ -1,0 +1,26 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "22:04:52"}
+{"t": "progress", "done": 0, "total": 0, "msg": "searching probate filed 10/01/2026..10/31/2026", "ts": "22:05:01"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250 Aurelia Cintron", "ts": "22:08:09"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250: doc 1/7", "ts": "22:08:12"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250: doc 2/7", "ts": "22:08:13"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250: doc 3/7", "ts": "22:08:15"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250: doc 4/7", "ts": "22:08:17"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250: doc 5/7", "ts": "22:08:18"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250: doc 6/7", "ts": "22:08:20"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003250: doc 7/7", "ts": "22:08:21"}
+{"t": "lead", "record_number": "26-CP-003250", "subject": "Aurelia Cintron", "docs": "7", "ts": "22:08:24"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234 Theodore Minassian", "ts": "22:08:25"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 1/11", "ts": "22:08:27"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 2/11", "ts": "22:08:29"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 3/11", "ts": "22:08:32"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 4/11", "ts": "22:08:34"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 5/11", "ts": "22:08:35"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 6/11", "ts": "22:08:36"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 7/11", "ts": "22:08:38"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 8/11", "ts": "22:08:40"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 9/11", "ts": "22:08:41"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 10/11", "ts": "22:08:43"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003234: doc 11/11", "ts": "22:08:45"}
+{"t": "lead", "record_number": "26-CP-003234", "subject": "Theodore Minassian", "docs": "11", "ts": "22:08:49"}
+{"t": "progress", "done": 2, "total": 2, "msg": "done", "ts": "22:08:50"}
+{"t": "done", "code": 0, "summary": "2 case(s) pulled now, 2 of 2 complete with all documents", "ts": "22:08:50"}

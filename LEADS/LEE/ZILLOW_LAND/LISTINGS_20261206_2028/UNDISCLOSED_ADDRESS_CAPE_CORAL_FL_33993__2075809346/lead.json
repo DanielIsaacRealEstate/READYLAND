@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "2075809346",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "(undisclosed Address), Cape Coral, FL 33993",
+  "petitioner_name": "",
+  "petitioner_address": "John R. Wood Properties",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "(undisclosed Address), Cape Coral, FL 33993 (5.054 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "350000",
+  "flags": "STALE_690D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\UNDISCLOSED_ADDRESS_CAPE_CORAL_FL_33993__2075809346",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/Cape-Coral-FL-33993/2075809346_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 5.054, \"days_on_market\": 690, \"opening_offer_50pct\": 175000, \"mls_id\": null, \"motivation_score\": 10.0, \"zip\": \"33993\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

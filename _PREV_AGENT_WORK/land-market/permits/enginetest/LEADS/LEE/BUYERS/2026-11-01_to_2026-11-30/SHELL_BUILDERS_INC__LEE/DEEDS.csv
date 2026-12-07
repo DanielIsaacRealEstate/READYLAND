@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,344426L2111020160,SHELL BUILDERS INC,09/22/2026,35000,1,35000.0,2026000261025,01,33976,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 11 BLK 102 PB 15 PG 90 LOT 16,"8315 NW 161ST TER, MIAMI LAKES, FL, 33016"

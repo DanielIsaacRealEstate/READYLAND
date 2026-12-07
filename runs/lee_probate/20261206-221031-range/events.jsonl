@@ -1,0 +1,18 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "22:10:34"}
+{"t": "progress", "done": 0, "total": 0, "msg": "searching probate filed 11/01/2026..11/30/2026", "ts": "22:10:40"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003501 David Alonzo Sims", "ts": "22:11:32"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003501: doc 1/2", "ts": "22:11:38"}
+{"t": "progress", "done": 0, "total": 2, "msg": "26-CP-003501: doc 2/2", "ts": "22:11:42"}
+{"t": "lead", "record_number": "26-CP-003501", "subject": "David Alonzo Sims", "docs": "2", "ts": "22:11:44"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504 Barry Lee Lamonds", "ts": "22:11:45"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504: doc 1/8", "ts": "22:11:48"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504: doc 2/8", "ts": "22:11:50"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504: doc 3/8", "ts": "22:11:53"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504: doc 4/8", "ts": "22:11:54"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504: doc 5/8", "ts": "22:11:56"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504: doc 6/8", "ts": "22:11:59"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504: doc 7/8", "ts": "22:12:00"}
+{"t": "progress", "done": 1, "total": 2, "msg": "26-CP-003504: doc 8/8", "ts": "22:12:02"}
+{"t": "lead", "record_number": "26-CP-003504", "subject": "Barry Lee Lamonds", "docs": "8", "ts": "22:12:04"}
+{"t": "progress", "done": 2, "total": 2, "msg": "done", "ts": "22:12:05"}
+{"t": "done", "code": 0, "summary": "2 case(s) pulled now, 2 of 2 complete with all documents", "ts": "22:12:05"}

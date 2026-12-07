@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,154527L1050320030,MSH BUILDERS LLC,10/23/2026,75500,1,75500.0,2026000281140,01,33974,LEHIGH ACRES,10376,0.2382,LEHIGH ACRES UNIT 5 BLK 32 PB 18 PG 41 LOT 3,"4925 ROOSEVELT ST, HOLLYWOOD, FL, 33021"

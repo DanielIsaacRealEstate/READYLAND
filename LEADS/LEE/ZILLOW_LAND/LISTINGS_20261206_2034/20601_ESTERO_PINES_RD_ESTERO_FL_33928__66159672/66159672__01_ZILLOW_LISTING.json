@@ -1,0 +1,112 @@
+{
+ "zpid": "66159672",
+ "palsId": "670004_226010508",
+ "id": "66159672",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/5555182798f1165d52986d486e20f4fa-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/20601-Estero-Pines-Rd-Estero-FL-33928/66159672_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,750,000",
+ "unformattedPrice": 1750000,
+ "address": "20601 Estero Pines RD, ESTERO, FL 33928",
+ "addressStreet": "20601 Estero Pines RD",
+ "addressCity": "Estero",
+ "addressState": "FL",
+ "addressZipcode": "33928",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "18.33 acres",
+ "latLong": {
+  "latitude": 26.429749,
+  "longitude": -81.61193
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Large private parcel",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 66159672,
+   "streetAddress": "20601 Estero Pines RD",
+   "zipcode": "33928",
+   "city": "Estero",
+   "state": "FL",
+   "latitude": 26.429749,
+   "longitude": -81.61193,
+   "price": 1750000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 270,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1750000.0,
+   "timeOnZillow": 23338727000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 854090.0,
+   "lotAreaValue": 18.331,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Corkscrew Real Estate",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "5555182798f1165d52986d486e20f4fa"
+   },
+   {
+    "photoKey": "ee4df24960d5600eacedf678f35e10bd"
+   },
+   {
+    "photoKey": "70f74d008672cca1f992fd2b4bd48521"
+   },
+   {
+    "photoKey": "152e5b52e18b2da2533fa89751cd3b89"
+   },
+   {
+    "photoKey": "d989a588c5c3fa6bcb67147433a75e57"
+   },
+   {
+    "photoKey": "269e2b999bad8de8810bc56c84744b29"
+   },
+   {
+    "photoKey": "78ca4059f61ec2d4b90121bd0bab3ed1"
+   },
+   {
+    "photoKey": "97056219c7c30bc3f9de53e0d57da0d4"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

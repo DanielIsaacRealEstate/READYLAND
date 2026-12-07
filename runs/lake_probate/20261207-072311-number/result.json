@@ -1,0 +1,13 @@
+{
+ "code": 0,
+ "leads": 0,
+ "summary": "0 case(s) pulled now, 1 of 1 complete - but no documents were downloadable for these cases (1 were already pulled in an earlier run, so nothing was downloaded twice)",
+ "errors": 0,
+ "finished": "2026-12-07 07:23:16",
+ "cases": 1,
+ "complete": 1,
+ "newly_pulled": 0,
+ "already_pulled": 1,
+ "view_on_request": 0,
+ "documents": 0
+}

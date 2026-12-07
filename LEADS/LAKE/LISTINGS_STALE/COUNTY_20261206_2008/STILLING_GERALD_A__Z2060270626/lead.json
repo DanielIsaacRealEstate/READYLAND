@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lake",
+  "state": "FL",
+  "source": "LISTINGS_STALE",
+  "record_number": "Z2060270626",
+  "record_type": "Stale land listing",
+  "subject_name": "STILLING GERALD A &",
+  "petitioner_name": "Larry Brinson",
+  "petitioner_address": "THE BARNETT GROUP, INC.",
+  "attorney": "THE BARNETT GROUP, INC.",
+  "attorney_phone": "386-405-4560",
+  "property": "28-17-28-0100-00K-01000; 0 Gracie DRIVE, Paisley, 32767",
+  "phones": "386-405-4560",
+  "emails": "",
+  "amount": "169000",
+  "flags": "LAND; LISTED_1YR_PLUS",
+  "status": "FOR_SALE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\LISTINGS_STALE\\COUNTY_20261206_2008\\STILLING_GERALD_A__Z2060270626",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/0-Gracie-Dr-Paisley-FL-32767/2060270626_zpid/",
+  "engine": "listings_stale",
+  "missing_docs": "",
+  "extra": "{\"days_on_market\": 1095, \"price_cuts\": 0, \"motivation_score\": 44.0, \"opening_offer_50pct\": 84500, \"flood_zone\": \"A\", \"list_to_just_value\": 4.5, \"owner_mailing\": \"279 RIVER RD, OAK HILL, FL, 32759\", \"acres\": 1.62}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

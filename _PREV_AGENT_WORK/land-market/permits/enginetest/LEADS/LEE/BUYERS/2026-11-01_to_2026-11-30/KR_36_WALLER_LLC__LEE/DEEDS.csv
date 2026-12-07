@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,20452766002540090,KR 36 WALLER LLC,09/18/2026,18000,1,18000.0,2026000253723,01,33974,LEHIGH ACRES,11252,0.2583,MIRROR LAKES UNIT 66 BLK 254 PB 27 PG 153 LOT 9,"556 5TH AVE, MARCO ISLAND, FL, 34145"

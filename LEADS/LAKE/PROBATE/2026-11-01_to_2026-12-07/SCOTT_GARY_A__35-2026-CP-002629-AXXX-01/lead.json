@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002629-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/13/2026",
+  "subject_name": "SCOTT, GARY A",
+  "date_of_death": "07/08/2024",
+  "petitioner_name": "HALL, CHERI L",
+  "attorney": "MIRANDA, VINCENT D.",
+  "attorney_phone": "",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\SCOTT_GARY_A__35-2026-CP-002629-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"JdYx8iJDN5\", \"dockets\": 16, \"viewable\": 3, \"view_on_request\": [\"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"PAID $400.00 ON RECEIPT 3255985, FULLY PAID\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"NOTICE REGARDING ORIGINAL WILL\", \"NOTICE OF CONFIDENTIAL INFORMATION\", \"PROOF OF SERVICE\", \"PROOF OF SERVICE\", \"PROOF OF SERVICE\", \"PROOF OF SERVICE\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "HALL, CHERI L (Petitioner); COX, JOE B. (Trustee)",
+  "property": "",
+  "phones": "352-343-2225; 352-343-7759",
+  "emails": "vincentm@cflegal.com",
+  "docs": "3"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "SCOTT, GARY A",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "10/14/1946"
+   },
+   {
+    "name": "HALL, CHERI L",
+    "role": "Petitioner",
+    "attorney": "MIRANDA, VINCENT D.",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "MIRANDA, VINCENT",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "COX, JOE B.",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,134427L4060160190,YN 2017 LLC,10/27/2026,22250,1,22250.0,2026000290599,01,33972,LEHIGH ACRES,21784,0.5001,LEHIGH ACRES UNIT 6 BLK 16 DB 254 PG 85 LOT 19,"715 WILLARD AVE, LEHIGH ACRES, FL, 33972"

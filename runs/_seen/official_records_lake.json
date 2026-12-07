@@ -1,0 +1,14 @@
+{
+ "records": {},
+ "meta": {
+  "last_success_to": "12/07/2026",
+  "last_success_inputs": {
+   "types": [
+    "Lis Pendens (pre-foreclosure)",
+    "Deeds (warranty, quitclaim, PR, etc.)"
+   ],
+   "date_from": "11/28/2026",
+   "date_to": "12/07/2026"
+  }
+ }
+}

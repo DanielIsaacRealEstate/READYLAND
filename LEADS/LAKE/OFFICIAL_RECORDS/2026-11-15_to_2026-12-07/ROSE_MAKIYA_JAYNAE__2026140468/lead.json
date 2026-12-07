@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026140468",
+  "record_type": "CERTIFIED COPY OF A COURT JUDGMENT",
+  "filed_date": "11/16/2026",
+  "subject_name": "ROSE MAKIYA JAYNAE",
+  "petitioner_name": "STATE OF FL",
+  "property": "",
+  "amount": "",
+  "flags": "JUDGMENT; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\OFFICIAL_RECORDS\\2026-11-15_to_2026-12-07\\ROSE_MAKIYA_JAYNAE__2026140468",
+  "docs": "1",
+  "url": "https://officialrecords.lakecountyclerk.org/Details/Index/9399718",
+  "extra": "{\"book\": \"6847\", \"page\": \"1961\", \"book_type\": \"O\", \"case_number\": \"352026CT003458AXXX01\", \"doc_id\": \"9399718\", \"grantors\": [\"STATE OF FL\"], \"grantees\": [\"ROSE MAKIYA JAYNAE\"], \"group\": \"Judgments\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_lake",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

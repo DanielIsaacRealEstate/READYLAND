@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002554-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/04/2026",
+  "subject_name": "TUCKER, KATHRYN MARGARET",
+  "date_of_death": "10/03/2025",
+  "petitioner_name": "LAWLESS, MARY",
+  "attorney": "HINES, ROBERT D",
+  "attorney_phone": "8132650100",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\TUCKER_KATHRYN_MARGARET__35-2026-CP-002554-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"ypQzoS490o\", \"dockets\": 23, \"viewable\": 2, \"view_on_request\": [\"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"PAID $400.00 ON RECEIPT 3252025, FULLY PAID\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\", \"NOTICE REGARDING ORIGINAL WILL\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"STATEMENT OF CLAIM SENT\", \"COVER LETTER DATED\", \"ORDER APPOINTING PERSONAL REP\", \"LETTERS OF ADMINISTRATION BOOK 6851 PAGE 852-852\", \"ERECORDED DOCUMENT - LETTERS OF ADMINISTRATION BOOK 6851 PAGE 852-852\", \"PROOF OF SERVICE OF INVENTORY\", \"NOTICE TO BENEFICIARIES REGARDING INVENTORY\", \"NOTICE TO BENEFICIARIES REGARDING INVENTORY\", \"NOTICE TO BENEFICIARIES REGARDING INVENTORY\", \"INVENTORY OF PERSONAL REPRESENTATIVE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "LAWLESS, MARY (Petitioner); FLORIDA EMERGENCY PHYS KANG & ASSOCIATES M.D., DCM SERVICES (Interested party); LAWLESS, MARY (Personal Representative)",
+  "property": "",
+  "phones": "8132650100",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "TUCKER, KATHRYN MARGARET",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "04/09/1938"
+   },
+   {
+    "name": "LAWLESS, MARY",
+    "role": "Petitioner",
+    "attorney": "HINES, ROBERT D",
+    "attorney_phone": "8132650100",
+    "dob": ""
+   },
+   {
+    "name": "FLORIDA EMERGENCY PHYS KANG & ASSOCIATES M.D., DCM SERVICES",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "LAWLESS, MARY",
+    "role": "Personal Representative",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

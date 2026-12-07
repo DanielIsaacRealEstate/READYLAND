@@ -1,0 +1,128 @@
+[
+ {
+  "case": "26-CP-003250",
+  "desc": "IN RE: The Estate of Aurelia Cintron",
+  "decedent": "Aurelia Cintron",
+  "type": "Summary Administration, estate $1000 or more",
+  "status": "Filed",
+  "judge": "James R Shenko",
+  "filed": "10/31/2026",
+  "cid": "254213900",
+  "cells": [
+   "26-CP-003250",
+   "",
+   "IN RE: The Estate of Aurelia Cintron",
+   "Summary Administration, estate $1000 or more",
+   "Filed",
+   "",
+   "",
+   "James R Shenko",
+   "10/31/2026"
+  ]
+ },
+ {
+  "case": "26-CP-003234",
+  "desc": "IN RE: The Estate of Theodore Minassian",
+  "decedent": "Theodore Minassian",
+  "type": "Summary Administration, estate $1000 or more",
+  "status": "Filed",
+  "judge": "J Frank Porter",
+  "filed": "10/30/2026",
+  "cid": "254213289",
+  "cells": [
+   "26-CP-003234",
+   "",
+   "IN RE: The Estate of Theodore Minassian",
+   "Summary Administration, estate $1000 or more",
+   "Filed",
+   "",
+   "",
+   "J Frank Porter",
+   "10/30/2026"
+  ]
+ },
+ {
+  "case": "26-CP-003238",
+  "desc": "IN RE: The Estate of Richard J Stabile",
+  "decedent": "Richard J Stabile",
+  "type": "Formal Administration",
+  "status": "Filed",
+  "judge": "Rachael Spring Loukonen",
+  "filed": "10/30/2026",
+  "cid": "254213295",
+  "cells": [
+   "26-CP-003238",
+   "",
+   "IN RE: The Estate of Richard J Stabile",
+   "Formal Administration",
+   "Filed",
+   "",
+   "",
+   "Rachael Spring Loukonen",
+   "10/30/2026"
+  ]
+ },
+ {
+  "case": "26-CP-003239",
+  "desc": "IN RE: The Estate of Anthony F Rubinski, Jr.",
+  "decedent": "Anthony F Rubinski, Jr.",
+  "type": "Disposition of Personal Property without Administration",
+  "status": "Filed",
+  "judge": "J Frank Porter",
+  "filed": "10/30/2026",
+  "cid": "254213469",
+  "cells": [
+   "26-CP-003239",
+   "",
+   "IN RE: The Estate of Anthony F Rubinski, Jr.",
+   "Disposition of Personal Property without Administration",
+   "Filed",
+   "",
+   "",
+   "J Frank Porter",
+   "10/30/2026"
+  ]
+ },
+ {
+  "case": "26-CP-003242",
+  "desc": "IN RE: The Estate of Brad Alan McCorkle",
+  "decedent": "Brad Alan McCorkle",
+  "type": "Summary Administration, estate $1000 or more",
+  "status": "Filed",
+  "judge": "J Frank Porter",
+  "filed": "10/30/2026",
+  "cid": "254213889",
+  "cells": [
+   "26-CP-003242",
+   "",
+   "IN RE: The Estate of Brad Alan McCorkle",
+   "Summary Administration, estate $1000 or more",
+   "Filed",
+   "",
+   "",
+   "J Frank Porter",
+   "10/30/2026"
+  ]
+ },
+ {
+  "case": "26-CP-003243",
+  "desc": "IN RE: The Estate of Shirley R Valdez",
+  "decedent": "Shirley R Valdez",
+  "type": "Formal Administration",
+  "status": "Filed",
+  "judge": "Rachael Spring Loukonen",
+  "filed": "10/30/2026",
+  "cid": "254213891",
+  "cells": [
+   "26-CP-003243",
+   "",
+   "IN RE: The Estate of Shirley R Valdez",
+   "Formal Administration",
+   "Filed",
+   "",
+   "",
+   "Rachael Spring Loukonen",
+   "10/30/2026"
+  ]
+ }
+]

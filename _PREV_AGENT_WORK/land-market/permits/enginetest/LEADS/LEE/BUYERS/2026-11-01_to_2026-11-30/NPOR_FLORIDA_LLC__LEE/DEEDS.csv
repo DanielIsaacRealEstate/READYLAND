@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,114426L2060550080,NPOR FLORIDA LLC,09/07/2026,16500,1,16500.0,2026000262033,01,33971,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 6 BLK 55 PB 15 PG 60 LOT 8,"828 W 2ND ST, LAKELAND, FL, 33805"

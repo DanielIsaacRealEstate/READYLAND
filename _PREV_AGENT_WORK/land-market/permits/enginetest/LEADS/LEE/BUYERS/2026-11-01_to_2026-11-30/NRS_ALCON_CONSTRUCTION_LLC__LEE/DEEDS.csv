@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,294427L107028012B,NRS ALCON CONSTRUCTION LLC,11/05/2026,16000,1,16000.0,2026000290932,01,33972,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 7 BLK 28 DB 254 PG 20 LOT 12 E 1/2,"920 THOMPSON AVE, LEHIGH ACRES, FL, 33972"

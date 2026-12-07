@@ -1,0 +1,100 @@
+{
+ "zpid": "103336900",
+ "palsId": "32138004_2026001308",
+ "id": "103336900",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/8a3697c98fd63aea6a266e87f28cae8f-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/2819-Meadow-Rd-Lehigh-Acres-FL-33974/103336900_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$4,750,000",
+ "unformattedPrice": 4750000,
+ "address": "2819 Meadow Rd, Lehigh Acres, FL 33974",
+ "addressStreet": "2819 Meadow Rd",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33974",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "11 acres",
+ "latLong": {
+  "latitude": 26.532104,
+  "longitude": -81.61316
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "332 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103336900,
+   "streetAddress": "2819 Meadow Rd",
+   "zipcode": "33974",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "latitude": 26.532104,
+   "longitude": -81.61316,
+   "price": 4750000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 332,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 4750000.0,
+   "timeOnZillow": 28685985000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 93642.0,
+   "lotAreaValue": 11.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Land Brokers Inc",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "8a3697c98fd63aea6a266e87f28cae8f"
+   },
+   {
+    "photoKey": "ddaa2aaf59bb0ad8fe2c7442477a7808"
+   },
+   {
+    "photoKey": "97c17465877b8b52e01a993c9f79553b"
+   },
+   {
+    "photoKey": "de968e5a393a197e40361a856e681ea5"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.462454,
+ "lon": -81.79492,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "24-23-25-0400-003-00000",
+  "OWN_NAME": "SAWH DANNY D",
+  "OWN_ADDR1": "340 FIFTH AVE STE 203",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "PELHAM",
+  "OWN_STATE": "NY",
+  "OWN_ZIPCD": 10803,
+  "PHY_ADDR1": "7845 COUNTY ROAD 561",
+  "PHY_ZIPCD": 34711,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 381167,
+  "JV": 288045,
+  "LND_VAL": 288045,
+  "DOR_UC": "000"
+ }
+}

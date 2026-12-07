@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "26-CP-003250",
+  "record_type": "Summary Administration, estate $1000 or more",
+  "filed_date": "10/31/2026",
+  "subject_name": "Aurelia Cintron",
+  "status": "Filed",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\PROBATE\\2026-10-01_to_2026-10-31\\AURELIA_CINTRON__26-CP-003250",
+  "url": "https://matrix.leeclerk.org",
+  "extra": "{\"cid\": \"254213900\", \"missing_docs\": []}",
+  "county": "Lee",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lee_probate",
+  "petitioner_name": "Sandra Santana",
+  "petitioner_address": "",
+  "attorney": "Jennifer Hamey",
+  "attorney_phone": "941-932-6217",
+  "date_of_death": "",
+  "heirs": "Sandra Santana (Petitioner)",
+  "property": "",
+  "phones": "941-932-6217",
+  "emails": "jenniferhamey@gmail.com",
+  "flags": "SUMMARY_ADMIN",
+  "docs": "7"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "Sandra Santana",
+    "role": "Petitioner",
+    "attorney": "Jennifer Hamey",
+    "attorney_phone": "941-932-6217",
+    "dob": ""
+   },
+   {
+    "name": "Aurelia Cintron",
+    "role": "Decedent",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

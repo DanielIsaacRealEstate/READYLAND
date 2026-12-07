@@ -1,0 +1,2 @@
+﻿time,record,stage,error,detail
+2026-12-07 07:52:11,2026147601,documents,RuntimeError,portal returned unknown instead of the PDF

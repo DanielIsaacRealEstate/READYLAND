@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002603-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/11/2026",
+  "subject_name": "RAST, JAMES DAVID",
+  "date_of_death": "10/03/2026",
+  "petitioner_name": "RAST, ANN E.",
+  "attorney": "HENGESBACH, SEAN E",
+  "attorney_phone": "3526831963",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\RAST_JAMES_DAVID__35-2026-CP-002603-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"N3K8AF3NX4\", \"dockets\": 10, \"viewable\": 2, \"view_on_request\": [\"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"PAID $400.00 ON RECEIPT 3254523, FULLY PAID\", \"NOTICE REGARDING ORIGINAL WILL\", \"COVER LETTER DATED\", \"DEATH CERTIFICATE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "RAST, ANN E. (Petitioner)",
+  "property": "",
+  "phones": "3526831963",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "RAST, ANN E",
+    "role": "Applicant",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "RAST, JAMES DAVID",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "07/08/1950"
+   },
+   {
+    "name": "HENGESBACH, SEAN E",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "RAST, ANN E.",
+    "role": "Petitioner",
+    "attorney": "HENGESBACH, SEAN E",
+    "attorney_phone": "3526831963",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

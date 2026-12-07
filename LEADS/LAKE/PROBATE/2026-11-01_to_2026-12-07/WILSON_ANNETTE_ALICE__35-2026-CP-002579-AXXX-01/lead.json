@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002579-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/09/2026",
+  "subject_name": "WILSON, ANNETTE ALICE",
+  "date_of_death": "01/05/2021",
+  "petitioner_name": "WILSON, LARANN",
+  "attorney": "DAVIS, BRYCE JAMES",
+  "attorney_phone": "3525778740",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\WILSON_ANNETTE_ALICE__35-2026-CP-002579-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"VyjzwtD5ON\", \"dockets\": 11, \"viewable\": 3, \"view_on_request\": [\"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"NOTICE OF CONFIDENTIAL INFORMATION WITHIN COURT FILING\", \"NOTICE REGARDING ORIGINAL WILL\", \"PAID $345.00 ON RECEIPT 3253604, FULLY PAID\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "WILSON, LARANN (Petitioner)",
+  "property": "",
+  "phones": "3525778740",
+  "emails": "",
+  "docs": "3"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "WILSON, ANNETTE ALICE",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "02/15/1948"
+   },
+   {
+    "name": "WILSON, LARANN",
+    "role": "Petitioner",
+    "attorney": "DAVIS, BRYCE JAMES",
+    "attorney_phone": "3525778740",
+    "dob": ""
+   },
+   {
+    "name": "DAVIS, BRYCE JAMES",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

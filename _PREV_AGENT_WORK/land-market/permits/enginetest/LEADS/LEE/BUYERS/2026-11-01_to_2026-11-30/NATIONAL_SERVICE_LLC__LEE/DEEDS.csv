@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,134427L4020050220,NATIONAL SERVICE LLC,10/02/2026,37000,1,37000.0,2026000274270,01,33972,LEHIGH ACRES,43560,1.0,LEHIGH ACRES UNIT 2 BLK 5 DB 254 PG 85 LOTS 22 + 23,"15721 NW 79TH CT, MIAMI LAKES, FL, 33016"

@@ -1,0 +1,67 @@
+[
+ [
+  "bad input: impossible date",
+  "PASS",
+  "exit 1, 4s, BAD INPUT: bad date 13/45/2026"
+ ],
+ [
+  "bad input: from after to",
+  "PASS",
+  "exit 1, 3s"
+ ],
+ [
+  "bad input: deed_days=abc",
+  "PASS",
+  "exit 1, 3s"
+ ],
+ [
+  "missing package (openpyxl)",
+  "PASS",
+  "exit 1, 2s; result=missing packages: openpyxl"
+ ],
+ [
+  "zero results",
+  "FAIL",
+  "exit 2, 79s, Lee: 0 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lee_full2\\LEADS\\LEE\\BUYERS\\zero\\BUYERS_LEE.xlsx | BLOCKED: Lee County "
+ ],
+ [
+  "network down / blocked portal",
+  "PASS",
+  "exit 4, 58s, NETWORK/PORTAL UNREACHABLE - check the internet connection (or proxy in config.json), then Resume. Lee: 0 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\tes"
+ ],
+ [
+  "real run",
+  "PASS",
+  "exit 0, 45s, Lee: 205 SFR permits, 1 lot deeds to entities, 27 buyers (22 small/mid). Workbook: C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lee_full2\\LEADS\\LEE\\BUYERS\\2026-11-16_to_2026-11-30\\BUYERS_LEE.xlsx"
+ ],
+ [
+  "re-run: no duplicate files / master rows",
+  "PASS",
+  "exit 0, 12s, files 189->189, master rows 27 dup 0"
+ ],
+ [
+  "master: user call_status/notes preserved",
+  "PASS",
+  "rows 27"
+ ],
+ [
+  "network drop mid-run -> partial, not crash",
+  "PASS",
+  "exit 4, 59s, Lee: 57 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lee_full2\\LEADS\\LEE\\BUYERS\\2026-11-16_to_2026-11-30\\BUYERS_LEE.xlsx |"
+ ],
+ [
+  "resume after drop/corrupt cache -> complete",
+  "PASS",
+  "exit 0, 31s, Lee: 205 SFR permits, 1 lot deeds to entities, 27 buyers (22 small/mid). Workbook: C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lee_full2\\LEADS\\LEE\\BUYERS\\2026-11-16_to_2026-11-30\\BUYERS_LEE.xls"
+ ],
+ [
+  "workbook open in Excel -> saved as _NEW, no crash",
+  "PASS",
+  "exit 0, 14s, alt=['BUYERS_LEE_NEW_204310.xlsx']"
+ ],
+ [
+  "BUYERS_MASTER open in Excel -> warns, no crash",
+  "PASS",
+  "exit 0, 15s"
+ ]
+]

@@ -1,0 +1,9 @@
+﻿name,role,phone,email,address,source_doc,context
+"SCOTT, GARY A",Deceased,,,,case page,
+"HALL, CHERI L",Petitioner,,,,case page,
+"MIRANDA, VINCENT D.","attorney for HALL, CHERI L",,,,case page,
+"MIRANDA, VINCENT",Attorney,,,,case page,
+"COX, JOE B.",Trustee,,,,case page,
+,attorney,352-343-2225,,,35-2026-CP-002629-AXXX-01__01_NOTICE_OF_TRUST_FILED.pdf," 1060089 5150 North Tamiami Trail CAUTHEN & BURNS, P.A. Suite 503 215 North Joanna Avenue Naples, Florida 34103 Tavares, Florida 32778 Telephone: (352) 343-2225"
+,attorney,352-343-7759,,,35-2026-CP-002629-AXXX-01__01_NOTICE_OF_TRUST_FILED.pdf,"CAUTHEN & BURNS, P.A. Suite 503 215 North Joanna Avenue Naples, Florida 34103 Tavares, Florida 32778 Telephone: (352) 343-2225 Fax: (352) 343-7759"
+,,,vincentm@cflegal.com,,35-2026-CP-002629-AXXX-01__01_NOTICE_OF_TRUST_FILED.pdf,"215 North Joanna Avenue Naples, Florida 34103 Tavares, Florida 32778 Telephone: (352) 343-2225 Fax: (352) 343-7759 Email: VincentM@cflegal.com"

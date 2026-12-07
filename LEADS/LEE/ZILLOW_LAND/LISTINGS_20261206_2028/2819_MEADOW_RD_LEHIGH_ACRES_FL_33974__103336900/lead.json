@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "103336900",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "2819 Meadow Rd, Lehigh Acres, FL 33974",
+  "petitioner_name": "",
+  "petitioner_address": "Land Brokers Inc",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "2819 Meadow Rd, Lehigh Acres, FL 33974 (11.0 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "4750000",
+  "flags": "STALE_332D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\2819_MEADOW_RD_LEHIGH_ACRES_FL_33974__103336900",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/2819-Meadow-Rd-Lehigh-Acres-FL-33974/103336900_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 11.0, \"days_on_market\": 332, \"opening_offer_50pct\": 2375000, \"mls_id\": null, \"motivation_score\": 10.0, \"zip\": \"33974\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

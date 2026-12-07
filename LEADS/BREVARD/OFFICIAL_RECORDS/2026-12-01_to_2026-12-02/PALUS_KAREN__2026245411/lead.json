@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026245411",
+  "record_type": "LIS PENDENS",
+  "filed_date": "12/02/2026",
+  "subject_name": "PALUS,KAREN",
+  "petitioner_name": "JPMORGAN CHASE BANK NATIONAL ASSN",
+  "property": "LT 23 BLK 4 PB 2 PG 116  EAU GALLIE BY THE SEA S 01 T 27 R 37 SUBID 50",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\BREVARD\\OFFICIAL_RECORDS\\2026-12-01_to_2026-12-02\\PALUS_KAREN__2026245411",
+  "docs": "1",
+  "url": "https://vaclmweb1.brevardclerk.us/AcclaimWeb/Details/Index/16946778",
+  "extra": "{\"book\": \"10786\", \"page\": \"647\", \"book_type\": \"OR\", \"case_number\": \"05-2026-CA-060959-XXCA-BC\", \"doc_id\": \"16946778\", \"grantors\": [\"JPMORGAN CHASE BANK NATIONAL ASSN\"], \"grantees\": [\"PALUS,KAREN\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Brevard",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_brevard",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

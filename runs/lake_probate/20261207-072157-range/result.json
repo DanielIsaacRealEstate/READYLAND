@@ -1,0 +1,13 @@
+{
+ "code": 0,
+ "leads": 2,
+ "summary": "2 case(s) pulled now, 2 of 2 complete - but no documents were downloadable for these cases; 8 filing(s) are 'view on request' - flagged in the sheet, never requested",
+ "errors": 0,
+ "finished": "2026-12-07 07:22:43",
+ "cases": 2,
+ "complete": 2,
+ "newly_pulled": 2,
+ "already_pulled": 0,
+ "view_on_request": 8,
+ "documents": 0
+}

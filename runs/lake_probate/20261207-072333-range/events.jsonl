@@ -1,0 +1,10 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "searching 12/01/2026..12/02/2026", "ts": "07:23:36"}
+{"t": "progress", "done": 0, "total": 6, "msg": "35-2026-CP-002750-AXXX-01 NOBLES, CLYDE G.", "ts": "07:23:37"}
+{"t": "progress", "done": 1, "total": 6, "msg": "35-2026-CP-002749-AXXX-01 BABCOCK, ERNEST G.", "ts": "07:23:38"}
+{"t": "progress", "done": 2, "total": 6, "msg": "35-2026-CP-002748-AXXX-01 MORETTI, NORMA H", "ts": "07:23:38"}
+{"t": "lead", "record_number": "35-2026-CP-002748-AXXX-01", "subject": "MORETTI, NORMA H", "docs": "0", "ts": "07:23:43"}
+{"t": "progress", "done": 3, "total": 6, "msg": "35-2026-CP-002747-AXXX-01 LEVINE, LINDA R", "ts": "07:23:43"}
+{"t": "lead", "record_number": "35-2026-CP-002747-AXXX-01", "subject": "LEVINE, LINDA R", "docs": "0", "ts": "07:23:46"}
+{"t": "progress", "done": 4, "total": 6, "msg": "35-2026-CP-002746-AXXX-01 WILLIAMS, ANNA LOIS", "ts": "07:23:46"}
+{"t": "progress", "done": 5, "total": 6, "msg": "35-2026-CP-002745-AXXX-01 AJRAM, ALLEA OMAR", "ts": "07:23:46"}
+{"t": "progress", "done": 5, "total": 6, "msg": "35-2026-CP-002745-AXXX-01: doc 1/2", "ts": "07:23:54"}

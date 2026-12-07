@@ -1,0 +1,145 @@
+{
+ "zpid": "295064042",
+ "palsId": "32138004_2025004500",
+ "id": "295064042",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/4308d5a409a5b3b09994cacd8161f786-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/20421-Welborn-Rd-North-Fort-Myers-FL-33917/295064042_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$649,000",
+ "unformattedPrice": 649000,
+ "address": "20421 Welborn Rd, North Fort Myers, FL 33917",
+ "addressStreet": "20421 Welborn Rd",
+ "addressCity": "North Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33917",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "13.43 acres",
+ "latLong": {
+  "latitude": 26.76444,
+  "longitude": -81.81859
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Scenic pond views",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 295064042,
+   "streetAddress": "20421 Welborn Rd",
+   "zipcode": "33917",
+   "city": "North Fort Myers",
+   "state": "FL",
+   "latitude": 26.76444,
+   "longitude": -81.81859,
+   "price": 649000.0,
+   "datePriceChanged": 1785481200000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 487,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 649000.0,
+   "priceChange": -50000,
+   "timeOnZillow": 42081534000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 229944.0,
+   "lotAreaValue": 13.43,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Re/Max Sunshine",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "4308d5a409a5b3b09994cacd8161f786"
+   },
+   {
+    "photoKey": "b863222642db5eef8393b9b8c648ce27"
+   },
+   {
+    "photoKey": "dafa0ca7a3e6a7433d4915ea97d65d22"
+   },
+   {
+    "photoKey": "9e65d31a507709a3deb4300e22f5e43c"
+   },
+   {
+    "photoKey": "d0188dfccb21b18287b334788d65c7e6"
+   },
+   {
+    "photoKey": "5f2d3ad7c617a46c486a6725d37fc07f"
+   },
+   {
+    "photoKey": "e207cc9d4a42f64613ac03b93226b14d"
+   },
+   {
+    "photoKey": "0419c3007a2bb291d889d3b7ed4e9d0e"
+   },
+   {
+    "photoKey": "c6d25327fb8f1f7d1240c7183bc01ebb"
+   },
+   {
+    "photoKey": "43628362a5bac5e70181b41288f3ef43"
+   },
+   {
+    "photoKey": "c66491b32e25717f8ddc46bc860fe22c"
+   },
+   {
+    "photoKey": "50fc030845aae6f999323ccb69cad591"
+   },
+   {
+    "photoKey": "d0582794f068a9f27a503f6340f5af94"
+   },
+   {
+    "photoKey": "3e95faae922cd478870404cd8ef1d15d"
+   },
+   {
+    "photoKey": "329b33a7b1130bb9595dd6e255634281"
+   },
+   {
+    "photoKey": "a0f052b6a0a6527fc92347496f0891b0"
+   },
+   {
+    "photoKey": "857ca9dca517f0381ca34bb3ad0e0c27"
+   },
+   {
+    "photoKey": "e76d665dd69ea379269221fe5d306946"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.980906,
+ "lon": -81.54459,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "30-17-28-0004-000-02200",
+  "OWN_NAME": "STILLING GERALD & JUNE E",
+  "OWN_ADDR1": "279 RIVER RD",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "OAK HILL",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 32759,
+  "PHY_ADDR1": "CROOKED MILE RD",
+  "PHY_ZIPCD": 32767,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 265811,
+  "JV": 83904,
+  "LND_VAL": 83904,
+  "DOR_UC": "000"
+ }
+}

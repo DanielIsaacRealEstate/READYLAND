@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002537-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/03/2026",
+  "subject_name": "KAGALIS, EDITH",
+  "date_of_death": "04/11/2024",
+  "petitioner_name": "KAGALIS, KAREN G.",
+  "attorney": "ROGERS, MICHAEL J",
+  "attorney_phone": "",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\KAGALIS_EDITH__35-2026-CP-002537-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"3wk7Xt4Dr5\", \"dockets\": 12, \"viewable\": 2, \"view_on_request\": [\"NOTICE OF CONFIDENTIAL INFORMATION\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"COPY OF LAST WILL AND TESTAMENT\", \"DEATH CERTIFICATE\", \"NOTICE REGARDING ORIGINAL WILL\", \"DESIGNATION OF ELECTRONIC MAIL ADDRESS\", \"PAID $345.00 ON RECEIPT 3251488, FULLY PAID\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "KAGALIS, KAREN G. (Petitioner)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "KAGALIS, EDITH",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "06/18/1933"
+   },
+   {
+    "name": "KAGALIS, KAREN G.",
+    "role": "Petitioner",
+    "attorney": "ROGERS, MICHAEL J",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "ROGERS, MICHAEL J.",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

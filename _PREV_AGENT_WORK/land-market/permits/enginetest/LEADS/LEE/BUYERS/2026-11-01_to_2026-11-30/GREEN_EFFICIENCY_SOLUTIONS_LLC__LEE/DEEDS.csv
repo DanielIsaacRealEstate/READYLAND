@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,054423C2040760560,GREEN EFFICIENCY SOLUTIONS LLC,10/16/2026,32500,1,32500.0,2026000273820,01,33993,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 57 BLK 4076 PB 19 PG 127 LOTS 56 + 57,"18331 PINES BLVD #295, PEMBROKE PINES, FL, 33029"

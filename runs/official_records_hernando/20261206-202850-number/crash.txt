@@ -1,0 +1,25 @@
+=== 2026-12-06 20:31:04
+Traceback (most recent call last):
+  File "C:\Users\Owner\Desktop\READYLAND\core\job.py", line 133, in run
+    rc = asyncio.run(main_fn(self)) if asyncio.iscoroutinefunction(main_fn) else main_fn(self)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 195, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\AppData\Local\Programs\Python\Python312\Lib\asyncio\base_events.py", line 691, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\_orlib\run.py", line 460, in _m
+    return await Runner(j, cfg).main()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Owner\Desktop\READYLAND\engines\_orlib\run.py", line 307, in main
+    await ad.open()
+  File "C:\Users\Owner\Desktop\READYLAND\engines\_orlib\landmark.py", line 66, in open
+    await self.t.request("GET", self.base + "/")
+  File "C:\Users\Owner\Desktop\READYLAND\engines\_orlib\transport.py", line 122, in request
+    raise ConnectionError("could not reach %s (%s)" % (url[:80], str(last)[:100]))
+ConnectionError: could not reach https://or.hernandoclerk.com/LandmarkWeb/ (Failed to perform, curl: (28) Failed to connect to or.hernandoclerk.com port 443 after 21522 ms: Cou)
+

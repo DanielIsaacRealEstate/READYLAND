@@ -1,0 +1,138 @@
+{
+ "zpid": "450434690",
+ "palsId": "32138004_223022463",
+ "id": "450434690",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/682b48c7a0c627642ed2e0def1d0dafb-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Samadani-Ln-Bokeelia-FL-33922/450434690_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$720,000",
+ "unformattedPrice": 720000,
+ "address": "Samadani Ln, Bokeelia, FL 33922",
+ "addressStreet": "Samadani Ln",
+ "addressCity": "Bokeelia",
+ "addressState": "FL",
+ "addressZipcode": "33922",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "18 acres",
+ "latLong": {
+  "latitude": 26.705627,
+  "longitude": -82.15898
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "1082 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 450434690,
+   "streetAddress": "Samadani Ln",
+   "zipcode": "33922",
+   "city": "Bokeelia",
+   "state": "FL",
+   "latitude": 26.705627,
+   "longitude": -82.15898,
+   "price": 720000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 1082,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 720000.0,
+   "timeOnZillow": 93566241000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 18.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Century 21 Sunbelt Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "682b48c7a0c627642ed2e0def1d0dafb"
+   },
+   {
+    "photoKey": "46d1831acc82ff93047929ee08f8873d"
+   },
+   {
+    "photoKey": "c638bce1402875b2b5fc68f40bffa474"
+   },
+   {
+    "photoKey": "5aa74468469da1973bb1c705c84e9468"
+   },
+   {
+    "photoKey": "6f4004ac1112d201fc11572ddd2dc260"
+   },
+   {
+    "photoKey": "f999e257a657e8d5606272cc456d6396"
+   },
+   {
+    "photoKey": "581a3b18dcc7d69d075830bc0a959167"
+   },
+   {
+    "photoKey": "1d013fca22f40ddfd3ee52da5b1bbda3"
+   },
+   {
+    "photoKey": "3bfc7dd4376302849c25902f3c94bd8d"
+   },
+   {
+    "photoKey": "03dc70d1cd10f40ea07c9285e9c156f5"
+   },
+   {
+    "photoKey": "d076e2c0d21b57111556b786e18dad1b"
+   },
+   {
+    "photoKey": "39576c182ea3ea45d27e275b2c5441d9"
+   },
+   {
+    "photoKey": "250b72c8ebfe6e9a2411211d536488ee"
+   },
+   {
+    "photoKey": "0e5531e2a54cbe64a595617d4d565e87"
+   },
+   {
+    "photoKey": "91f20ba4d6aa4061b1fbf0024fc7c884"
+   },
+   {
+    "photoKey": "bcfeda11923f2fc4e3f2c6d179263542"
+   },
+   {
+    "photoKey": "6e22c6142794e18d34d1f8cb19be255f"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

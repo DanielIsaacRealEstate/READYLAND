@@ -1,0 +1,32 @@
+[
+ [
+  "bad input: impossible date",
+  "PASS",
+  "exit 1, 10s, BAD INPUT: bad date 13/45/2026"
+ ],
+ [
+  "bad input: from after to",
+  "PASS",
+  "exit 1, 8s"
+ ],
+ [
+  "bad input: deed_days=abc",
+  "PASS",
+  "exit 1, 5s"
+ ],
+ [
+  "missing package (openpyxl)",
+  "PASS",
+  "exit 1, 5s; result=missing packages: openpyxl"
+ ],
+ [
+  "zero results",
+  "PASS",
+  "exit 0, 17s, Lee: no permits and no lot deeds found for 1995-01-01..1995-01-07 (zero results - try a wider date range). Lee: 0 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\\Users\\Owner"
+ ],
+ [
+  "network down / blocked portal",
+  "PASS",
+  "exit 4, 60s, NETWORK/PORTAL UNREACHABLE - check the internet connection (or proxy in config.json), then Resume. Lee: 0 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\tes"
+ ]
+]

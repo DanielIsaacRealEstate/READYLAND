@@ -1,0 +1,118 @@
+{
+ "zpid": "450051280",
+ "palsId": "670004_225024687",
+ "id": "450051280",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/a194dcb3be90378a0100264d910b1e0d-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/0-Parklands-Ln-C-E-Bonita-Springs-FL-34135/450051280_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$5,900,000",
+ "unformattedPrice": 5900000,
+ "address": "000 Parklands LEE C/E, BONITA SPRINGS, FL 34135",
+ "addressStreet": "000 Parklands LEE C/E",
+ "addressCity": "Bonita Springs",
+ "addressState": "FL",
+ "addressZipcode": "34135",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5 acres",
+ "latLong": {
+  "latitude": 26.331997,
+  "longitude": -81.79578
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "633 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 450051280,
+   "streetAddress": "000 Parklands LEE C/E",
+   "zipcode": "34135",
+   "city": "Bonita Springs",
+   "state": "FL",
+   "latitude": 26.331997,
+   "longitude": -81.79578,
+   "price": 5900000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 633,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 5900000.0,
+   "timeOnZillow": 54696586000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "unit": "# C/E",
+   "lotAreaValue": 5.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "John R Wood Properties",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "a194dcb3be90378a0100264d910b1e0d"
+   },
+   {
+    "photoKey": "2ce193fb0765d37104711adba4bd8b5a"
+   },
+   {
+    "photoKey": "096fb3dceaca321ac2186d27a1f8b5f8"
+   },
+   {
+    "photoKey": "7d7ef5f7c68a0ab8cdda1faaae20b17c"
+   },
+   {
+    "photoKey": "5281d145f441bc3c0f9ddf4278dc6a50"
+   },
+   {
+    "photoKey": "55d617994ce2001548277bd0a7f7aa97"
+   },
+   {
+    "photoKey": "9f660af123eb1e5d8c6605b2e7379dad"
+   },
+   {
+    "photoKey": "3c20edcbfbb3d795797bf7573fe114c4"
+   },
+   {
+    "photoKey": "ae4106c1b33726d30ae3bbba8b9c7322"
+   },
+   {
+    "photoKey": "16aa48049a7940640e184c4716ff9ef6"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

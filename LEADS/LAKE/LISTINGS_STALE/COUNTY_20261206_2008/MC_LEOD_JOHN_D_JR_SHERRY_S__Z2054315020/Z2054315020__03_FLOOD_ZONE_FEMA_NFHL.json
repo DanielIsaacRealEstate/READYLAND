@@ -1,0 +1,17 @@
+{
+ "source": "https://hazards.fema.gov/arcgis/rest/services/public/NFHL/MapServer/28/query",
+ "lat": 28.809513,
+ "lon": -81.751335,
+ "zones": [
+  "X"
+ ],
+ "features": [
+  {
+   "attributes": {
+    "FLD_ZONE": "X",
+    "ZONE_SUBTY": "AREA OF MINIMAL FLOOD HAZARD",
+    "SFHA_TF": "F"
+   }
+  }
+ ]
+}

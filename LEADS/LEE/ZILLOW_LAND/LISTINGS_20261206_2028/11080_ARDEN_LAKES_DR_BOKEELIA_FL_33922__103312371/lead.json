@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "103312371",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "11080 Arden Lakes Dr, Bokeelia, FL 33922",
+  "petitioner_name": "",
+  "petitioner_address": "Rossman Realty Group Inc",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "11080 Arden Lakes Dr, Bokeelia, FL 33922 (19.0 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "359000",
+  "flags": "STALE_381D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\11080_ARDEN_LAKES_DR_BOKEELIA_FL_33922__103312371",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/11080-Arden-Lakes-Dr-Bokeelia-FL-33922/103312371_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 19.0, \"days_on_market\": 381, \"opening_offer_50pct\": 179500, \"mls_id\": null, \"motivation_score\": 10.0, \"zip\": \"33922\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

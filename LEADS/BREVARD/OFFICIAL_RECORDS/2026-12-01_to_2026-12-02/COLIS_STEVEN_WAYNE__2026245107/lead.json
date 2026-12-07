@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026245107",
+  "record_type": "LIS PENDENS",
+  "filed_date": "12/02/2026",
+  "subject_name": "COLIS,STEVEN WAYNE",
+  "petitioner_name": "PENNYMAC LOAN SERVICES LLC",
+  "property": "LT 60 PB 16 PG 134  SOUTH MERRITT ESTATES 1ST GROVE SEC S 13 T 25 R 36 SUBID HT",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\BREVARD\\OFFICIAL_RECORDS\\2026-12-01_to_2026-12-02\\COLIS_STEVEN_WAYNE__2026245107",
+  "docs": "1",
+  "url": "https://vaclmweb1.brevardclerk.us/AcclaimWeb/Details/Index/16946158",
+  "extra": "{\"book\": \"10785\", \"page\": \"2514\", \"book_type\": \"OR\", \"case_number\": \"05-2026-CA-060964-XXCA-BC\", \"doc_id\": \"16946158\", \"grantors\": [\"PENNYMAC LOAN SERVICES LLC\"], \"grantees\": [\"COLIS,STEVEN WAYNE\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": null, \"comments\": \"\"}",
+  "county": "Brevard",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_brevard",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

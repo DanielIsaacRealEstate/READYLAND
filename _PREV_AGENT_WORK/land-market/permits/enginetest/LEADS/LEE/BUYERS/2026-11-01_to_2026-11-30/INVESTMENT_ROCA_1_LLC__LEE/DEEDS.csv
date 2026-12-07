@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,164527L2040150130,INVESTMENT ROCA 1 LLC,10/14/2026,24500,1,24500.0,2026000274014,01,33974,LEHIGH ACRES,9762,0.2241,LEHIGH ACRES UNIT 4 BLK 15 PB 27 PG 167 LOT 13,"611 THEODORE VAIL ST E, LEHIGH ACRES, FL, 33974"

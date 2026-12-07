@@ -1,0 +1,136 @@
+{
+ "zpid": "103220933",
+ "palsId": "32138004_2026015760",
+ "id": "103220933",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/d734d16af096090869f3fe8eaa429af0-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Williams-Rd-Estero-FL-33928/103220933_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$8,000,000",
+ "unformattedPrice": 8000000,
+ "address": "Williams Rd, Estero, FL 33928",
+ "addressStreet": "Williams Rd",
+ "addressCity": "Estero",
+ "addressState": "FL",
+ "addressZipcode": "33928",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "10 acres",
+ "latLong": {
+  "latitude": 26.42031,
+  "longitude": -81.78826
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Surrounded by established neighborhoods",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103220933,
+   "streetAddress": "Williams Rd",
+   "zipcode": "33928",
+   "city": "Estero",
+   "state": "FL",
+   "latitude": 26.42031,
+   "longitude": -81.78826,
+   "price": 8000000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 236,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 8000000.0,
+   "timeOnZillow": 20405810000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 629269.0,
+   "lotAreaValue": 10.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "John R. Wood Properties",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "d734d16af096090869f3fe8eaa429af0"
+   },
+   {
+    "photoKey": "dc56de8ad03a18741043d53070704908"
+   },
+   {
+    "photoKey": "85a79cb762058e04995b1a0d6e92dec7"
+   },
+   {
+    "photoKey": "bbd0d0a3aa87b4f19d0a92ca722153da"
+   },
+   {
+    "photoKey": "35ca3af5f539e9445f624b7b3455afb6"
+   },
+   {
+    "photoKey": "5d40535ef0ff85e2201cbcb240d24b9f"
+   },
+   {
+    "photoKey": "f25f91936e8609b70b86ed3fff0a3fde"
+   },
+   {
+    "photoKey": "a6f40c54bececea1746da289f55c9d23"
+   },
+   {
+    "photoKey": "faa85bc9125c0b3f5434cdd25dcec052"
+   },
+   {
+    "photoKey": "c961a81056b903dfd1309419b317ad15"
+   },
+   {
+    "photoKey": "8083c9c22af1852706b0c0d690e43dc4"
+   },
+   {
+    "photoKey": "8cd42729f417009a49f8117c827ae7b6"
+   },
+   {
+    "photoKey": "bfc4fed515f912f0e0a13c520a6439c9"
+   },
+   {
+    "photoKey": "dba45886effa05d37c842b850d4ef476"
+   },
+   {
+    "photoKey": "fa6fbfc41e5e7a97ef16033bdf4b11e9"
+   },
+   {
+    "photoKey": "e7d44de3bd83870857f00a4c53c7db35"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

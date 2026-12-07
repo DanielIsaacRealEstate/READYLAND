@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.809513,
+ "lon": -81.751335,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "30-19-26-0425-000-01400",
+  "OWN_NAME": "MC LEOD JOHN D JR & SHERRY S",
+  "OWN_ADDR1": "PO BOX 895007",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "LEESBURG",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 34789,
+  "PHY_ADDR1": "BEAVER RUN",
+  "PHY_ZIPCD": 32778,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 11068,
+  "JV": 55290,
+  "LND_VAL": 52500,
+  "DOR_UC": "000"
+ }
+}

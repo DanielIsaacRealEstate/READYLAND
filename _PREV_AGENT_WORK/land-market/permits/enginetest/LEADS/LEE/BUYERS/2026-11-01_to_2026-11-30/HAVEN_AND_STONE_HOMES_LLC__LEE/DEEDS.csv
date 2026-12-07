@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,324324C3021850450,HAVEN AND STONE HOMES LLC,10/07/2026,45000,1,45000.0,2026000265513,01,33909,CAPE CORAL,12023,0.276,CAPE CORAL UNIT 33 BLK.2185 PB 16 PG 52 LOTS 45 + 46,"6961 SW 152ND ST, MIAMI, FL, 33157"

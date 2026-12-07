@@ -1,0 +1,225 @@
+{
+ "zpid": "2058270755",
+ "palsId": "32138004_223023098",
+ "id": "2058270755",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/bfe53e41d6d20d25af089d2696c930f5-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/13350-Stringfellow-Rd-Bokeelia-FL-33922/2058270755_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$3,900,000",
+ "unformattedPrice": 3900000,
+ "address": "13350 Stringfellow Rd, Bokeelia, FL 33922",
+ "addressStreet": "13350 Stringfellow Rd",
+ "addressCity": "Bokeelia",
+ "addressState": "FL",
+ "addressZipcode": "33922",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "102.3 acres",
+ "latLong": {
+  "latitude": 26.656652,
+  "longitude": -82.13041
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "1082 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2058270755,
+   "streetAddress": "13350 Stringfellow Rd",
+   "zipcode": "33922",
+   "city": "Bokeelia",
+   "state": "FL",
+   "latitude": 26.656652,
+   "longitude": -82.13041,
+   "price": 3900000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 1082,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 3900000.0,
+   "timeOnZillow": 93566241000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 102.3,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Century 21 Sunbelt Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "bfe53e41d6d20d25af089d2696c930f5"
+   },
+   {
+    "photoKey": "2c787b8f30e5127f135f4a7d1aa5e926"
+   },
+   {
+    "photoKey": "262628c4c50f963e6f54542153d4c0c9"
+   },
+   {
+    "photoKey": "f651e8e4656ee7fd9c0d345e8af04582"
+   },
+   {
+    "photoKey": "ad474c7b21929ceb17dc744e73e8181c"
+   },
+   {
+    "photoKey": "e6fb1b1e80345d247d9e0312547f8c45"
+   },
+   {
+    "photoKey": "91f78ffcbafb60ef91d35a3bed08078c"
+   },
+   {
+    "photoKey": "856ca38d9f3f3e784963b75757ee3a08"
+   },
+   {
+    "photoKey": "13002702f3caeb7ef469b63fa11157b6"
+   },
+   {
+    "photoKey": "02b38b73139fd6d946644296cfdefa59"
+   },
+   {
+    "photoKey": "8ab39536b113f5709dad09997ad94895"
+   },
+   {
+    "photoKey": "0d5d28287df647d9132b62deafdee690"
+   },
+   {
+    "photoKey": "7715b3706573dbe08cd5eb7c29fe3760"
+   },
+   {
+    "photoKey": "d0dea90e65ed8ff6f9e3dd89310031c0"
+   },
+   {
+    "photoKey": "316abca7e955a84783f2530453ee731e"
+   },
+   {
+    "photoKey": "b837d2cd85a67dacc25cba1c59510fdb"
+   },
+   {
+    "photoKey": "73f05d979cbae2172863b8404ec3187d"
+   },
+   {
+    "photoKey": "1ca24185c1c0f9e0c4e80c7ee127e420"
+   },
+   {
+    "photoKey": "ffb3084a7b43c799bc772f8ea5e68c69"
+   },
+   {
+    "photoKey": "aebd8000e0120b59316567d1f5403c3f"
+   },
+   {
+    "photoKey": "13914f84932d36520dc70c32551b1d93"
+   },
+   {
+    "photoKey": "dc0c7f5c5bb9774f5d6ce00682a7cc7d"
+   },
+   {
+    "photoKey": "e9cc7b8023c1f0299b99a6d3cf39acf3"
+   },
+   {
+    "photoKey": "e2243a37014cce4c39d555caeb0c707a"
+   },
+   {
+    "photoKey": "aff90d55de33df3f0cf216079342bcbf"
+   },
+   {
+    "photoKey": "3135cdfef42f036fd9cc4ab2ad201cc1"
+   },
+   {
+    "photoKey": "9422695f58199061a7c24789e0cbc7e5"
+   },
+   {
+    "photoKey": "e718ff2c54008e25160f11af77c842c3"
+   },
+   {
+    "photoKey": "950469786d2ed38e9e45d55c6e69c887"
+   },
+   {
+    "photoKey": "3e93ca7bf9828da9ebe82c6b875d4154"
+   },
+   {
+    "photoKey": "0c0ad434f5f5cfd83971664d94555d9b"
+   },
+   {
+    "photoKey": "ed683b975e9799880a91230cab8225c9"
+   },
+   {
+    "photoKey": "ce07d0d2d58435fb3924f3b9097a756b"
+   },
+   {
+    "photoKey": "438967bcd8c24ed93a6e788054fbc616"
+   },
+   {
+    "photoKey": "88d108df9e63f54967ee9aebbde82ba9"
+   },
+   {
+    "photoKey": "00af349915eee8dcc80a36b300f358ac"
+   },
+   {
+    "photoKey": "7f4b034dbe77ff23ba59d2e23db13a8b"
+   },
+   {
+    "photoKey": "bbfc7d862b0cb89223f63898c56735ec"
+   },
+   {
+    "photoKey": "5f20bb4f6f75aeb7a66ef7bd3dbf48a6"
+   },
+   {
+    "photoKey": "656c59777ddf39f6c4bc35426d9edd16"
+   },
+   {
+    "photoKey": "6e9baf82c064b9538af6b2d565d1099a"
+   },
+   {
+    "photoKey": "8322f92001b9a95155a070e96d71d96c"
+   },
+   {
+    "photoKey": "f94064fd4ac6c79918a74833214e0fb7"
+   },
+   {
+    "photoKey": "65c8e5d4a47456e825d519ff014a683f"
+   },
+   {
+    "photoKey": "7d53b267f3349d6eb7eea214974c6923"
+   },
+   {
+    "photoKey": "6309bfef83bf6897f17c02203c5ae653"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

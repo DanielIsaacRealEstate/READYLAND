@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,364527L4130790040,LAURENT CONSTRUCTION GROUP LLC,10/02/2026,35000,1,35000.0,2026000278688,01,33913,FORT MYERS,11177,0.2566,LEHIGH ACRES UNIT 13 BLK 79 PB 28 PG 71 LOT 4,"2160 39TH ST SW, NAPLES, FL, 34117"

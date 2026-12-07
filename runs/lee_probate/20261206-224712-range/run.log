@@ -1,0 +1,13 @@
+22:47:15 portal reachable (scrapling-http, HTTP 200)
+22:47:21 signed in
+22:47:42   submit by click: clicked
+22:48:11   window 11/01/2026..11/30/2026: 393 rows
+22:48:11 kept status FILED: 170 of 393
+22:48:11 5 case(s) to pull
+22:48:11 [1/5] 26-CP-003501 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-11-01_to_2026-11-30\DAVID_ALONZO_SIMS__26-CP-003501)
+22:48:11 [2/5] 26-CP-003504 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-11-01_to_2026-11-30\BARRY_LEE_LAMONDS__26-CP-003504)
+22:48:11 [3/5] 26-CP-003505 pulled in an earlier run - skipped (C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-11-01_to_2026-11-30\FLORENCE_R_DENNIS__26-CP-003505)
+22:48:12   case page 200 len=55272 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+22:48:12 [4/5] 26-CP-003506 -> WILLIAM_H_POTTER_JR__26-CP-003506 (4 docs)
+22:48:24   case page 200 len=49928 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+22:48:24 [5/5] 26-CP-003509 -> WILLIAM_M_BOBO__26-CP-003509 (3 docs)

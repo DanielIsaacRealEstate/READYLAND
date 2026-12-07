@@ -1,0 +1,32 @@
+{
+ "row": {
+  "record_number": "2026075090",
+  "record_type": "LIS PENDENS",
+  "filed_date": "11/02/2026",
+  "subject_name": "OBRIEN DONNA L",
+  "petitioner_name": "U S BANK NA; UNKNOWN HEIRS ET AL; SHEPHERD LESLIE; FLORIDA HOUSING FINANCE CORPORATION",
+  "property": "L13 Blk1286 Un20 SubSPRING HILL S T R",
+  "amount": "",
+  "flags": "PRE_FORECLOSURE; PROBATE_SIGNAL; NO_ATTORNEY_LISTED",
+  "status": "RECORDED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\HERNANDO\\OFFICIAL_RECORDS\\2026-11-02_to_2026-11-03\\OBRIEN_DONNA_L__2026075090",
+  "docs": "1",
+  "url": "https://or.hernandoclerk.com/LandmarkWeb/",
+  "extra": "{\"book\": \"4781\", \"page\": \"0677\", \"book_type\": \"OR\", \"case_number\": \"\", \"doc_id\": \"3536262\", \"grantors\": [\"U S BANK NA\"], \"grantees\": [\"UNKNOWN HEIRS ET AL\", \"OBRIEN DONNA L\", \"SHEPHERD LESLIE\", \"FLORIDA HOUSING FINANCE CORPORATION\"], \"group\": \"Lis Pendens (pre-foreclosure)\", \"pages\": 2, \"comments\": \"\"}",
+  "county": "Hernando",
+  "state": "FL",
+  "source": "OFFICIAL_RECORDS",
+  "engine": "official_records_hernando",
+  "petitioner_address": "",
+  "date_of_death": "",
+  "heirs": "",
+  "phones": "",
+  "emails": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

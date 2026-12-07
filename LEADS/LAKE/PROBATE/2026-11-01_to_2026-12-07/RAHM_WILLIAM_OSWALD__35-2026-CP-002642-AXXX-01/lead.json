@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002642-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/15/2026",
+  "subject_name": "RAHM, WILLIAM OSWALD",
+  "date_of_death": "04/27/2026",
+  "petitioner_name": "RAHM, DONNA MARIE",
+  "attorney": "KIRSTE, M MEREDITH",
+  "attorney_phone": "",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\RAHM_WILLIAM_OSWALD__35-2026-CP-002642-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"9KbJgijvgK\", \"dockets\": 12, \"viewable\": 2, \"view_on_request\": [\"AFFIDAVIT OF SURVIVING HEIRS\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"NOTICE OF TRUST FILED\", \"AFFIDAVIT REGARDING TRUST BENEFICIARIES\", \"PAID FUNERAL BILL\", \"COPY OF LAST WILL AND TESTAMENT\", \"NOTICE OF CONFIDENTIAL INFORMATION WITHIN COURT FILING\", \"PAID $400.00 ON RECEIPT 3256496, FULLY PAID\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "RAHM, DONNA MARIE (Petitioner); RAHM, DONNA MARIE (Trustee)",
+  "property": "",
+  "phones": "",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "RAHM, DONNA MARIE",
+    "role": "Petitioner",
+    "attorney": "KIRSTE, M MEREDITH",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "RAHM, DONNA MARIE",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "KIRSTE, M. MEREDITH",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "RAHM, WILLIAM OSWALD",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "12/16/1933"
+   }
+  ],
+  "decedent_address": ""
+ }
+}

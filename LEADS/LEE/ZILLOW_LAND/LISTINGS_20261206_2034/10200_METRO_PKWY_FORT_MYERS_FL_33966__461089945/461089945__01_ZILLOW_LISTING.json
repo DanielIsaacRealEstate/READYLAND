@@ -1,0 +1,96 @@
+{
+ "zpid": "461089945",
+ "palsId": "670004_226011543",
+ "id": "461089945",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/43e7f5f0715c18a4529be1c55e1df17c-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/10200-Metro-Pkwy-Fort-Myers-FL-33966/461089945_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$3,750,000",
+ "unformattedPrice": 3750000,
+ "address": "10200 Metro PKWY, FORT MYERS, FL 33966",
+ "addressStreet": "10200 Metro PKWY",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33966",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.23 acres",
+ "latLong": {
+  "latitude": 26.59418,
+  "longitude": -81.85176
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "265 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 461089945,
+   "streetAddress": "10200 Metro PKWY",
+   "zipcode": "33966",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.59418,
+   "longitude": -81.85176,
+   "price": 3750000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 265,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 3750000.0,
+   "timeOnZillow": 22924668000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 5.228,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "NRT Commercial LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "43e7f5f0715c18a4529be1c55e1df17c"
+   },
+   {
+    "photoKey": "18a49dc6e6b6f4048c1b3da9c4fe0666"
+   },
+   {
+    "photoKey": "85c041e18ab5a6c2e9076cb59bf61431"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

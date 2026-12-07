@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002622-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION < $1000",
+  "filed_date": "11/12/2026",
+  "subject_name": "WIMMER, MARGARET",
+  "date_of_death": "09/29/2026",
+  "petitioner_name": "WIMMER, RICHARD LEE",
+  "attorney": "SWIGERT, BRETT L",
+  "attorney_phone": "3523570770",
+  "status": "CLOSED",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\WIMMER_MARGARET__35-2026-CP-002622-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"2qMLDioAem\", \"dockets\": 28, \"viewable\": 2, \"view_on_request\": [\"COPY OF LAST WILL AND TESTAMENT\", \"FORMAL NOTICE\", \"CHECKLIST FOR DETERMINING HOMESTEAD STATUS\", \"CHECKLIST FOR SUMMARY ADMINISTRATION\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"NOTICE REGARDING ORIGINAL WILL\", \"DEATH CERTIFICATE\", \"CONSENT AND WAIVER\", \"CONSENT AND WAIVER\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"PAID $235.00 ON RECEIPT 3255185, FULLY PAID\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED BOOK 6852 PAGE 523-526\", \"ORDER DETERMINING EXEMPT PROPERTY BOOK 6852 PAGE 101-101\", \"ORDER DETERMINING HOMESTEAD - REAL PROPERTY BOOK 6852 PAGE 479-479\", \"ORDER OF SUMMARY ADMINISTRATION BOOK 6852 PAGE 497-498\", \"ORDER ADMITTING WILL TO PROBATE BOOK 6852 PAGE 478-478\", \"PETITIONER: WIMMER, RICHARD LEE\", \"REPRESENTATIVE ATTORNEY: SWIGERT, BRETT L\", \"DISMISSED, SETTLED OR DISPOSED BEFORE HEARING\", \"COVER LETTER DATED\", \"ERECORDED DOCUMENT - ORDER DETERMINING EXEMPT PROPERTY BOOK 6852 PAGE 101-101\", \"ERECORDED DOCUMENT - ORDER ADMITTING WILL TO PROBATE BOOK 6852 PAGE 478-478\", \"ERECORDED DOCUMENT - ORIGINAL LAST WILL AND TESTAMENT DEPOSITED BOOK 6852 PAGE 523-526\", \"ERECORDED DOCUMENT - ORDER DETERMINING HOMESTEAD - REAL PROPERTY BOOK 6852 PAGE 479-479\", \"ERECORDED DOCUMENT - ORDER OF SUMMARY ADMINISTRATION BOOK 6852 PAGE 497-498\", \"PROOF OF SERVICE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "WIMMER, RICHARD LEE (Petitioner)",
+  "property": "",
+  "phones": "3523570770",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "WIMMER, MARGARET",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "04/30/1935"
+   },
+   {
+    "name": "WIMMER, RICHARD LEE",
+    "role": "Petitioner",
+    "attorney": "SWIGERT, BRETT L",
+    "attorney_phone": "3523570770",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

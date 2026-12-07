@@ -1,0 +1,141 @@
+{
+ "zpid": "460645478",
+ "palsId": "32138004_2026009436",
+ "id": "460645478",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/6044dc5c75356d129f890127f8eb4675-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/0-Lada-Ln-Bokeelia-FL-33922/460645478_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$617,000",
+ "unformattedPrice": 617000,
+ "address": "0 Lada Ln, Bokeelia, FL 33922",
+ "addressStreet": "0 Lada Ln",
+ "addressCity": "Bokeelia",
+ "addressState": "FL",
+ "addressZipcode": "33922",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "6.22 acres",
+ "latLong": {
+  "latitude": 26.654911,
+  "longitude": -82.133865
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Tropical agricultural setting",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 460645478,
+   "streetAddress": "0 Lada Ln",
+   "zipcode": "33922",
+   "city": "Bokeelia",
+   "state": "FL",
+   "latitude": 26.654911,
+   "longitude": -82.133865,
+   "price": 617000.0,
+   "datePriceChanged": 1780470000000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 286,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 617000.0,
+   "priceChange": -5000,
+   "timeOnZillow": 24722884000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 6.22,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "National Land Realty LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "6044dc5c75356d129f890127f8eb4675"
+   },
+   {
+    "photoKey": "c6d124c276bd53bcd5d68aa28f0b9d6b"
+   },
+   {
+    "photoKey": "e9776614dd5011476569b96c0b942d33"
+   },
+   {
+    "photoKey": "bb26a882714119827764c09d5ee08ec5"
+   },
+   {
+    "photoKey": "2e6bc9c471c4917f68790b605094567d"
+   },
+   {
+    "photoKey": "00fc3d90cf04134260760ec33d59029a"
+   },
+   {
+    "photoKey": "9d950eacc0a4fc4a54b922003d261367"
+   },
+   {
+    "photoKey": "5131416d77d727d8b966c834b9433367"
+   },
+   {
+    "photoKey": "7b9db0ae9dec366b23346b33c80046e9"
+   },
+   {
+    "photoKey": "98bae0cd60ece0446b1749a93b835480"
+   },
+   {
+    "photoKey": "b735435c0c1943dfe34eb26e1ddc10c7"
+   },
+   {
+    "photoKey": "4160255bf1e1a2e6856361f9063b6df0"
+   },
+   {
+    "photoKey": "bb15990ad9ecee231b4040f770498d32"
+   },
+   {
+    "photoKey": "457693572dcfa9513ca0aedbb3e2b9ee"
+   },
+   {
+    "photoKey": "9f5044b6f0f4e7711473d95cd4cfa8d4"
+   },
+   {
+    "photoKey": "8e1ba85d618577e176ad892280560bbe"
+   },
+   {
+    "photoKey": "f5a6426a3e6dc8e9ca6196db0256449b"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

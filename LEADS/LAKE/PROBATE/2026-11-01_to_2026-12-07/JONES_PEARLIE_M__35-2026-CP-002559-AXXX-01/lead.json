@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002559-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/05/2026",
+  "subject_name": "JONES, PEARLIE M",
+  "date_of_death": "05/30/2026",
+  "petitioner_name": "JONES, DAVID",
+  "attorney": "BUGAY, SCOTT R",
+  "attorney_phone": "3059569040",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\JONES_PEARLIE_M__35-2026-CP-002559-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"q9yXlIRl5R\", \"dockets\": 7, \"viewable\": 2, \"view_on_request\": [\"AFFIDAVIT OF SURVIVING HEIRS\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"AFFIDAVIT OF\", \"PAID FUNERAL BILL\", \"PAID $345.00 ON RECEIPT 3252279, FULLY PAID\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "JONES, DAVID (Petitioner)",
+  "property": "",
+  "phones": "3059569040",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "JONES, PEARLIE M",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "01/04/1940"
+   },
+   {
+    "name": "JONES, DAVID",
+    "role": "Petitioner",
+    "attorney": "BUGAY, SCOTT R",
+    "attorney_phone": "3059569040",
+    "dob": ""
+   },
+   {
+    "name": "BUGAY, SCOTT R",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "zpid": "2084749263",
+ "palsId": "17711002_2260570",
+ "id": "2084749263",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/ace0c6a3e3c71392c8e3fffbb8afe5e9-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/0-Buck-Ky-Captiva-FL-33924/2084749263_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$13,000,000",
+ "unformattedPrice": 13000000,
+ "address": "0 Buck Ky, Captiva, FL 33924",
+ "addressStreet": "0 Buck Ky",
+ "addressCity": "Captiva",
+ "addressState": "FL",
+ "addressZipcode": "33924",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "14.38 acres",
+ "latLong": {
+  "latitude": 26.509155,
+  "longitude": -82.18497
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Extraordinary private island",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 2084749263,
+   "streetAddress": "0 Buck Ky",
+   "zipcode": "33924",
+   "city": "Captiva",
+   "state": "FL",
+   "latitude": 26.509155,
+   "longitude": -82.18497,
+   "price": 13000000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 148,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 13000000.0,
+   "timeOnZillow": 12873323000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 14.38,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/31845675ce71dd1de8b3f5778b7599c2-zillow_web_48_23.jpg",
+ "info6String": "Leane T Suarez",
+ "brokerName": "John R. Wood Properties",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "ace0c6a3e3c71392c8e3fffbb8afe5e9"
+   },
+   {
+    "photoKey": "6f6930f693a0ce2e71a2a72c9641eb3f"
+   },
+   {
+    "photoKey": "55937fd1a0fc915543051d5eae6f27c7"
+   },
+   {
+    "photoKey": "bb1c7ae6dc2ceb2426a3bd2d2a95423a"
+   },
+   {
+    "photoKey": "646570b3a472b26a00cd68eed2848ee7"
+   },
+   {
+    "photoKey": "f3c60440b45e5e58fb45b457cb1b717e"
+   },
+   {
+    "photoKey": "ef984ed2e46abffe65bc02540f70e70b"
+   },
+   {
+    "photoKey": "059a61518378436d0c9e84549621e542"
+   },
+   {
+    "photoKey": "a374f8e051996a6548bcc9c3b17e526c"
+   },
+   {
+    "photoKey": "d33d768a3b9e892137306696429036bd"
+   },
+   {
+    "photoKey": "e18c871388799034f2759ba22bc83265"
+   },
+   {
+    "photoKey": "819ba9a45dd84095987b50e06f65a4be"
+   },
+   {
+    "photoKey": "959cb007b82e0c7925e79557e5c1d71f"
+   },
+   {
+    "photoKey": "2a4e3aabeccc0ecc97cb2c04f5c9c456"
+   },
+   {
+    "photoKey": "5a302f2ff3b7c2ea2f337e381abab6d7"
+   },
+   {
+    "photoKey": "2dbbb0b6169c749f1ee2e48c1c8f3c84"
+   },
+   {
+    "photoKey": "c64d123c066f0777e93fa1e9ab6bfcba"
+   },
+   {
+    "photoKey": "e8742f1aeeaa99275756be56efb394e6"
+   },
+   {
+    "photoKey": "9b21968ed710a1e016c0cf17470ce927"
+   },
+   {
+    "photoKey": "9621bfd88b81587b74a42e823c26b115"
+   },
+   {
+    "photoKey": "5c9cb39d0a0c04e22a5c6b41a8f6184e"
+   },
+   {
+    "photoKey": "f71f7199ed49d0752e9f0cd55748b65b"
+   },
+   {
+    "photoKey": "03a06fd2cac819c8eff9f384464329d2"
+   },
+   {
+    "photoKey": "f649b207670ddc661b50b5eb49040ec0"
+   },
+   {
+    "photoKey": "810ff35a2efa6e601f19af7db5f2c228"
+   },
+   {
+    "photoKey": "e2c0de5ad286b9cacc66c223dee3034d"
+   },
+   {
+    "photoKey": "339b72c2301726616586be5dea2e4cf5"
+   },
+   {
+    "photoKey": "6f4152bf053769ec0f50eb2e4c505d13"
+   },
+   {
+    "photoKey": "4e1a77a460b11f96f95ae1960b91b778"
+   },
+   {
+    "photoKey": "7665350569ab1e192cd73bb060be11ce"
+   },
+   {
+    "photoKey": "908949dea8287a21f2e29c1143cb7186"
+   },
+   {
+    "photoKey": "5fc8c0acc17ac3b169ec8708b34fc231"
+   },
+   {
+    "photoKey": "7f0ecfbad1c1359eb9e58a67da189e9c"
+   },
+   {
+    "photoKey": "ec2f125d5e40cbf0a3b2f15e8d62b1a0"
+   },
+   {
+    "photoKey": "5a86c0d0e886f7f6c2e87a6118a732ce"
+   },
+   {
+    "photoKey": "28dc68bd36649218c7774543d5df6ee4"
+   },
+   {
+    "photoKey": "c3ca4233dbd125d63a94e077cab7f48f"
+   },
+   {
+    "photoKey": "83ea12f49f338ed9aa4cd6db509846c2"
+   },
+   {
+    "photoKey": "371e6e1376009862bcc472e7dad13036"
+   },
+   {
+    "photoKey": "d37b20f58fa38b48950b4ee0c46c21dd"
+   },
+   {
+    "photoKey": "cb9ce1d5ccbf76d1f0ace9ab1428eee1"
+   },
+   {
+    "photoKey": "8ca175b92b4f51275cc1008f5ed65149"
+   },
+   {
+    "photoKey": "bb5daa808d4ac9cc52d1d61a1948b595"
+   },
+   {
+    "photoKey": "4458d5e3afe695679bfea8c3a295feca"
+   },
+   {
+    "photoKey": "879278727da903b4fd96a391a065984d"
+   },
+   {
+    "photoKey": "24c2fe9a0fac9f2e4eb73eac000195ab"
+   },
+   {
+    "photoKey": "60c790d7faedf290aaf6841d4785e317"
+   },
+   {
+    "photoKey": "d27d3bf886445a38ff811e20ce338032"
+   },
+   {
+    "photoKey": "54d5252ecaa8665b25ac0bf1636faf62"
+   },
+   {
+    "photoKey": "d3715cb225fea100a6fbf2474a0ce428"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,364527L4100600060,KDI DEV FTM LLC,10/19/2026,50000,1,50000.0,2026000281109,01,33913,FORT MYERS,12602,0.2893,LEHIGH ACRES UNIT 10 BLK 60 PB 28 PG 67 LOT 6,"3411 N FEDERAL HIGHWAY #504, FORT LAUDERDALE, FL, 33306"

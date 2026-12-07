@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,26452202000000230,FI BIG A LLC,11/05/2026,38000,1,38000.0,2026000288931,01,33956,SAINT JAMES CITY,31886,0.732,EAGLE LAKE ESTATES AS DESC IN INST #2006-308600 LOT 23,"1217 CAPE CORAL PKWY E, CAPE CORAL, FL, 33904"

@@ -1,0 +1,14 @@
+{
+ "from": "03/01/2026",
+ "to": "03/31/2026",
+ "filter": "FILED",
+ "cases": 108,
+ "wanted": 108,
+ "missing": 0,
+ "failed_docs": 0,
+ "complete": true,
+ "pdfs": 2464,
+ "folder": "C:\\Users\\Owner\\Desktop\\LEE PROBATE\\leads\\2026-03-01_to_2026-03-31",
+ "recycles": 3,
+ "finished": "2026-12-04 15:51:49"
+}

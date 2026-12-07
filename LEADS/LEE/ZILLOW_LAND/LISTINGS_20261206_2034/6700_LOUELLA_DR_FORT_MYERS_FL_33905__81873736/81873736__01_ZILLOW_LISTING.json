@@ -1,0 +1,220 @@
+{
+ "zpid": "81873736",
+ "palsId": "128006_A12057299",
+ "id": "81873736",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/9b5e5a9042123cac44a797be1ede90b8-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/6700-Louella-Dr-Fort-Myers-FL-33905/81873736_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$625,000",
+ "unformattedPrice": 625000,
+ "address": "6700 Louella Dr, Fort Myers, FL 33905",
+ "addressStreet": "6700 Louella Dr",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33905",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "8.5 acres",
+ "latLong": {
+  "latitude": 26.647463,
+  "longitude": -81.78272
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Gated entrances",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 81873736,
+   "streetAddress": "6700 Louella Dr",
+   "zipcode": "33905",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.647463,
+   "longitude": -81.78272,
+   "price": 625000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 109,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 625000.0,
+   "timeOnZillow": 9503159000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 229524.0,
+   "lotAreaValue": 8.5,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "Avanti Way Realty LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "9b5e5a9042123cac44a797be1ede90b8"
+   },
+   {
+    "photoKey": "c3f75061757d7f902e66d7ec4e796b06"
+   },
+   {
+    "photoKey": "71ba930d9f6264594a755e65dee6cb70"
+   },
+   {
+    "photoKey": "35923f7bf839b0d6c6ec30b67f567228"
+   },
+   {
+    "photoKey": "9156a2a77653c14d13fec812a4f79f12"
+   },
+   {
+    "photoKey": "9e6a49d40855b52295a4e4a42c894159"
+   },
+   {
+    "photoKey": "5cbb5d4e832e5cfae97bbe1f4d8b2021"
+   },
+   {
+    "photoKey": "da23459c99cd413fb674284acb37de63"
+   },
+   {
+    "photoKey": "e1d4b0ec0ca9c70b5123a097596b85f2"
+   },
+   {
+    "photoKey": "88cce10294f26d53f10d31f82ffef445"
+   },
+   {
+    "photoKey": "575ec634b6fd1538063f20c6f6af4d7a"
+   },
+   {
+    "photoKey": "1017e5b1a455541ad73509fb92532b81"
+   },
+   {
+    "photoKey": "064addd1feaa0023393cb31d178f047b"
+   },
+   {
+    "photoKey": "66f73c541ba43b8ef6b2bef15c2fe245"
+   },
+   {
+    "photoKey": "70f8faac4d9cbdedc2d98fa91d15edc8"
+   },
+   {
+    "photoKey": "56b7edfeb450132bfb91ddad7db9d8ab"
+   },
+   {
+    "photoKey": "c93c7cec6a2b87522dc1f534ef09698a"
+   },
+   {
+    "photoKey": "f840ace239a5a6316d3a61e984f177ba"
+   },
+   {
+    "photoKey": "c06ce7c845185c75d184bd32eeaea3f5"
+   },
+   {
+    "photoKey": "e374695efa7e2f3c4b078350d7bd162b"
+   },
+   {
+    "photoKey": "4da36341ab9e14b5677836eee6a51d9e"
+   },
+   {
+    "photoKey": "404b4201259a39c119e454c0659978b3"
+   },
+   {
+    "photoKey": "ef376056ea503b5acd7cf7c9bd3d3645"
+   },
+   {
+    "photoKey": "d69052d522a1a93957d4e87cff64d982"
+   },
+   {
+    "photoKey": "c5ca2ac0c0052008ef9baffd62c1ca78"
+   },
+   {
+    "photoKey": "535be011fc0ef54a5cddbf9ce39fb573"
+   },
+   {
+    "photoKey": "9952b8acc59402605c56644b4414b6fb"
+   },
+   {
+    "photoKey": "47576bb9686b56ce0090bac126cf01dc"
+   },
+   {
+    "photoKey": "36e5d31bb503793db9b559a5c09f7bb4"
+   },
+   {
+    "photoKey": "26af265188f05520b712dbc34ff110db"
+   },
+   {
+    "photoKey": "143bc4d858e33ff409713467993c68d4"
+   },
+   {
+    "photoKey": "9334bb67850533d30d9afd24303f3717"
+   },
+   {
+    "photoKey": "f776ed1e33cb55318ef8e5be6aeac969"
+   },
+   {
+    "photoKey": "f8698a24f54301c6491565ecade80879"
+   },
+   {
+    "photoKey": "f25ab746816260cf68e949a8d5328358"
+   },
+   {
+    "photoKey": "5b0931a974e2ba24ebd60b2fa5f01861"
+   },
+   {
+    "photoKey": "ad8ea01839fb73e82c5546f9052aaffe"
+   },
+   {
+    "photoKey": "de229e0c495c53df8912d9654651dfa9"
+   },
+   {
+    "photoKey": "146154255d5f39bb1ea4f640fa24a06c"
+   },
+   {
+    "photoKey": "7e22137e9c8999afc25b2c9282fe7b2e"
+   },
+   {
+    "photoKey": "f42f4be1fa4424315480ac6eec13e151"
+   },
+   {
+    "photoKey": "954c4baf863d9943d215ff3eac404368"
+   },
+   {
+    "photoKey": "7c24133bf92c432b628a963a18dc8300"
+   },
+   {
+    "photoKey": "1856e8017580de037d5139fb16dd2d1c"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

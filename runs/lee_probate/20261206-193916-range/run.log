@@ -1,0 +1,5 @@
+19:40:05 login FAILED (https://matrix.leeclerk.org/Account/Login)
+19:40:05 sign-in refused right now - cooling down and retrying with a fresh browser
+19:40:05   session cut (sign-in refused at start) - recycling the session #1
+19:40:13     browser closed, 0 Akamai cookie(s) cleared from the profile
+19:40:13     cooling 300s, then attempt 1 to get back in

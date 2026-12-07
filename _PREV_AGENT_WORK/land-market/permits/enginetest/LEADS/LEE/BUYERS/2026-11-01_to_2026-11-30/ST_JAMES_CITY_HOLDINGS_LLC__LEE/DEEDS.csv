@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,0345220200000018A,ST JAMES CITY HOLDINGS LLC,09/14/2026,105000,1,105000.0,2026000241293,01,33956,SAINT JAMES CITY,58980,1.354,S 1/2 OF NE 1/4 OF NW 1/4 OF SW 1/4 OF NW 1/4 AKA S 1/2 LOT 18 ISLAND ESTATES,"3542 SAN CARLOS DR, SAINT JAMES CITY, FL, 33956"

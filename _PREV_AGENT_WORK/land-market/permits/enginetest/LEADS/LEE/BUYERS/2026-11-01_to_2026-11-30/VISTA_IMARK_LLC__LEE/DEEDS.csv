@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,114527L3150640160,VISTA IMARK LLC,09/08/2026,10000,1,10000.0,2026000241114,01,33974,LEHIGH ACRES,10219,0.2346,LEHIGH ACRES UNIT 15 BLK 64 PB 15 PG 166 LOT 16,"391 SOFIA LN, LAKE ALFRED, FL, 33850"

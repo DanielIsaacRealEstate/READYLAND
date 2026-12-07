@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002643-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION => $1000",
+  "filed_date": "11/16/2026",
+  "subject_name": "GROSS, SHEILA DEANE",
+  "date_of_death": "03/13/2025",
+  "petitioner_name": "EATON, JAIME LEANDRA",
+  "attorney": "HERNANDEZ, MELISSA M",
+  "attorney_phone": "4075004444",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\GROSS_SHEILA_DEANE__35-2026-CP-002643-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"x7mr7C14ee\", \"dockets\": 6, \"viewable\": 2, \"view_on_request\": [\"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"PAID $345.00 ON RECEIPT 3256508, FULLY PAID\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "EATON, JAIME LEANDRA (Petitioner)",
+  "property": "",
+  "phones": "4075004444",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "GROSS, SHEILA DEANE",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "02/12/1952"
+   },
+   {
+    "name": "EATON, JAIME LEANDRA",
+    "role": "Petitioner",
+    "attorney": "HERNANDEZ, MELISSA M",
+    "attorney_phone": "4075004444",
+    "dob": ""
+   },
+   {
+    "name": "SANCHEZ, DESIREE",
+    "role": "Attorney",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

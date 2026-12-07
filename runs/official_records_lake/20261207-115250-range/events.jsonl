@@ -1,0 +1,26 @@
+{"t": "progress", "done": 0, "total": 1, "msg": "opening the county site", "ts": "11:52:50"}
+{"t": "progress", "done": 0, "total": 8, "msg": "TAX DEED 2026146793", "ts": "11:53:06"}
+{"t": "lead", "record_number": "2026146793", "subject": "CAINANBA LLC", "docs": "1", "ts": "11:53:11"}
+{"t": "progress", "done": 1, "total": 8, "msg": "", "ts": "11:53:11"}
+{"t": "progress", "done": 1, "total": 8, "msg": "TAX DEED 2026141220", "ts": "11:53:11"}
+{"t": "lead", "record_number": "2026141220", "subject": "BEARD VENTURE GROUP LLC", "docs": "1", "ts": "11:53:14"}
+{"t": "progress", "done": 2, "total": 8, "msg": "", "ts": "11:53:14"}
+{"t": "progress", "done": 2, "total": 8, "msg": "TAX DEED 2026141223", "ts": "11:53:14"}
+{"t": "lead", "record_number": "2026141223", "subject": "BEARD VENTURE GROUP LLC", "docs": "1", "ts": "11:53:16"}
+{"t": "progress", "done": 3, "total": 8, "msg": "", "ts": "11:53:16"}
+{"t": "progress", "done": 3, "total": 8, "msg": "TAX DEED 2026146163", "ts": "11:53:16"}
+{"t": "lead", "record_number": "2026146163", "subject": "BEARD VENTURE GROUP LLC", "docs": "1", "ts": "11:53:19"}
+{"t": "progress", "done": 4, "total": 8, "msg": "", "ts": "11:53:19"}
+{"t": "progress", "done": 4, "total": 8, "msg": "TAX DEED 2026146540", "ts": "11:53:19"}
+{"t": "lead", "record_number": "2026146540", "subject": "ARIRA HOLDINGS LLC", "docs": "1", "ts": "11:53:24"}
+{"t": "progress", "done": 5, "total": 8, "msg": "", "ts": "11:53:24"}
+{"t": "progress", "done": 5, "total": 8, "msg": "TAX DEED 2026141453", "ts": "11:53:24"}
+{"t": "lead", "record_number": "2026141453", "subject": "SASSER LAND TRUST", "docs": "1", "ts": "11:53:26"}
+{"t": "progress", "done": 6, "total": 8, "msg": "", "ts": "11:53:26"}
+{"t": "progress", "done": 6, "total": 8, "msg": "TAX DEED 2026141497", "ts": "11:53:26"}
+{"t": "lead", "record_number": "2026141497", "subject": "COOPER ANTHONY B", "docs": "1", "ts": "11:53:29"}
+{"t": "progress", "done": 7, "total": 8, "msg": "", "ts": "11:53:29"}
+{"t": "progress", "done": 7, "total": 8, "msg": "TAX DEED 2026146285", "ts": "11:53:29"}
+{"t": "lead", "record_number": "2026146285", "subject": "TITUS MICHAEL", "docs": "1", "ts": "11:53:31"}
+{"t": "progress", "done": 8, "total": 8, "msg": "", "ts": "11:53:31"}
+{"t": "done", "code": 0, "summary": "8 documents, 8 PDFs saved", "ts": "11:53:31"}

@@ -1,0 +1,108 @@
+{
+ "zpid": "463467912",
+ "palsId": "32138004_2026027727",
+ "id": "463467912",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/27b48a46d8ce4ca203101969efa07b0c-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/5390-Game-Bird-Ln-Bokeelia-FL-33922/463467912_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$559,000",
+ "unformattedPrice": 559000,
+ "address": "5390 Game Bird Ln, Bokeelia, FL 33922",
+ "addressStreet": "5390 Game Bird Ln",
+ "addressCity": "Bokeelia",
+ "addressState": "FL",
+ "addressZipcode": "33922",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "17.15 acres",
+ "latLong": {
+  "latitude": 26.705627,
+  "longitude": -82.15898
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "164 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 463467912,
+   "streetAddress": "5390 Game Bird Ln",
+   "zipcode": "33922",
+   "city": "Bokeelia",
+   "state": "FL",
+   "latitude": 26.705627,
+   "longitude": -82.15898,
+   "price": 559000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 164,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 559000.0,
+   "timeOnZillow": 14184334000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 17.15,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Coldwell Banker Realty",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "27b48a46d8ce4ca203101969efa07b0c"
+   },
+   {
+    "photoKey": "d317e98c287a03b9b0e36669a6ae2709"
+   },
+   {
+    "photoKey": "2c7ac1272af94ede60abd05ef5e41928"
+   },
+   {
+    "photoKey": "fcc1b6860c7b7a5308d18c2c857d804e"
+   },
+   {
+    "photoKey": "25ca67c9f977ec96bd32829b2b1e36a7"
+   },
+   {
+    "photoKey": "25b410a5aa923deba932dc718ff736c3"
+   },
+   {
+    "photoKey": "70766e347f9438493e967561830bdc99"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

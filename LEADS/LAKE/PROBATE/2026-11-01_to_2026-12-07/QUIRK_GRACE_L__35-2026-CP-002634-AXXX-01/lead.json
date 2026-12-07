@@ -1,0 +1,55 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002634-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/13/2026",
+  "subject_name": "QUIRK, GRACE L",
+  "date_of_death": "04/09/2026",
+  "petitioner_name": "BORAK, DAWN MARIE",
+  "attorney": "MILLHORN, ERIC C",
+  "attorney_phone": "3523302273",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\QUIRK_GRACE_L__35-2026-CP-002634-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"bzvRpFpA2Q\", \"dockets\": 31, \"viewable\": 6, \"view_on_request\": [\"NOTICE OF CONFIDENTIAL INFORMATION WITHIN COURT FILING\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"NOTICE OF FILING -\", \"NOTICE OF CONFIDENTIAL INFORMATION WITHIN COURT FILING\", \"INVENTORY OF PERSONAL REPRESENTATIVE\", \"NOTICE REGARDING ORIGINAL WILL\", \"DESIGNATION OF ELECTRONIC MAIL ADDRESS\", \"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"WAIVER OF PRIORITY, CONSENT TO APPOINTMENT OF PERSONAL REPRESENTATIVE, AND WAIVER OF NOTICE AND BOND\", \"CONSENT\", \"CONSENT\", \"AFFIDAVIT OF NO FLORIDA ESTATE TAX DUE\", \"PAID FUNERAL BILL\", \"PAID $400.00 ON RECEIPT 3256030, FULLY PAID\", \"COVER LETTER DATED\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED BOOK 6851 PAGE 1622-1630\", \"LETTERS OF ADMINISTRATION BOOK 6851 PAGE 1555-1555\", \"ORDER AUTHORIZING SALE OF REAL PROPERTY BOOK 6851 PAGE 1556-1556\", \"ORDER ADMITTING WILL TO PROBATE AND APPOINTING PERSONAL REPRESENTATIVE BOOK 6851 PAGE 1590-1590\", \"ERECORDED DOCUMENT - LETTERS OF ADMINISTRATION BOOK 6851 PAGE 1555-1555\", \"ERECORDED DOCUMENT - ORDER AUTHORIZING SALE OF REAL PROPERTY BOOK 6851 PAGE 1556-1556\", \"ERECORDED DOCUMENT - ORDER ADMITTING WILL TO PROBATE AND APPOINTING PERSONAL REPRESENTATIVE BOOK 6851 PAGE 1590-1590\", \"ERECORDED DOCUMENT - ORIGINAL LAST WILL AND TESTAMENT DEPOSITED BOOK 6851 PAGE 1622-1630\", \"COPY REQUEST\", \"PAID $12.00 ON RECEIPT 3259655, FULLY PAID\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "BORAK, DAWN MARIE (Petitioner); BORAK, DAWN MARIE (Personal Representative)",
+  "property": "",
+  "phones": "3523302273",
+  "emails": "",
+  "docs": "6"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "QUIRK, GRACE L",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "04/06/1930"
+   },
+   {
+    "name": "BORAK, DAWN MARIE",
+    "role": "Petitioner",
+    "attorney": "MILLHORN, ERIC C",
+    "attorney_phone": "3523302273",
+    "dob": ""
+   },
+   {
+    "name": "BORAK, DAWN MARIE",
+    "role": "Personal Representative",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

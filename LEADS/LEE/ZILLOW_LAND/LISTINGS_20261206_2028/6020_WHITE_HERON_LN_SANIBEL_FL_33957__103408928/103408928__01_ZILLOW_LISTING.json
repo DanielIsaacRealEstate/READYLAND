@@ -1,0 +1,110 @@
+{
+ "zpid": "103408928",
+ "palsId": "17711002_2260484",
+ "id": "103408928",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/9cac06fef079d29e6e6d1bdbb605d916-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/6020-White-Heron-Ln-Sanibel-FL-33957/103408928_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$4,995,000",
+ "unformattedPrice": 4995000,
+ "address": "6020 White Heron Ln, Sanibel, FL 33957",
+ "addressStreet": "6020 White Heron Ln",
+ "addressCity": "Sanibel",
+ "addressState": "FL",
+ "addressZipcode": "33957",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.15 acres",
+ "latLong": {
+  "latitude": 26.477339,
+  "longitude": -82.17457
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Three adjoining vacant lots",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103408928,
+   "streetAddress": "6020 White Heron Ln",
+   "zipcode": "33957",
+   "city": "Sanibel",
+   "state": "FL",
+   "latitude": 26.477339,
+   "longitude": -82.17457,
+   "price": 4995000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 198,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 4995000.0,
+   "timeOnZillow": 17126300000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 755566.0,
+   "lotAreaValue": 5.15,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/31845675ce71dd1de8b3f5778b7599c2-zillow_web_48_23.jpg",
+ "info6String": "Babs Maughan",
+ "brokerName": "John R. Wood Properties",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "9cac06fef079d29e6e6d1bdbb605d916"
+   },
+   {
+    "photoKey": "2e5b43dfc31f3a5135eafaa133c014ad"
+   },
+   {
+    "photoKey": "d8b45135ddb531e327af0bd80e9834ce"
+   },
+   {
+    "photoKey": "dfcdd1d47e87a6cceadeac299759aea6"
+   },
+   {
+    "photoKey": "c81c29c9c256b3c7b1d90e07eb37878f"
+   },
+   {
+    "photoKey": "5c9adf984ad300db2d88c84650f9899b"
+   },
+   {
+    "photoKey": "2d594f5ace87f1ecb22277c36b5c7a39"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

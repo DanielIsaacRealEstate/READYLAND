@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,124527L1020070160,FALCO INVESTMENT LLC,09/11/2026,21500,1,21500.0,2026000242579,01,33974,LEHIGH ACRES,10001,0.2296,LEHIGH ACRES UNIT 2 BLK 7 PB 15 PG 224 LOT 16,"3661 ANDHILL CRANE DR, LAKELAND, FL, 33811"

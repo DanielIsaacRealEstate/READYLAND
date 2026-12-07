@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "66150602",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "2713 53rd St W, Lehigh Acres, FL 33971",
+  "petitioner_name": "",
+  "petitioner_address": "D House Brokerage Inc",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "2713 53rd St W, Lehigh Acres, FL 33971 (10890.0 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "34995",
+  "flags": "STALE_90D; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2028\\2713_53RD_ST_W_LEHIGH_ACRES_FL_33971__66150602",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/2713-53rd-St-W-Lehigh-Acres-FL-33971/66150602_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 10890.0, \"days_on_market\": 90, \"opening_offer_50pct\": 17497, \"mls_id\": null, \"motivation_score\": 3.0, \"zip\": \"33971\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002646-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/17/2026",
+  "subject_name": "BLOODSWORTH, HUNTER JOSEPH",
+  "date_of_death": "05/09/2026",
+  "petitioner_name": "BLOODSWORTH, DENISE",
+  "attorney": "MURALT, LINDA, MURALT, LINDA",
+  "attorney_phone": "8132721400, 8132721400",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\BLOODSWORTH_HUNTER_JOSEPH__35-2026-CP-002646-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"mM88Xu9KP7\", \"dockets\": 18, \"viewable\": 3, \"view_on_request\": [\"PAID FUNERAL BILL\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"PETITION TO WAIVE BOND OF PERSONAL REPRESENTATIVE\", \"NOTICE REGARDING ORIGINAL WILL\", \"DESIGNATION OF ELECTRONIC MAIL ADDRESS\", \"PAID $400.00 ON RECEIPT 3256964, FULLY PAID\", \"CHECKLIST FOR OPENING FORMAL ADMINISTRATION\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM FROM\", \"COVER LETTER DATED\", \"STATEMENT OF CLAIM SENT\", \"ORDER APPOINTING PERSONAL REP\", \"LETTERS OF ADMINISTRATION BOOK 6857 PAGE 2326-2326\", \"ERECORDED DOCUMENT - LETTERS OF ADMINISTRATION BOOK 6857 PAGE 2326-2326\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "BLOODSWORTH, DENISE (Petitioner); BLOODSWORTH, SEAN (Petitioner); AMERICAN HONDA FINANCE CORPORATION, C/O DCM SERVICES (Interested party); BLOODSWORTH, DENISE (Personal Representative); BLOODSWORTH, SEAN (Personal Representative)",
+  "property": "",
+  "phones": "8132721400",
+  "emails": "",
+  "docs": "3"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "BLOODSWORTH, HUNTER JOSEPH",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "05/20/2002"
+   },
+   {
+    "name": "BLOODSWORTH, DENISE",
+    "role": "Petitioner",
+    "attorney": "MURALT, LINDA",
+    "attorney_phone": "8132721400",
+    "dob": ""
+   },
+   {
+    "name": "BLOODSWORTH, SEAN",
+    "role": "Petitioner",
+    "attorney": "MURALT, LINDA",
+    "attorney_phone": "8132721400",
+    "dob": ""
+   },
+   {
+    "name": "AMERICAN HONDA FINANCE CORPORATION, C/O DCM SERVICES",
+    "role": "Interested party",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "BLOODSWORTH, DENISE",
+    "role": "Personal Representative",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "BLOODSWORTH, SEAN",
+    "role": "Personal Representative",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "row": {
+  "county": "Lee",
+  "state": "FL",
+  "source": "ZILLOW_LAND",
+  "record_number": "2057367223",
+  "record_type": "Land listing",
+  "filed_date": "",
+  "subject_name": "3810 Stringfellow RD, ST. JAMES CITY, FL 33956",
+  "petitioner_name": "",
+  "petitioner_address": "Realty World J. PAVICH R.E.",
+  "attorney": "",
+  "attorney_phone": "",
+  "property": "3810 Stringfellow RD, ST. JAMES CITY, FL 33956 (13.45 ac)",
+  "phones": "",
+  "emails": "",
+  "amount": "2295000",
+  "flags": "STALE_199D; PRICE_CUT; ACREAGE; NO_ATTORNEY_LISTED",
+  "status": "ACTIVE",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LEE\\ZILLOW_LAND\\LISTINGS_20261206_2034\\3810_STRINGFELLOW_RD_ST_JAMES_CITY_FL_33956__2057367223",
+  "docs": "0",
+  "url": "https://www.zillow.com/homedetails/3810-Stringfellow-Rd-Saint-James-City-FL-33956/2057367223_zpid/",
+  "engine": "zillow_land",
+  "extra": "{\"acres\": 13.45, \"days_on_market\": 199, \"opening_offer_50pct\": 1147500, \"mls_id\": null, \"motivation_score\": 9.6, \"zip\": \"33956\"}",
+  "date_of_death": "",
+  "heirs": ""
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [],
+  "decedent_address": ""
+ }
+}

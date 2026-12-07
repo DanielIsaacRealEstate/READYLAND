@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.988419,
+ "lon": -81.52059,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "28-17-28-0100-00B-01100",
+  "OWN_NAME": "STILLING JERRY & JUNE",
+  "OWN_ADDR1": "279 RIVER RD",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "OAK HILL",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 32759,
+  "PHY_ADDR1": "STERLING RD",
+  "PHY_ZIPCD": 32767,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 11007,
+  "JV": 17379,
+  "LND_VAL": 17379,
+  "DOR_UC": "000"
+ }
+}

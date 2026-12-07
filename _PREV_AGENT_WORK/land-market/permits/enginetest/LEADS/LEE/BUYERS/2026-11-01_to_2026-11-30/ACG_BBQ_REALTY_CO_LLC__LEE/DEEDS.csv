@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,174423C4001000060,ACG BBQ REALTY CO LLC,10/13/2026,1600000,1,1600000.0,2026000271329,01,33991,CAPE CORAL,72266,1.659,CORAL SHORES DESC IN PB 80 PGS 77-78 LOT 6,"3060 PEACHTREE RD NW #425, ATLANTA, GA, 30305"

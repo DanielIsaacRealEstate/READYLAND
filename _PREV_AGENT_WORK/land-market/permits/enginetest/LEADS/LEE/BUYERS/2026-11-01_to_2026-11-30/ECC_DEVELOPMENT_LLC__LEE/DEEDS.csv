@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,214425P2140000020,ECC DEVELOPMENT LLC,10/20/2026,15360127,1,15360127.0,2026000276272,01,33916,FORT MYERS,1706245,39.17,EASTWOOD 44 REPLAT AS DESC IN 2025000309127 LOT 2,"2 MIRANOVA PL #910, COLUMBUS, OH, 43215"

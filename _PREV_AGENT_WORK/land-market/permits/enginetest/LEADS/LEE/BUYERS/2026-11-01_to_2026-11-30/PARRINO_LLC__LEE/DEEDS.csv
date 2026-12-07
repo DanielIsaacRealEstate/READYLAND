@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,234427L4060230230,PARRINO LLC,10/23/2026,18500,1,18500.0,2026000285504,01,33936,LEHIGH ACRES,21784,0.5001,LEHIGH ACRES UNIT 6 BLK 23 DB 254 PG 55 LOT 23,"11508 WESTWOOD BLVD APT 316, ORLANDO, FL, 32821"

@@ -1,0 +1,96 @@
+{
+ "zpid": "447017368",
+ "palsId": "670004_222066141",
+ "id": "447017368",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/6488ac0b802d0de8c03771b777198d41-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/8870-8891-De-Lasalle-Academy-Way-Fort-Myers-FL-33912/447017368_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$4,500,000",
+ "unformattedPrice": 4500000,
+ "address": "8870/8891 De LaSalle Academy WAY, FORT MYERS, FL 33912",
+ "addressStreet": "8870/8891 De LaSalle Academy WAY",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33912",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.17 acres",
+ "latLong": {
+  "latitude": 26.549414,
+  "longitude": -81.80937
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "High and dry",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 447017368,
+   "streetAddress": "8870/8891 De LaSalle Academy WAY",
+   "zipcode": "33912",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.549414,
+   "longitude": -81.80937,
+   "price": 4500000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 1555,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 4500000.0,
+   "timeOnZillow": 134433388000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 5.17,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "NRT Commercial LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "6488ac0b802d0de8c03771b777198d41"
+   },
+   {
+    "photoKey": "8519fa1432a0c77ee75ac25afb49db68"
+   },
+   {
+    "photoKey": "66461c3671cb5114d7fa52cc9984e05b"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

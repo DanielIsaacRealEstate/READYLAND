@@ -1,0 +1,10 @@
+22:04:52 portal reachable (scrapling-http, HTTP 200)
+22:05:01 signed in
+22:07:34   submit by click: clicked
+22:08:09   window 10/01/2026..10/31/2026: 444 rows
+22:08:09 kept status FILED: 136 of 444
+22:08:09 2 case(s) to pull
+22:08:10   case page 200 len=70780 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+22:08:10 [1/2] 26-CP-003250 -> AURELIA_CINTRON__26-CP-003250 (7 docs)
+22:08:26   case page 200 len=91441 head='<!DOCTYPE html>\r <html lang="en">\r <head>\r     <meta charset="utf-8" /'
+22:08:26 [2/2] 26-CP-003234 -> THEODORE_MINASSIAN__26-CP-003234 (11 docs)

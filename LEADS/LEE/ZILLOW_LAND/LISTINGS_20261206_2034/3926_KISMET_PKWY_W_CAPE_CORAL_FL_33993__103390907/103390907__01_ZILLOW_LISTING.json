@@ -1,0 +1,124 @@
+{
+ "zpid": "103390907",
+ "palsId": "32138004_2025025133",
+ "id": "103390907",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/e0fdc9aa8af3016def7a34ac14051d4c-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/3926-Kismet-Pkwy-W-Cape-Coral-FL-33993/103390907_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$6,650,000",
+ "unformattedPrice": 6650000,
+ "address": "3926 Kismet Pkwy W, Cape Coral, FL 33993",
+ "addressStreet": "3926 Kismet Pkwy W",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33993",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "17 acres",
+ "latLong": {
+  "latitude": 26.696484,
+  "longitude": -82.056786
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "339 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103390907,
+   "streetAddress": "3926 Kismet Pkwy W",
+   "zipcode": "33993",
+   "city": "Cape Coral",
+   "state": "FL",
+   "latitude": 26.696484,
+   "longitude": -82.056786,
+   "price": 6650000.0,
+   "datePriceChanged": 1778223600000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 339,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 6650000.0,
+   "priceChange": -210700,
+   "timeOnZillow": 29292270000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 295787.0,
+   "lotAreaValue": 17.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "The Keyes Company",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "e0fdc9aa8af3016def7a34ac14051d4c"
+   },
+   {
+    "photoKey": "270f354bb43df0b63bb9c83cffea420b"
+   },
+   {
+    "photoKey": "290f49fc95d3e7acad174b287f883c33"
+   },
+   {
+    "photoKey": "8bb929ccb28cda448a9639380225b635"
+   },
+   {
+    "photoKey": "5be7a340fa598c2b30681e51f6322f7b"
+   },
+   {
+    "photoKey": "1c580f2f950f3df464b5e2eb2f106a25"
+   },
+   {
+    "photoKey": "a784206fb3d99f915950dd02b85aca6b"
+   },
+   {
+    "photoKey": "a0238767a018325fb6010e483e585659"
+   },
+   {
+    "photoKey": "643a8b31de0db5a5e30ccbf08e9bee58"
+   },
+   {
+    "photoKey": "b2c51d21a3846320c3a0f51ff60d5943"
+   },
+   {
+    "photoKey": "033062a6797fd3a212138950673db6cf"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

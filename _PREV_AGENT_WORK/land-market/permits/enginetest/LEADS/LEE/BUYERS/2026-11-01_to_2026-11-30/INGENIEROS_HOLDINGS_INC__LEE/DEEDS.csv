@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,254322C3051800350,INGENIEROS HOLDINGS INC,09/14/2026,54000,1,54000.0,2026000240746,01,33993,CAPE CORAL,10001,0.2296,CAPE CORAL UNIT 83 BLK 5180 PB 23 PG 46 LOTS 35 + 36,"2210 CLEVELAND AVE, FORT MYERS, FL, 33901"

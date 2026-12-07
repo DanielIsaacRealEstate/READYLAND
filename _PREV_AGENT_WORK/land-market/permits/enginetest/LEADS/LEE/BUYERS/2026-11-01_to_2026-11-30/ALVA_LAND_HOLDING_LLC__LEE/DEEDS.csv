@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,29432700000130000,ALVA LAND HOLDING LLC,09/09/2026,155100,1,155100.0,2026000243100,01,,ALVA,426888,9.8,NW 1/4 OF SE 1/4 OF SE 1/4,"1290 WESTON RD #201, WESTON, FL, 33326"

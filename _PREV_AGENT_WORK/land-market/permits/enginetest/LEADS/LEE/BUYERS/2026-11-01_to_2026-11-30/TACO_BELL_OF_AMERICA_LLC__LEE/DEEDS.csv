@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,30432504000000030,TACO BELL OF AMERICA LLC,09/17/2026,1175000,1,1175000.0,2026000255768,01,,NORTH FORT MYERS,49963,1.147,ENCLAVES AT EAGLE LANDING AS DESC IN INST #2011000173496 LOT 3,"1 GLEN BELL WAY MD 518, IRVINE, CA, 92618"

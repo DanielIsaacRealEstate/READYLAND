@@ -1,0 +1,10 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "22:23:21"}
+{"t": "progress", "done": 0, "total": 0, "msg": "searching probate filed 12/01/2026..12/02/2026", "ts": "22:23:27"}
+{"t": "progress", "done": 0, "total": 6, "msg": "26-CP-003527 Peter Jon Secure", "ts": "22:24:12"}
+{"t": "progress", "done": 1, "total": 6, "msg": "26-CP-003528 Paulette C Weathers", "ts": "22:24:12"}
+{"t": "progress", "done": 2, "total": 6, "msg": "26-CP-003529 Manuel R Roman", "ts": "22:24:12"}
+{"t": "progress", "done": 3, "total": 6, "msg": "26-CP-003531 John Edward Mayr", "ts": "22:24:12"}
+{"t": "progress", "done": 4, "total": 6, "msg": "26-CP-003532 Linda E. Halliburton", "ts": "22:24:12"}
+{"t": "progress", "done": 5, "total": 6, "msg": "26-CP-003533 MARY NAN ELLIS", "ts": "22:24:12"}
+{"t": "progress", "done": 6, "total": 6, "msg": "done", "ts": "22:24:12"}
+{"t": "done", "code": 0, "summary": "0 case(s) pulled now, 6 of 6 complete with all documents (6 were already pulled in an earlier run, so nothing was downloaded twice)", "ts": "22:24:12"}

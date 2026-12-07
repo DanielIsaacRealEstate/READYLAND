@@ -1,0 +1,118 @@
+{
+ "zpid": "340009164",
+ "palsId": "128006_A12038876",
+ "id": "340009164",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/4ede67f228538e498d7f60cda5aa42b8-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/430-Scottsdale-St-Lehigh-Acres-FL-33974/340009164_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$230,000",
+ "unformattedPrice": 230000,
+ "address": "430 Scottsdale St, Lehigh Acres, FL 33974",
+ "addressStreet": "430 Scottsdale St",
+ "addressCity": "Lehigh Acres",
+ "addressState": "FL",
+ "addressZipcode": "33974",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5 acres",
+ "latLong": {
+  "latitude": 26.538237,
+  "longitude": -81.63023
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Significant acreage",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 340009164,
+   "streetAddress": "430 Scottsdale St",
+   "zipcode": "33974",
+   "city": "Lehigh Acres",
+   "state": "FL",
+   "latitude": 26.538237,
+   "longitude": -81.63023,
+   "price": 230000.0,
+   "datePriceChanged": 1785740400000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 171,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 230000.0,
+   "priceChange": -30000,
+   "timeOnZillow": 14859823000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 101261.0,
+   "lotAreaValue": 5.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/a8b02d5ac61ac8b9a11bda64382b4f89-zillow_web_48_23.jpg",
+ "brokerName": "Florida Realty of Miami Corp",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "4ede67f228538e498d7f60cda5aa42b8"
+   },
+   {
+    "photoKey": "2fa448e72de2e4c4ee903576150b9c87"
+   },
+   {
+    "photoKey": "d28640da19085952a158bd548fdccebf"
+   },
+   {
+    "photoKey": "accf739ab4e72d291ee36e0b8e74ed71"
+   },
+   {
+    "photoKey": "02d915adc46db84ed1593bb0b0434903"
+   },
+   {
+    "photoKey": "52d06e33391a34954c1dea674daaf4c6"
+   },
+   {
+    "photoKey": "2bff445a2937e9ee53381b8dcd0b2ac5"
+   },
+   {
+    "photoKey": "2be45ee250616b1147d09bfeddc8978b"
+   },
+   {
+    "photoKey": "fad071bc2c4bd00919fe6010b75dd8d2"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

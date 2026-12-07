@@ -1,0 +1,62 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002650-AXXX-01",
+  "record_type": "FORMAL ADMINISTRATION",
+  "filed_date": "11/17/2026",
+  "subject_name": "WRIGHT, RALPH GEORGE",
+  "date_of_death": "06/17/2026",
+  "petitioner_name": "GONSALVES, CATHY M",
+  "attorney": "FLICK, JAMES M, HANNA, CATHERINE P",
+  "attorney_phone": "4077450609, 4075819800",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\WRIGHT_RALPH_GEORGE__35-2026-CP-002650-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST",
+  "extra": "{\"sid\": \"Pl44etrX4L\", \"dockets\": 11, \"viewable\": 2, \"view_on_request\": [\"OATH OF PERSONAL REPRESENTATIVE - DESIGNATION RESIDENT AGENT AND ACCEPTANCE\", \"AFFIDAVIT OF SURVIVING HEIRS\", \"NOTICE REGARDING ORIGINAL WILL\", \"PAID $400.00 ON RECEIPT 3257019, FULLY PAID\", \"CAVEAT BY\", \"NOTICE OF TRUST FILED\", \"OATH OF WITNESS TO WILL\", \"OATH OF WITNESS TO WILL\", \"FORMAL NOTICE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "GONSALVES, CATHY M (Petitioner); WRIGHT, SUZANNE W (Interested party); GONSALVES, CATHY M. (Trustee)",
+  "property": "",
+  "phones": "4077450609; 4075819800",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "WRIGHT, RALPH GEORGE",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   },
+   {
+    "name": "GONSALVES, CATHY M",
+    "role": "Petitioner",
+    "attorney": "FLICK, JAMES M",
+    "attorney_phone": "4077450609",
+    "dob": ""
+   },
+   {
+    "name": "WRIGHT, SUZANNE W",
+    "role": "Interested party",
+    "attorney": "HANNA, CATHERINE P",
+    "attorney_phone": "4075819800",
+    "dob": ""
+   },
+   {
+    "name": "GONSALVES, CATHY M.",
+    "role": "Trustee",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

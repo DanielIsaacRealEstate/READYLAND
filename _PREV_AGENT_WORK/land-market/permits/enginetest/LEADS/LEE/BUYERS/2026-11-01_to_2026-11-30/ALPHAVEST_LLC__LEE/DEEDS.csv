@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,014526L3111180130,ALPHAVEST LLC,10/20/2026,22119,1,22119.0,2026000277417,11,33976,LEHIGH ACRES,10890,0.25,LEHIGH ACRES UNIT 11 BLK 118 PB 15 PG 93 LOT 13 LESS SUBSURFACE RIGHTS ASSESSED ,"11325 VIA ANDIAMO, WINDERMERE, FL, 34786"

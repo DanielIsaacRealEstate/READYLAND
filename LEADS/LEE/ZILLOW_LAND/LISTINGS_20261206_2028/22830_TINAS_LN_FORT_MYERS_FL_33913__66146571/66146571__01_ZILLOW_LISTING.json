@@ -1,0 +1,91 @@
+{
+ "zpid": "66146571",
+ "palsId": "32138004_2026012986",
+ "id": "66146571",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/eea659178576acee0057bfbaa5a8064a-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/22830-Tinas-Ln-Fort-Myers-FL-33913/66146571_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$215,000",
+ "unformattedPrice": 215000,
+ "address": "22830 Tinas Ln, Fort Myers, FL 33913",
+ "addressStreet": "22830 Tinas Ln",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33913",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.99 acres",
+ "latLong": {
+  "latitude": 26.496473,
+  "longitude": -81.582436
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Spacious piece of land",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 66146571,
+   "streetAddress": "22830 Tinas Ln",
+   "zipcode": "33913",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.496473,
+   "longitude": -81.582436,
+   "price": 215000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 264,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 215000.0,
+   "timeOnZillow": 22875958000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 145218.0,
+   "lotAreaValue": 5.99,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Passkey Realty LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "eea659178576acee0057bfbaa5a8064a"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

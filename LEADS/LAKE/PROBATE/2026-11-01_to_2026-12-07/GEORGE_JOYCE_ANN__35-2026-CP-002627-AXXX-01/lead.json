@@ -1,0 +1,48 @@
+{
+ "row": {
+  "record_number": "35-2026-CP-002627-AXXX-01",
+  "record_type": "SUMMARY ADMINISTRATION < $1000",
+  "filed_date": "11/13/2026",
+  "subject_name": "GEORGE, JOYCE ANN",
+  "date_of_death": "10/25/2024",
+  "petitioner_name": "HOOKS, KHAWAN E",
+  "attorney": "DAVID, R. NADINE",
+  "attorney_phone": "3523542654",
+  "status": "OPEN",
+  "folder_path": "C:\\Users\\Owner\\Desktop\\READYLAND\\LEADS\\LAKE\\PROBATE\\2026-11-01_to_2026-12-07\\GEORGE_JOYCE_ANN__35-2026-CP-002627-AXXX-01",
+  "url": "https://courtrecords.lakecountyclerk.org/",
+  "flags": "VIEW_ON_REQUEST; SUMMARY_ADMIN",
+  "extra": "{\"sid\": \"do7dYsV2MY\", \"dockets\": 12, \"viewable\": 2, \"view_on_request\": [\"PETITION TO DETERMINE HOMESTEAD - REAL PROPERTY\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"JOINDER, WAIVER AND CONSENT\", \"PAID $235.00 ON RECEIPT 3255973, FULLY PAID\", \"ORIGINAL LAST WILL AND TESTAMENT DEPOSITED\", \"COVER LETTER DATED\", \"DEATH CERTIFICATE\"], \"missing_docs\": []}",
+  "county": "Lake",
+  "state": "FL",
+  "source": "PROBATE",
+  "engine": "lake_probate",
+  "petitioner_address": "",
+  "heirs": "HOOKS, KHAWAN E (Petitioner)",
+  "property": "",
+  "phones": "3523542654",
+  "emails": "",
+  "docs": "2"
+ },
+ "info": {
+  "assets_text": "",
+  "beneficiaries_text": "",
+  "parties": [
+   {
+    "name": "GEORGE, JOYCE ANN",
+    "role": "Deceased",
+    "attorney": "",
+    "attorney_phone": "",
+    "dob": "10/21/1956"
+   },
+   {
+    "name": "HOOKS, KHAWAN E",
+    "role": "Petitioner",
+    "attorney": "DAVID, R. NADINE",
+    "attorney_phone": "3523542654",
+    "dob": ""
+   }
+  ],
+  "decedent_address": ""
+ }
+}

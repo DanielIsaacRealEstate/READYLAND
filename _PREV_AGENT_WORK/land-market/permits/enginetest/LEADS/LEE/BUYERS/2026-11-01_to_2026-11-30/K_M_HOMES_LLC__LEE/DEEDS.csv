@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,194624W3004510220,K & M HOMES LLC,09/29/2026,800000,1,800000.0,2026000257696,01,33931,FORT MYERS BEACH,7318,0.168,HILLS T P SUBD PB 3 PG 84 PT LOT 31 AKA NLY 67 FT LOT 22 TROPICAL SH UNREC,"909 BELGRADE LN, PLATTSMOUTH, NE, 68048"

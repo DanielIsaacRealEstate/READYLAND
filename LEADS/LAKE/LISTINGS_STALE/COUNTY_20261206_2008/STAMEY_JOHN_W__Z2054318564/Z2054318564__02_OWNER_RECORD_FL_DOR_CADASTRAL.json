@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.596973,
+ "lon": -81.84407,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "06-22-25-0004-000-01100",
+  "OWN_NAME": "STAMEY JOHN W",
+  "OWN_ADDR1": "506 AVENUE C SE",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "WINTER HAVEN",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 33880,
+  "PHY_ADDR1": "6641 WYNN LN",
+  "PHY_ZIPCD": 34736,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 60499,
+  "JV": 179800,
+  "LND_VAL": 179800,
+  "DOR_UC": "000"
+ }
+}

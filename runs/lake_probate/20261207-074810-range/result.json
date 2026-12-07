@@ -1,0 +1,13 @@
+{
+ "code": 4,
+ "leads": 68,
+ "summary": "68 pulled this run; 72 of 129 case(s) complete; 0 document(s) and 57 case(s) still missing - pick RESUME to finish (see errors.csv)",
+ "errors": 57,
+ "finished": "2026-12-07 11:58:09",
+ "cases": 129,
+ "complete": 72,
+ "newly_pulled": 68,
+ "already_pulled": 4,
+ "view_on_request": 692,
+ "documents": 130
+}

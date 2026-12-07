@@ -1,0 +1,2 @@
+{"t": "progress", "done": 1, "total": 1, "msg": "LEECO export 1995-01-01..1995-01-07: 124 records", "ts": "20:22:51"}
+{"t": "done", "code": 0, "summary": "Lee: no permits and no lot deeds found for 1995-01-01..1995-01-07 (zero results - try a wider date range). Lee: 0 SFR permits, 0 lot deeds to entities, 0 buyers (0 small/mid). Workbook: C:\\Users\\Owner\\Desktop\\READYLAND\\cache\\test_buyers_lee\\LEADS\\LEE\\BUYERS\\zero\\BUYERS_LEE.xlsx", "ts": "20:22:54"}

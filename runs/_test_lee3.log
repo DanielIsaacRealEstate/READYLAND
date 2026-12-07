@@ -1,0 +1,8 @@
+[90m  run folder: C:\Users\Owner\Desktop\READYLAND\runs\lee_probate\20261206-195731-range[0m
+[90m  leads go to: C:\Users\Owner\Desktop\READYLAND\LEADS\LEE\PROBATE\2026-12-01_to_2026-12-02[0m
+
+  [2026-12-06 19:57:43] INFO: Fetched (200) <GET https://matrix.leeclerk.org/> (referer: https://www.google.com/)
+  19:57:44 portal reachable (scrapling-http, HTTP 200)
+  [92m[..................................][0m [90m00:10[0m [96mstarting Chrome (private profile)[0m
+  [91m19:58:21 login FAILED (https://matrix.leeclerk.org/Account/Login)[0m
+  19:58:21   finish the sign-in in the window - waiting up to 10 minutes

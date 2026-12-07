@@ -1,0 +1,99 @@
+{
+ "zpid": "450620210",
+ "palsId": "32138004_225009324",
+ "id": "450620210",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/c082e2103830a9a7367ea1a9c87a2cc8-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Beal-Ln-North-Fort-Myers-FL-33917/450620210_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$700,000",
+ "unformattedPrice": 700000,
+ "address": "Beal Ln, North Fort Myers, FL 33917",
+ "addressStreet": "Beal Ln",
+ "addressCity": "North Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33917",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "19.57 acres",
+ "latLong": {
+  "latitude": 26.762932,
+  "longitude": -81.79267
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Expansive space",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 450620210,
+   "streetAddress": "Beal Ln",
+   "zipcode": "33917",
+   "city": "North Fort Myers",
+   "state": "FL",
+   "latitude": 26.762932,
+   "longitude": -81.79267,
+   "price": 700000.0,
+   "datePriceChanged": 1779346800000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 681,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 700000.0,
+   "priceChange": -100000,
+   "timeOnZillow": 58918549000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 19.575,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Anchored Realty Of SWFL LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "c082e2103830a9a7367ea1a9c87a2cc8"
+   },
+   {
+    "photoKey": "a70c4904329fd1ac24ced175a35fc149"
+   },
+   {
+    "photoKey": "cffb4aa9ae8d4b57f6e780d6b82c43fb"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

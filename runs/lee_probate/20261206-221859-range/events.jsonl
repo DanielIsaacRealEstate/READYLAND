@@ -1,0 +1,4 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "22:19:03"}
+{"t": "progress", "done": 0, "total": 0, "msg": "searching probate filed 11/22/2026..11/22/2026", "ts": "22:19:09"}
+{"t": "progress", "done": 0, "total": 0, "msg": "done", "ts": "22:19:54"}
+{"t": "done", "code": 0, "summary": "0 matching cases - nothing to pull (this is a real empty result, the search page loaded fine)", "ts": "22:19:54"}

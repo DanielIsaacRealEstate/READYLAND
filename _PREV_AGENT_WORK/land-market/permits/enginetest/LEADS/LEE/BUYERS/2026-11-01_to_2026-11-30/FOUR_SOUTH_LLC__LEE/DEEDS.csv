@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,334423C1058900320,FOUR SOUTH LLC,10/23/2026,150000,1,150000.0,2026000279481,01,33914,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 92 BLK 5890 PB 25 PG 31 LOTS 32 + 33,"2999 NE 191ST ST #402, AVENTURA, FL, 33180"

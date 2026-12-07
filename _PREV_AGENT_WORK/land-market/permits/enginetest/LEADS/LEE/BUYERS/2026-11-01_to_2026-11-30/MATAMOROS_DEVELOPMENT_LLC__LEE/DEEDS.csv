@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,244427L1070280160,MATAMOROS DEVELOPMENT LLC,10/27/2026,22000,1,22000.0,2026000288456,01,33972,LEHIGH ACRES,21784,0.5001,LEHIGH ACRES UNIT 7 BLK 28 DB 254 PG 50 LOT 16,"6835 W 10TH AVE, HIALEAH, FL, 33014"

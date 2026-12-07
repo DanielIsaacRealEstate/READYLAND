@@ -1,0 +1,2 @@
+{"t": "progress", "done": 0, "total": 0, "msg": "starting Chrome (private profile)", "ts": "21:45:00"}
+{"t": "done", "code": 1, "summary": "unexpected error: Exception: \n                ---------------------\n                Failed to connect to browser\n                ---------------------\n                One of the causes coul - RESUME; if it repeats, send the log to Grok Bot.", "ts": "21:45:24"}

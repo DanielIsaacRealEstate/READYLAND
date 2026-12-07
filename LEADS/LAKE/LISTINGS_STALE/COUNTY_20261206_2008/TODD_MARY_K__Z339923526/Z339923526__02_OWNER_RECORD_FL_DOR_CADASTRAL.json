@@ -1,0 +1,22 @@
+{
+ "source": "https://services9.arcgis.com/Gh9awoU677aKree0/arcgis/rest/services/Florida_Statewide_Cadastral/FeatureServer/0/query",
+ "lat": 28.818384,
+ "lon": -81.62687,
+ "record": {
+  "CO_NO": 45,
+  "PARCEL_ID": "21-19-27-0050-000-10500",
+  "OWN_NAME": "TODD MARY K",
+  "OWN_ADDR1": "PO BOX 871",
+  "OWN_ADDR2": " ",
+  "OWN_CITY": "DELAND",
+  "OWN_STATE": "FL",
+  "OWN_ZIPCD": 32721,
+  "PHY_ADDR1": "KAREN DR",
+  "PHY_ZIPCD": 32757,
+  "ASMNT_YR": 2026,
+  "LND_SQFOOT": 5220,
+  "JV": 8000,
+  "LND_VAL": 8000,
+  "DOR_UC": "000"
+ }
+}

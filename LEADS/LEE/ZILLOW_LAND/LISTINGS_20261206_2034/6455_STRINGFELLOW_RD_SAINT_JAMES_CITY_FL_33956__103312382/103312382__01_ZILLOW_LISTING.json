@@ -1,0 +1,190 @@
+{
+ "zpid": "103312382",
+ "palsId": "32138004_225053010",
+ "id": "103312382",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/ad1e190aff79f6f55b866919139e0278-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/6455-Stringfellow-Rd-Saint-James-City-FL-33956/103312382_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$575,000",
+ "unformattedPrice": 575000,
+ "address": "6455 Stringfellow Rd, Saint James City, FL 33956",
+ "addressStreet": "6455 Stringfellow Rd",
+ "addressCity": "Saint James City",
+ "addressState": "FL",
+ "addressZipcode": "33956",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.33 acres",
+ "latLong": {
+  "latitude": 26.554926,
+  "longitude": -82.10033
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Price cut: $24,000 (11/13)",
+ "contentType": "priceCut",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 103312382,
+   "streetAddress": "6455 Stringfellow Rd",
+   "zipcode": "33956",
+   "city": "Saint James City",
+   "state": "FL",
+   "latitude": 26.554926,
+   "longitude": -82.10033,
+   "price": 575000.0,
+   "datePriceChanged": 1794556800000,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 550,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "priceReduction": "$24,000 (Nov 13)",
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 575000.0,
+   "priceChange": -24000,
+   "timeOnZillow": 47531571000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 247664.0,
+   "lotAreaValue": 5.335,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Whitetail Properties Real Estate LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "ad1e190aff79f6f55b866919139e0278"
+   },
+   {
+    "photoKey": "ad90738f8168330169fd71716c0f6dbe"
+   },
+   {
+    "photoKey": "4972ef5b72609d39ed45afc4f9c56257"
+   },
+   {
+    "photoKey": "4ac8fa6dc0d440c19db949ef842ba81b"
+   },
+   {
+    "photoKey": "67a36f0a3453a6cbeca1eb5cfaf39c4f"
+   },
+   {
+    "photoKey": "482ca697a5aa760c333dcc5341785364"
+   },
+   {
+    "photoKey": "c57428995e7096c57d3d941aa1ef27f0"
+   },
+   {
+    "photoKey": "f6c7360f3ebeb83839428d870f807748"
+   },
+   {
+    "photoKey": "f9b08da4df5c2ea84cc98dedad886216"
+   },
+   {
+    "photoKey": "38bf22599a8a161eadc9c2aeb5f24d93"
+   },
+   {
+    "photoKey": "9d8b3e46a38c55d4040f1c0b707aba04"
+   },
+   {
+    "photoKey": "d42a22ea0dd3cd763321a3a2edafa2d9"
+   },
+   {
+    "photoKey": "26bf4a32a7faa3148335a6ca76e5164b"
+   },
+   {
+    "photoKey": "f313f2e043dec266406f0d986e52ea57"
+   },
+   {
+    "photoKey": "4bc40392d12e9d18e2ada6b33ad070e6"
+   },
+   {
+    "photoKey": "0d65a4763a5605e993d9170164955004"
+   },
+   {
+    "photoKey": "b651b860690ec419e19cd66274b051d9"
+   },
+   {
+    "photoKey": "2bfaa46187a0bdfa919c76fa208773ab"
+   },
+   {
+    "photoKey": "19f40f7011cb3e547e9f3ec26210f90b"
+   },
+   {
+    "photoKey": "f25be69baeefe7b087944790431518e7"
+   },
+   {
+    "photoKey": "6f5de2a229e82a10ab02e63040675f2c"
+   },
+   {
+    "photoKey": "f60c927e28217d70a6f4191e11e262af"
+   },
+   {
+    "photoKey": "5ba4e3cb373cf62e54c458e57e568bef"
+   },
+   {
+    "photoKey": "63bfc3735fa946a9a9bf44eae5e9cfd8"
+   },
+   {
+    "photoKey": "7567ae9694e4890762b43c7b238bd275"
+   },
+   {
+    "photoKey": "d4bb59222e928eb33f224ab48ae4d517"
+   },
+   {
+    "photoKey": "4a61d76ad373804f18ec7ff52f0d05c7"
+   },
+   {
+    "photoKey": "299051c8f6278320d07f5f78052dc15a"
+   },
+   {
+    "photoKey": "64c661bb25019f2a2f03221518ff9883"
+   },
+   {
+    "photoKey": "a3faf72221c2f022132f75f053c5fbb4"
+   },
+   {
+    "photoKey": "77c77189eddc9c17c95b7f4e4da61d68"
+   },
+   {
+    "photoKey": "1036addcf6ebfa048734e62e5762566b"
+   },
+   {
+    "photoKey": "efd744558e9f4e7de18acfb897c268c8"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

@@ -1,0 +1,20 @@
+20:08:27 == Realtor.com / Redfin check (Scrapling all tiers, no captcha solving)
+20:08:29   blocked at tier 1 - escalating to Scrapling StealthyFetcher
+20:10:55   fetch error (TimeoutError, tier 2) Page.goto: Timeout 60000ms exceeded.
+Call log:
+  - navigatin - retry in 7s
+20:11:05   Realtor.com refused this PC (could not load https://www.realtor.com/realestateandhomes-search/Lake-County_FL/type- afte) - skipped this run, no captcha solving
+20:11:08   blocked at tier 1 - escalating to Scrapling StealthyFetcher
+20:11:27   blocked at tier 2 - escalating to Camoufox
+20:11:29   Redfin refused this PC (bot check / HTTP 405 on https://www.redfin.com/county/464/FL/Lee-County/filter/property-ty) - skipped this run, no captcha solving
+20:11:29 == Lake County
+20:11:56   Zillow: 616 land listings
+20:12:26   LandWatch: 607 land listings
+20:12:26   15 listings to check (1144 total after acreage filter)
+20:13:09   blocked at tier 1 - escalating to Scrapling StealthyFetcher
+20:16:18 == Realtor.com / Redfin check (Scrapling all tiers, no captcha solving)
+20:16:18 == Lake County
+20:16:18   Zillow: 616 land listings
+20:16:18   LandWatch: 607 land listings
+20:16:18   15 listings to check (1144 total after acreage filter)
+20:17:13   saved C:\Users\Owner\Desktop\READYLAND\LEADS\LAKE\LISTINGS_STALE\LISTINGS_STALE_LAKE.xlsx (15 listings, 10 agents)

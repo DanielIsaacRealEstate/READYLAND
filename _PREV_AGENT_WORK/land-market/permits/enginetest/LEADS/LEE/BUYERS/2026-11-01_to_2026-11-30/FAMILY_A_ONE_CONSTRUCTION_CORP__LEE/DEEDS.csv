@@ -1,0 +1,2 @@
+source,portal_url,parcel,buyer,deed_date,price,parcels_on_deed,price_per_lot,or_instrument,qual_code,zip,city,lot_sqft,lot_acres,legal,buyer_mailing
+Lee County GIS parcel layer (Property Appraiser sales),https://gismapserver.leegov.com/gisserver910/rest/services/Layers/ParcelAddress/MapServer/0,024423C4026460050,FAMILY A ONE CONSTRUCTION CORP,10/26/2026,43000,1,43000.0,2026000287274,01,33993,CAPE CORAL,10019,0.23,CAPE CORAL UNIT 38 BLK 2646 PB 16 PG 91 LOTS 5 + 6,"519 NW 11TH ST, CAPE CORAL, FL, 33993"

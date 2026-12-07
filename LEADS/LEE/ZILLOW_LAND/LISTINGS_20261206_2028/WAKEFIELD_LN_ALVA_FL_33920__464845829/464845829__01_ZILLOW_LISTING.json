@@ -1,0 +1,108 @@
+{
+ "zpid": "464845829",
+ "palsId": "32138004_2026029156",
+ "id": "464845829",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/940d694e0404a5b68584065bbb249414-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/Wakefield-Ln-Alva-FL-33920/464845829_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$899,000",
+ "unformattedPrice": 899000,
+ "address": "Wakefield Ln, Alva, FL 33920",
+ "addressStreet": "Wakefield Ln",
+ "addressCity": "Alva",
+ "addressState": "FL",
+ "addressZipcode": "33920",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "40 acres",
+ "latLong": {
+  "latitude": 26.69295,
+  "longitude": -81.5886
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "152 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 464845829,
+   "streetAddress": "Wakefield Ln",
+   "zipcode": "33920",
+   "city": "Alva",
+   "state": "FL",
+   "latitude": 26.69295,
+   "longitude": -81.5886,
+   "price": 899000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 152,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 899000.0,
+   "timeOnZillow": 13144214000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 40.0,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "LSI Companies Inc.",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "940d694e0404a5b68584065bbb249414"
+   },
+   {
+    "photoKey": "8830559a06cb4079063cbaac2e2e4f43"
+   },
+   {
+    "photoKey": "d2a820dba28badaa3fc5c40804916dc2"
+   },
+   {
+    "photoKey": "08801803465bf6de7958ae8d2eaacf75"
+   },
+   {
+    "photoKey": "673f9b7d7d9887c7c9dd4efe0c0cfd71"
+   },
+   {
+    "photoKey": "30da67a35b8618f9b0775c4a00fa0ddc"
+   },
+   {
+    "photoKey": "6488bd59fc6fc3759b2224c78a4b51d6"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

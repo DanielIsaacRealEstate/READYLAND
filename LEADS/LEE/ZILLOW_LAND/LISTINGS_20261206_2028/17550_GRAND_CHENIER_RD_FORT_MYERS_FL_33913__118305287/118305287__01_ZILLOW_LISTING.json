@@ -1,0 +1,106 @@
+{
+ "zpid": "118305287",
+ "palsId": "32138004_2026009351",
+ "id": "118305287",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/fdfb8f3c956f8fdd0d168887da284a8a-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/17550-Grand-Chenier-Rd-Fort-Myers-FL-33913/118305287_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$799,999",
+ "unformattedPrice": 799999,
+ "address": "17550 Grand Chenier Rd, Fort Myers, FL 33913",
+ "addressStreet": "17550 Grand Chenier Rd",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33913",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "20.09 acres",
+ "latLong": {
+  "latitude": 26.486519,
+  "longitude": -81.578125
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Tranquil private pond",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 118305287,
+   "streetAddress": "17550 Grand Chenier Rd",
+   "zipcode": "33913",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.486519,
+   "longitude": -81.578125,
+   "price": 799999.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 287,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 799999.0,
+   "timeOnZillow": 24800416000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "taxAssessedValue": 154400.0,
+   "lotAreaValue": 20.09,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/08436b788d03730fec0863458d7e95da-zillow_web_48_23.jpg",
+ "brokerName": "Real Broker, LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "fdfb8f3c956f8fdd0d168887da284a8a"
+   },
+   {
+    "photoKey": "79f218f6292d01c995034ebfa40c0cf4"
+   },
+   {
+    "photoKey": "5b9da14615ee145f4ab1d6202dcfac28"
+   },
+   {
+    "photoKey": "3e548deb26d3488e782c2d92dc9f4145"
+   },
+   {
+    "photoKey": "ef5b8c15dcad112f72efc89ce3e735c9"
+   },
+   {
+    "photoKey": "2d90508bbce20ebcf35f162dcd2eca38"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

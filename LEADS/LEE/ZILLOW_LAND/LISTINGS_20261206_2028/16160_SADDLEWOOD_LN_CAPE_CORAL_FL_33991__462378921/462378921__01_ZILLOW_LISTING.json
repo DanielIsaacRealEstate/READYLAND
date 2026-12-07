@@ -1,0 +1,99 @@
+{
+ "zpid": "462378921",
+ "palsId": "670004_226019011",
+ "id": "462378921",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/60626906abfee46c420d198b45aa1c6e-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/16160-Saddlewood-Ln-Cape-Coral-FL-33991/462378921_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$895,000",
+ "unformattedPrice": 895000,
+ "address": "16160 Saddlewood LN, CAPE CORAL, FL 33991",
+ "addressStreet": "16160 Saddlewood LN",
+ "addressCity": "Cape Coral",
+ "addressState": "FL",
+ "addressZipcode": "33991",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "lotAreaString": "5.09 acres",
+ "latLong": {
+  "latitude": 26.630413,
+  "longitude": -82.02513
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "208 days on Zillow",
+ "contentType": "daysOnZillow",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 462378921,
+   "streetAddress": "16160 Saddlewood LN",
+   "zipcode": "33991",
+   "city": "Cape Coral",
+   "state": "FL",
+   "latitude": 26.630413,
+   "longitude": -82.02513,
+   "price": 895000.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 208,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 895000.0,
+   "timeOnZillow": 17989518000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "lotAreaValue": 5.086,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/4761f9a98c739ce76513e34c19db6944-zillow_web_48_23.jpg",
+ "brokerName": "Global Prestige Realty Corp.",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "60626906abfee46c420d198b45aa1c6e"
+   },
+   {
+    "photoKey": "e4539f6c5ed18766ae5fa608faf3fb23"
+   },
+   {
+    "photoKey": "cc71f4672b6fbb32081034083f4c72ff"
+   },
+   {
+    "photoKey": "3ac9d94a5668a783f29c49c8499bf83b"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}

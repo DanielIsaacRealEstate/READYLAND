@@ -1,0 +1,99 @@
+{
+ "zpid": "463131228",
+ "palsId": "24001_C7527225",
+ "id": "463131228",
+ "rawHomeStatusCd": "ForSale",
+ "marketingStatusSimplifiedCd": "For Sale by Agent",
+ "imgSrc": "https://photos.zillowstatic.com/fp/c0357c193be7eed5f5eabda052354c01-p_e.jpg",
+ "hasImage": true,
+ "detailUrl": "https://www.zillow.com/homedetails/2330-2318-Lazy-River-Ln-LOT-2-Fort-Myers-FL-33905/463131228_zpid/",
+ "statusType": "FOR_SALE",
+ "statusText": "Lot / Land for sale",
+ "countryCurrency": "$",
+ "price": "$1,650,000",
+ "unformattedPrice": 1650000,
+ "address": "2330 & 2318 LAZY RIVER LANE LOT 2, FORT MYERS, FL 33905",
+ "addressStreet": "2330 & 2318 LAZY RIVER LANE LOT 2",
+ "addressCity": "Fort Myers",
+ "addressState": "FL",
+ "addressZipcode": "33905",
+ "isUndisclosedAddress": false,
+ "shouldShowRequestOnPrice": false,
+ "baths": 0.0,
+ "lotAreaString": "9.68 acres",
+ "latLong": {
+  "latitude": 26.716576,
+  "longitude": -81.73
+ },
+ "isZillowOwned": false,
+ "flexFieldText": "Breathtaking river views",
+ "contentType": "homeInsight",
+ "hdpData": {
+  "homeInfo": {
+   "zpid": 463131228,
+   "streetAddress": "2330 & 2318 LAZY RIVER LANE LOT 2",
+   "zipcode": "33905",
+   "city": "Fort Myers",
+   "state": "FL",
+   "latitude": 26.716576,
+   "longitude": -81.73,
+   "price": 1650000.0,
+   "bathrooms": 0.0,
+   "homeType": "LOT",
+   "homeStatus": "FOR_SALE",
+   "daysOnZillow": 178,
+   "isFeatured": false,
+   "shouldHighlight": false,
+   "listing_sub_type": {
+    "is_FSBA": true
+   },
+   "isUnmappable": false,
+   "isPreforeclosureAuction": false,
+   "homeStatusForHDP": "FOR_SALE",
+   "priceForHDP": 1650000.0,
+   "timeOnZillow": 15381477000,
+   "isNonOwnerOccupied": true,
+   "isPremierBuilder": false,
+   "isZillowOwned": false,
+   "currency": "USD",
+   "country": "USA",
+   "unit": "Lot 2",
+   "lotAreaValue": 9.675,
+   "lotAreaUnit": "acres",
+   "isShowcaseListing": false
+  }
+ },
+ "isUserClaimingOwner": false,
+ "isUserConfirmedClaim": false,
+ "pgapt": "ForSale",
+ "sgapt": "For Sale (Broker)",
+ "shouldShowZestimateAsPrice": false,
+ "has3DModel": false,
+ "hasVideo": false,
+ "isHomeRec": false,
+ "hasAdditionalAttributions": true,
+ "isFeaturedListing": false,
+ "isShowcaseListing": false,
+ "list": true,
+ "relaxed": false,
+ "info3String": "https://photos.zillowstatic.com/fp/e39375731b4bce0deb161dcc85f92017-zillow_web_48_23.jpg",
+ "brokerName": "MARINA PARK REALTY LLC",
+ "carouselPhotosComposable": {
+  "baseUrl": "https://photos.zillowstatic.com/fp/{photoKey}-p_e.jpg",
+  "communityBaseUrl": null,
+  "photoData": [
+   {
+    "photoKey": "c0357c193be7eed5f5eabda052354c01"
+   },
+   {
+    "photoKey": "3dd5338b3adfee4fd548a521868a6e70"
+   },
+   {
+    "photoKey": "c8c32cf520acdc4760616039ecd47662"
+   }
+  ],
+  "communityPhotoData": null,
+  "isStaticUrls": false
+ },
+ "isPaidBuilderNewConstruction": false
+}
